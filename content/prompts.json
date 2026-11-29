@@ -6340,5 +6340,488 @@
       "en": "MAGI-2 为作者自述，未经独立核实。已收录对比原帖中 1920×1080 的 MAGI-2 视频。完整提示词来自同一作者的回复 https://x.com/akakuma0219/status/2125953967322812908",
       "zh-CN": "MAGI-2 为作者自述，未经独立核实。已收录对比原帖中 1920×1080 的 MAGI-2 视频。完整提示词来自同一作者的回复 https://x.com/akakuma0219/status/2125953967322812908"
     }
+  },
+  {
+    "id": "cms-57fc941b",
+    "status": "published",
+    "title": {
+      "en": "小丑与机器人的表情符号短片",
+      "zh-CN": "小丑与机器人的表情符号短片"
+    },
+    "summary": {
+      "en": "🫠🤮👧 while 🤡🤜🤖",
+      "zh-CN": "社区 MAGI-2 视频案例（@mann_hodge）：小丑与机器人的表情符号短片。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "🫠🤮👧 while 🤡🤜🤖",
+    "structured_prompt": null,
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 4.1,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-57fc941b/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 小丑与机器人的表情符号短片 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《小丑与机器人的表情符号短片》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/e7d7a017-41e6-4f0b-bb14-d681d325fcbd.mp4",
+    "source": {
+      "url": "https://x.com/mann_hodge/status/2125787951372329151",
+      "author": "@mann_hodge",
+      "author_url": "https://x.com/mann_hodge",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@mann_hodge",
+      "license_url": null
+    },
+    "added_at": "2026-11-29",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-3662107a",
+    "status": "published",
+    "title": {
+      "en": "城市逃亡中的英雄装甲变身",
+      "zh-CN": "城市逃亡中的英雄装甲变身"
+    },
+    "summary": {
+      "en": "Create a 15-second ultra-cinematic superhero action sequence in widescreen 16:9, featuring exclusively the person from the uploade…",
+      "zh-CN": "社区 MAGI-2 视频案例（@Gwsubsa）：城市逃亡中的英雄装甲变身。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Create a 15-second ultra-cinematic superhero action sequence in widescreen 16:9, featuring exclusively the person from the uploaded reference photo. Preserve the person's facial identity, facial structure, and recognizable appearance consistently throughout the video. High-end photorealistic CGI, blockbuster action-film quality, dynamic camera movement, realistic destruction, dramatic lighting, and seamless action continuity. No dialogue, subtitles, text, or logos.\nSCENE AND ACTION TIMELINE:\n0:00–0:03 — EXPLOSIVE ENTRANCE\nOn a modern elevated highway in a gray urban city, the protagonist bursts forward through a massive explosion, black smoke, flying debris, and sparks. The camera tracks close from a low FPV angle, skimming broken pavement and rubble before rapidly rising toward the protagonist. The protagonist sprints through the destruction, leaping over cracks and sliding past flying debris. Silver-black mechanical armor rapidly assembles over the legs, arms, chest, and back while glowing red energy lines pulse across the armor.\n0:03–0:05 — ARMOR TRANSFORMATION\nThe protagonist suddenly looks upward as the helmet mechanically snaps shut, seamlessly transforming into a fully armored superhero. Large black mechanical wings unfold explosively from the back, illuminated by flowing red circuitry. A giant gray monster emerges from the smoke ahead, smashing the pavement and sending debris into the air. The protagonist immediately charges toward it.\n0:05–0:08 — HIGH-SPEED COMBAT\nThe camera follows in an aggressive FPV tracking shot, diving beneath an overturned vehicle and bursting back into the action. The protagonist dodges a wave of debris with a sideslide, then delivers a rapid combination of elbow strikes, knee strikes, spinning kicks, and flying kicks against the monster. Every impact produces red energy sparks. The mechanical wings flex, fold, and sweep like blades, leaving vivid red energy trails during rapid movement.\n0:08–0:10 — DEVASTATING IMPACT\nA brief cinematic slow-motion moment: the protagonist delivers a powerful punch directly into the monster's chest. A massive circular shockwave pushes away dust, rubble, sparks, and glass fragments. Time briefly slows as debris floats in the air, then suddenly returns to full speed as the monster is hurled backward through a roadside glass building facade.\n0:10–0:12 — FANTASY BATTLEFIELD\nThe city street transforms momentarily into a surreal red-black battlefield. Shattered skyscrapers, overturned vehicles, floating glass, broken streetlights, swirling smoke, and glowing red cracks fill the environment. The protagonist flies between floating debris using fully deployed mechanical wings. The monster launches a powerful attack; the protagonist blocks using the mechanical wings, red electrical arcs crackling across their surface, then counterattacks with a powerful airborne kick that sends the monster tumbling through the floating wreckage.\n0:12–0:14 — FINAL ENERGY STRIKE\nClose-up of the protagonist's armored face, red light reflecting across the helmet and eye area. Energy rapidly gathers in the palm. Back thrusters ignite, creating a brilliant red flame trail as the protagonist charges forward through suspended glass shards. A brief slow-motion pass through the debris transitions into a rapid cinematic zoom following a concentrated red energy beam fired directly at the monster. The beam hits, producing a massive circular shockwave that shatters the surreal battlefield back into the real city street.\n0:14–0:15 — HEROIC ENDING\nThe monster disappears into distant smoke as the destruction settles. The protagonist lands firmly in the center of the shattered elevated highway, facing away from the camera, wings fully extended. Red energy patterns glow steadily across the black mechanical armor. Burning vehicles, gray-blue skyscrapers, drifting black smoke, and falling debris surround the hero. A dramatic final cinematic frame.\nVISUAL STYLE:\nPhotorealistic blockbuster superhero CGI, cold gray urban disaster environment contrasted with intense red and black energy effects, highly detailed mechanical armor, realistic metallic reflections, dramatic volumetric smoke, explosive particle simulations, dynamic motion blur, cinematic depth of field, physically believable destruction, high contrast lighting, epic scale, fluid character animation, premium 4K cinematic rendering.\nCAMERA:\nAggressive cinematic FPV tracking, ground-level tracking shots, rapid push-ins, low-angle hero shots, aerial dive shots, dynamic orbiting movements, brief 360-degree rotations during aerial combat, seamless transitions, selective slow motion at major impacts, and rapid speed ramping. Maintain clear spatial continuity and avoid disorienting cuts that obscure the action.\nAUDIO:\nEpic cinematic orchestral action soundtrack, deep impact sounds, explosive debris, metallic armor transformation sounds, mechanical wing deployment, futuristic thruster sounds, electrical energy crackling, powerful punch impacts, and a massive energy beam sound. No dialogue.\nNEGATIVE PROMPT:\nNo identity change, no face distortion, no extra protagonists, no duplicate characters, no sudden costume changes, no inconsistent armor design, no broken anatomy, no floating body parts, no teleportation, no static action, no cartoon style, no low-resolution rendering, no subtitles, no text, no logos, no watermark.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.2,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "dialogue"
+    },
+    "preview": {
+      "path": "assets/examples/cms-3662107a/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 城市逃亡中的英雄装甲变身 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《城市逃亡中的英雄装甲变身》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/3e374282-939b-4aba-aabb-cbe348a04fa5.mp4",
+    "source": {
+      "url": "https://x.com/Gwsubsa/status/2125923182934639071",
+      "author": "@Gwsubsa",
+      "author_url": "https://x.com/Gwsubsa",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@Gwsubsa",
+      "license_url": null
+    },
+    "added_at": "2026-11-29",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-7ef72a9a",
+    "status": "published",
+    "title": {
+      "en": "灰烬中变形的魔神",
+      "zh-CN": "灰烬中变形的魔神"
+    },
+    "summary": {
+      "en": "16:9 widescreen, stylized 3D cinematic animation, dark high-contrast lighting. Scene: A single tall, lean, hyper-muscular demon-de…",
+      "zh-CN": "社区 MAGI-2 视频案例（@Refiner_Studio）：灰烬中变形的魔神。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "16:9 widescreen, stylized 3D cinematic animation, dark high-contrast lighting.\n\nScene: A single tall, lean, hyper-muscular demon-deity stands center-frame in a dark ash-filled void, occupying the central third of the frame, with clean empty dark space above his head. At the far left and far right edges, two massive towering pyres of roaring fire burn vertically from the bottom edge of the frame to the top edge, casting flickering orange light and rising embers. Camera completely static, no zoom.\n\nCore effect: his skin and texture change constantly on every jerky movement, flipping between two forms: (  ) pink brain-tissue skin with glowing cyan veins and golden flame crown, and (  ) charred dark volcanic skin with glowing red ember cracks, dark bronze bracers and rising smoke. Only surface texture, color and glow change. His silhouette, height and face structure stay locked. Use two mechanics only: instant one-frame flips and ember-wave sweeps.\n\nMovement: grotesque, unnatural, demonic, stop-motion-like. He balances on ONE leg the entire time, facing front or three-quarter, never turning his back. He contorts into the most awkward, unsettling poses: knee twisted inward, torso folded sideways, head tilted at an extreme angle, arms hyperextended, fingers splayed like a spider, shoulders hunched crab-like. Speed varies wildly: ultra-rapid bursts of 5-6 poses in one second, then slow, eerie, almost smooth warping drags, then sudden dead stops. He drifts a step left and right between the pyres on his one leg.\n\n0-3s: Pink form. Slow eerie drag into a folded-torso pose, head tilting sideways. Then an ultra-rapid burst of four poses, skin strobing pink and charred on each snap, ending in an ember wave that locks him charred.\n\n3-6s: Dead stop. Spider-finger twitch. Slow drag as his arms stretch out hyperextended, then an instant flash to pink and a violent snap into an inward-knee crouch. Hop-lurch left.\n\n6-9s: Slow smooth sway, head tilted far over, then a sudden three-pose jerk burst (hunched crab pose, arm whip toward camera, shoulder judder). Skin flips on every pose. Splits half pink half charred once, then snaps fully charred.\n\n9-12s: Fastest section. Six rapid staccato contortions in about two seconds, skin strobing, hop-lurch right, then back to center. Abrupt dead freeze.\n\n12-15s: One long slow eerie drag into a twisted, fierce one-legged pose facing camera. A final ember wave locks him fully charred, red eyes burning through smoke. Holds nearly frozen with tiny finger twitches, pyres roaring.\n\nAudio: roaring fire, sharp snaps and air whips on each jerk, ember crackle on each skin shift.\n\n16:9 widescreen, stylized 3D cinematic animation, dark high-contrast lighting.\n\nScene: A single tall, lean, hyper-muscular demon-deity stands dead-center in a dark ash-filled void, occupying the central third of the frame, with clean empty dark space above his head. At the far left and far right edges, two massive towering pyres of roaring fire burn vertically from the bottom edge of the frame to the top edge, casting flickering orange light and rising embers. Camera locked, extremely slow push-in.\n\nCore effect: his skin and texture change constantly on every jerky movement, flipping between two forms: (  ) pink brain-tissue skin with glowing cyan veins and golden flame crown, and (  ) charred dark volcanic skin with glowing red ember cracks, dark bronze bracers and rising smoke. Only surface texture, color and glow change. His silhouette, height and face structure stay locked.\n\nMovement: unnatural, demonic, jittery, stop-motion-like Wushu. He balances on ONE leg the entire time (other knee hooked high, torso twisted, clawed hands sharp and asymmetric), facing front or three-quarter, never turning his back. Never smooth or graceful. He freezes dead-still, then snaps into a new martial pose in 2-3 frames with sudden head ticks, shoulder judders and finger twitches.\n\n0-3s: Pink form. Frozen on one leg. Violent head tick and shoulder judder. On the snap, a wave of embers sweeps up from his foot and he turns fully charred.\n\n3-6s: Freeze. Explosive arm whip toward camera, instant one-frame flash back to pink. Double twitch, flickers half-charred, snaps fully charred.\n\n6-9s: Drops into a low coiled one-legged crouch, instant flash to pink. Dead stop. Neck jerks sideways, clawed hand jabs upward, charred texture spreads outward from his chest.\n\n9-12s: Four rapid staccato strikes and torso twists, still on one leg, facing forward. Skin strobes between pink and charred on every snap.\n\n12-15s: Snaps upright into a fierce twisted one-legged stance facing camera. A final ember wave locks him fully charred, red eyes burning through smoke. Holds nearly frozen, tiny finger twitches, pyres roaring.\n\nAudio: roaring fire, sharp snaps and air whips on each jerk, ember crackle on each skin shift.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 24,
+      "resolution": "1080p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-7ef72a9a/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 灰烬中变形的魔神 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《灰烬中变形的魔神》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/9f435cc4-6d40-44c1-8a18-0d19e71ecdf3.mp4",
+    "source": {
+      "url": "https://x.com/Refiner_Studio/status/2125984923337318903",
+      "author": "@Refiner_Studio",
+      "author_url": "https://x.com/Refiner_Studio",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@Refiner_Studio",
+      "license_url": null
+    },
+    "added_at": "2026-11-29",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。 原帖发布第一段提示词，同一作者在此回复发布第二段：https://x.com/Refiner_Studio/status/2125984926915019135",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。 原帖发布第一段提示词，同一作者在此回复发布第二段：https://x.com/Refiner_Studio/status/2125984926915019135"
+    }
+  },
+  {
+    "id": "cms-9c63a79d",
+    "status": "published",
+    "title": {
+      "en": "海滨山城的 BMX 下坡动画",
+      "zh-CN": "海滨山城的 BMX 下坡动画"
+    },
+    "summary": {
+      "en": "Use the supplied artwork{{@image: IMAGEREFnumberItcreated }} as the identity, costume, BMX design and visual-style reference. Pres…",
+      "zh-CN": "社区 MAGI-2 视频案例（@JADM823）：海滨山城的 BMX 下坡动画。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "bmx",
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "动画"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Use the supplied artwork{{@image: IMAGEREFnumberItcreated }} as the identity, costume, BMX design and visual-style reference. Preserve the same dark-skinned punk rider, short natural curls with star clips, hoop earrings, patched sleeveless denim vest over black mesh sleeves, cargo shorts over dark leggings, kneepads and black high-top sneakers; the same turquoise BMX with purple grips and two wheels. Animate the person actively riding, hands gripping handlebars and feet controlling pedals. Translate the artwork into fluid, dimensional illustrated animation with tactile risograph grain, halftone shadows, bold ink contours, coral-orange sunlight, lavender shadows and turquoise accents. Expressive and super whimsical, joyfully reckless, immersive downhill speed.\n\nOne coherent invented coastal hillside city inspired by Tangier: steep switchback streets, whitewashed cubic houses, blue plaster corners, terracotta roofs, striped market awnings, hanging laundry and blue sea far below. Sunset throughout. Keep the architecture stable within each shot. One rider on one mechanically coherent bicycle throughout, clearly readable anticipation, tire contact, landings and balance recovery. Maintain forward momentum, predominantly left-to-right or into depth; neutral POVs establish changes of camera side.\n\nUse the following action-driven hard-cut sequence, each cut starting with the rider already moving. Full-motion animation throughout, not a pan across a still illustration.\n\n0–3s: A fast wide aerial camera dives downhill between closely packed terraces, then settles behind the rider in lower-center midground, facing into the downhill street, already pedaling hard. Buildings sweep past in strong parallax; hanging laundry billows in the slipstream.\n\n3–6s: Hard cut to low side tracking, rider centered and facing screen-right. Camera matches bicycle speed one wheel-height above the pavement. Rider crouches, lifts both wheels over a single low crate, lands with bent knees and keeps accelerating. [compress → bunny hop → land → pedal]. Sunlit dust flicks behind the rear tire; focused eyes and a delighted grin.\n\n6–9s: Cut to handlebar POV facing into depth, purple grips visible in foreground. Camera travels with the bike through an already open S-shaped gap between stationary market carts, swerving left then right beneath fluttering laundry; establish the clear exit ahead. [lean left → lean right → straighten]. Peripheral awnings streak past while the route remains readable.\n\n9–12s: Hard cut to a low frontal retreat, rider centered in midground facing camera, descending a short broad stone staircase toward us. Camera rapidly retreats downhill. Rider stands on pedals, flexes knees through the step contacts, reaches smooth pavement and regains a low balanced riding stance. [brace → descend steps → absorb landing → straighten]. Chain rattles, vest flutters and tires visibly contact the steps.\n\n12–16s: Cut to wide side profile, rider moving screen-right toward a curved blue-plaster bank on the outside of a bend. Camera tracks parallel, keeping the whole bicycle visible. Rider banks briefly up the low sloped wall with both tires contacting it, arcs along the curve, then rolls back onto the street. [lean → banked wall ride → descend → recover]. Stable wheelbase, rider smiles and looks toward the exit; a few paper scraps flutter behind.\n\n16–19s: Cut to over-shoulder chase, rider in lower-center foreground facing into depth. A handcart crosses slowly far enough ahead to leave a narrow but clear passage beside it. Rider lowers torso, leans through the open passage without contact and straightens into the descending lane. [spot gap → tuck → pass → straighten]. Camera follows just behind the rear wheel; foreground wall races past.\n\n19–23s: Hard cut to wide full-body side tracking, rider moving screen-right toward a sloping street crest. Keep launch, trick and landing together in this single shot. Rider compresses at the crest, jumps, tilts the intact bicycle sideways into a modest tabletop while holding the bars, levels both wheels and lands on the descending road with knees absorbing impact. [compress → launch → tabletop → level → land]. Briefly reveal the ocean beyond the roofs. Ride continuously forward after landing, no freeze or slow motion.\n\n23–26s: Cut to rear three-quarter wheel-level tracking, rider in center midground facing screen-right. Rear wheel sweeps through a shallow puddle in a controlled cornering drift; rider counterbalances and straightens. [lean → brief drift → regain traction → accelerate]. Orange and turquoise reflections break into a curved spray, grin visible in profile.\n\n26–30s: Hard cut to a wide coastal promenade, rider centered moving screen-right with sea in background. Camera begins tracking beside the rider then rises in one smooth arc revealing stacked hillside roofs and open water. Rider lifts a playful brief wheelie, lowers the front wheel and speeds onward into depth as the camera rises. [lift front wheel → balance → lower → ride away]. End in continuous joyful motion, city alive with fluttering fabrics and tiny birds lifting from a roof.\n\nSound: one coherent fast playful breakbeat with syncopated percussion, sustained across the cuts. Layer close wind rush, freewheel clicks, chain rattle on stairs, clean landing thumps, tire chirps and puddle splash in exact sync. Distant market bustle and gulls. No speech. Do not generate subtitles, captions, title cards, logos or watermarks.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-9c63a79d/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 海滨山城的 BMX 下坡动画 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《海滨山城的 BMX 下坡动画》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/bd11a01b-31fc-47a8-b792-5143e1f12622.mp4",
+    "source": {
+      "url": "https://x.com/JADM823/status/2126748539481116691",
+      "author": "@JADM823",
+      "author_url": "https://x.com/JADM823",
+      "platform": "X",
+      "published_at": "2026-11-28"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@JADM823",
+      "license_url": null
+    },
+    "added_at": "2026-11-29",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自作者回复 https://x.com/JADM823/status/2126748546766663765",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自作者回复 https://x.com/JADM823/status/2126748546766663765"
+    }
+  },
+  {
+    "id": "cms-2b1d8682",
+    "status": "published",
+    "title": {
+      "en": "荒漠火车追逐的游戏直播",
+      "zh-CN": "荒漠火车追逐的游戏直播"
+    },
+    "summary": {
+      "en": "Create a 15-second ultra-realistic PC gaming livestream video in 16:9 landscape aspect ratio featuring a high-end open-world actio…",
+      "zh-CN": "社区 MAGI-2 视频案例（@abs_crea8or）：荒漠火车追逐的游戏直播。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "游戏",
+      "直播"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Create a 15-second ultra-realistic PC gaming livestream video in 16:9 landscape aspect ratio featuring a high-end open-world action game set in a dusty desert frontier region with red rock canyons, a long highway, an old railroad and a small roadside town. The entire video must look like a real PC gaming screen recording, with gameplay occupying approximately 85-90% of the screen and a small rectangular facecam overlay fixed on the right side showing one young adult man in a headset, sitting in an RGB-lit gaming setup, reacting naturally. The gameplay must remain the main focus at all times.\n\nStart (0-4s) with a male game protagonist in a worn leather vest, cowboy hat and sunglasses, running alongside a fast-moving freight train at golden hour, with a third-person camera behind him. A clean minimal HUD with a mini-map and a \"reach the cargo car\" objective marker sits in the corner. He leaps onto a ladder and climbs onto the roof of a boxcar as wind whips his clothes and dust kicks up. In the facecam, the streamer leans forward, eyes wide, gripping his controller.\n\nAt 4-9s, he sprints across the train rooftops, jumping between moving cars as the train rounds a curve beside a deep canyon. A rival pickup truck with fictional markings races alongside on the dirt road, and its driver tries to ram the train. In the facecam, he shouts \"No way, keep going!\" and slaps his desk.\n\nAt 9-13s, he reaches the cargo car, kicks open the door and grabs a glowing crate. The train enters a wooden trestle bridge, and he leaps off the roof, glides down with a parachute and lands on the bed of the pickup truck as it speeds alongside. Dust, sparks and realistic physics sell the landing. In the facecam, he throws his hands up, laughing in disbelief.\n\nAt 13-15s, the truck swerves, launches off a dirt ramp and sails over the canyon in a brief slow-motion moment before landing hard, kicking up a huge cloud of dust. The screen shows a clean \"mission passed\" style banner with a subtle cinematic pull-back. In the facecam, the streamer stands up, celebrates with a victory shout and then drops back into his chair, laughing.\n\nUse realistic AAA open-world game graphics, a consistent character, vehicles and environment throughout, a smooth continuous gameplay camera, realistic physics and dust effects, detailed textures, volumetric lighting, warm golden-hour tones and natural motion blur. Keep the action non-graphic with no gore and no visible casualties.\n\nNo real-world camera shots outside the gaming screen, no unnecessary transitions or unrelated scenes, no distorted vehicles, faces, hands or objects, no random UI changes, no flickering and no visual glitches. No game logos, watermarks or copyrighted character likenesses.\n\nThe final result must look like an authentic PC gaming livestream recording, not a cinematic movie about someone playing a game. The streamer appears only inside the small facecam overlay on the right side.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 31.2,
+      "fps": 25,
+      "resolution": "720p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-2b1d8682/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 荒漠火车追逐的游戏直播 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《荒漠火车追逐的游戏直播》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/6153afb5-9f35-47eb-9824-434fd6c2804a.mp4",
+    "source": {
+      "url": "https://x.com/abs_crea8or/status/2126644451611123786",
+      "author": "@abs_crea8or",
+      "author_url": "https://x.com/abs_crea8or",
+      "platform": "X",
+      "published_at": "2026-11-28"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@abs_crea8or",
+      "license_url": null
+    },
+    "added_at": "2026-11-29",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-c1a0d46b",
+    "status": "published",
+    "title": {
+      "en": "日落沙丘上的皮卡广告",
+      "zh-CN": "日落沙丘上的皮卡广告"
+    },
+    "summary": {
+      "en": "15 seconds. Live-action car commercial, shot on 35mm film, desaturated, natural grain, not over-graded. Fast edit, hard cuts every…",
+      "zh-CN": "社区 MAGI-2 视频案例（@shikoba_86）：日落沙丘上的皮卡广告。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "广告",
+      "汽车"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "15 seconds. Live-action car commercial, shot on 35mm film, desaturated, natural grain, not over-graded. Fast edit, hard cuts every 1–2 seconds. A sand-coloured pickup truck in the desert at sunset. Quick cuts: a boot slamming the accelerator; the rear wheels spinning and throwing sand; the truck jumping a dune crest, all four wheels in the air; a hard landing, suspension compressing; a drift through a wide bend, a wall of dust hitting the lens; the truck sliding to a stop on top of a dune, dust rolling past it into the sunset. Low, close, handheld shots, real speed, motion blur. Exactly one car. Sound: engine roaring, sand spraying, a heavy landing thud, wind. No music. No logos, no badges, no readable plates.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.0,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-c1a0d46b/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 日落沙丘上的皮卡广告 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《日落沙丘上的皮卡广告》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/df1d048b-03a7-49c5-923a-8da3435cd6be.mp4",
+    "source": {
+      "url": "https://x.com/shikoba_86/status/2126727124916584781",
+      "author": "@shikoba_86",
+      "author_url": "https://x.com/shikoba_86",
+      "platform": "X",
+      "published_at": "2026-11-28"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@shikoba_86",
+      "license_url": null
+    },
+    "added_at": "2026-11-29",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。"
+    }
   }
 ]

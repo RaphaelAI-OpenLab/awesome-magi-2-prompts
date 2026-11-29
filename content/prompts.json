@@ -5373,5 +5373,574 @@
       "en": "视频使用 MAGI-2 为作者自述，未经独立核实。X 原视频：https://video.twimg.com/amplify_video/2125649995223445504/vid/avc1/1920x1080/UwMCb3sGTSLovz7m.mp4?tag=29",
       "zh-CN": "视频使用 MAGI-2 为作者自述，未经独立核实。X 原视频：https://video.twimg.com/amplify_video/2125649995223445504/vid/avc1/1920x1080/UwMCb3sGTSLovz7m.mp4?tag=29"
     }
+  },
+  {
+    "id": "cms-d2852ed3",
+    "status": "published",
+    "title": {
+      "en": "雨夜洗衣店里的两位老友",
+      "zh-CN": "雨夜洗衣店里的两位老友"
+    },
+    "summary": {
+      "en": "ALL DIALOGUE IS SPOKEN IN ENGLISH. No other language. [INT./EXT. 24-HOUR LAUNDROMAT, MIDTOWN ATLANTA - SUNDAY NIGHT, RAIN - 25s -…",
+      "zh-CN": "社区 MAGI-2 视频案例（@HBCoop_）：雨夜洗衣店里的两位老友。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "剧情",
+      "对话",
+      "视频"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "ALL DIALOGUE IS SPOKEN IN ENGLISH. No other language.\n\n[INT./EXT. 24-HOUR LAUNDROMAT, MIDTOWN ATLANTA - SUNDAY NIGHT, RAIN - 25s - 6 SHOTS]\n\nREFERENCES: [Image 1] - MARI, face and costume authority. Ignore the white backdrop and the caption text. [Image 2] - ELISE, face and costume authority. Ignore the white backdrop and the caption text. [Image 3] - the laundromat's architecture and light only (cream walls, ceiling tubes, folding tables). Never its framing, never a shot of its own. [Image 4] - the washers' exact design: cream front-loaders, chrome door rings, steel control panel. Design only, never a shot of its own. [Audio 1] - MARI'S VOICE ONLY: timbre, accent and delivery. Never its words, never its room sound. [Audio 2] - ELISE'S VOICE ONLY: timbre, accent and delivery. Never its words, never its room sound.\n\nGEOGRAPHY: a long narrow laundromat. A row of cream front-loading washers runs along the RIGHT wall. A row of orange plastic bucket seats sits under the big front window on the LEFT. Folding tables at the back. The street, rain and front door are at the window end. Elise's washer is the third from the window.\n\nMARI: Black woman, late 20s, close-cropped natural hair, large thin gold hoop earrings, fine gold chain, minimal freckles; black crew-neck sweater, mid-blue straight jeans, black ankle boots. Keeps a worn sketchbook and a pencil.\nELISE: white woman, late 20s, delicate narrow face, grey-green eyes, messy platinum waves with darker roots, small gold huggie earrings; rust corduroy shirt-jacket open over a white ribbed tank, light-wash jeans, white sneakers.\nThey are two adults and old friends, easy with each other. Only these two people are in the laundromat.\n\nLOOK: photoreal, photographic, not painterly. Warm, lush, intimate. Composed framing, shallow depth of field, fine film grain, gentle halation on highlights, natural skin texture with visible pores, no beauty smoothing. 16:9.\n\nLIGHT: night. Ceiling tubes warmed to a soft amber-white, a warm glow from a vending machine at the back. Outside: wet blue-black street, passing headlights and red taillights. Skin always warm. NEVER green fluorescent cast on faces, never crushed black shadows. NO SIGNS ANYWHERE: no neon, no lettering, no words in the window or on the walls.\n\nSHOT 1 (0-4s) - wide, from the rainy sidewalk through the big front window, rain running down the glass: Elise, frustrated, jabs the buttons of a washer that won't start. Behind her Mari sits in one of the orange seats with a sketchbook on her knee, not looking up. Slow push toward the glass. The window glass is plain and clear, no sign on it.\nSHOT 2 (4-8s) - medium close-up on Elise, exasperated: she presses the coin return twice, flat-palms the panel once, nothing happens, then she turns her head toward the seats. Tired, half-joking - ELISE: {It ate my quarters. Again.}\nSHOT 3 (8-12s) - medium on Mari, a dry half-smile: she shuts the sketchbook on her pencil, sets it on the seat, stands and walks to the washer. Low, deadpan, already moving - MARI: {Move over.}\nSHOT 4 (12-16s) - close-up on the washer's control panel and coin slot: Mari's ONE hand, the side of her fist, gives one precise thump just above the coin slot. The panel lights blink green, the washer beeps, water rushes in and the drum starts to turn. One hand only.\nSHOT 5 (16-21s) - medium two-shot beside the washer: Elise stares at the turning drum, then at Mari, half-laughing, impressed - ELISE: {Show me how you do that.} Mari, facing her, on camera, gives a tiny shrug and answers dry - MARI: {No. Then you wouldn't need me.} Only after the line does she turn and walk back toward the seats.\nSHOT 6 (21-25s) - medium-wide from beside the washers: Elise laughs, drops into the seat beside Mari and leans her head on Mari's shoulder. Mari opens the sketchbook again. No dialogue in this shot. Then the camera pans right to the turning washer and pushes in slowly until its round glass door, clothes tumbling behind it, fills the frame. The camera stays out in the room and never goes inside the washer.\n\nDIALOGUE, word for word, in this order: ELISE \"It ate my quarters. Again.\" then MARI \"Move over.\" then ELISE \"Show me how you do that.\" then MARI \"No. Then you wouldn't need me.\" No other words, no ad-libs, no muttering.\n\nVOICES: MARI - the voice of [Audio 1]: a low, steady alto, measured and dry, natural General American. ELISE - the voice of [Audio 2]: a lighter, slightly husky mid-range voice, quick and warm, natural General American.\n\nSound: rain on the window and the street hiss, fluorescent hum, washer buttons beeping, a flat palm slap on metal, footsteps on tile, one dull metallic thump, a bright washer chime, water rushing into the drum, the drum starting to turn, a plastic seat creaking, a short laugh, the steady wash of the drum. No music, no subtitles, no on-screen text.\nSpoken language: English only.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 25.1,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-d2852ed3/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 雨夜洗衣店里的两位老友 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《雨夜洗衣店里的两位老友》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/09871910-1ba0-4041-9bd9-a7f5a6ee7800.mp4",
+    "source": {
+      "url": "https://x.com/HBCoop_/status/2126722578249347073",
+      "author": "@HBCoop_",
+      "author_url": "https://x.com/HBCoop_",
+      "platform": "X",
+      "published_at": "2026-11-28"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@HBCoop_",
+      "license_url": null
+    },
+    "added_at": "2026-11-29",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2，模型归属未经独立核实。完整提示词来自同一作者在原帖讨论串中的回复：https://x.com/HBCoop_/status/2126722694725116131",
+      "zh-CN": "作者自述使用 MAGI-2，模型归属未经独立核实。完整提示词来自同一作者在原帖讨论串中的回复：https://x.com/HBCoop_/status/2126722694725116131"
+    }
+  },
+  {
+    "id": "cms-1a76655c",
+    "status": "published",
+    "title": {
+      "en": "霓虹都市的开放世界试玩片段",
+      "zh-CN": "霓虹都市的开放世界试玩片段"
+    },
+    "summary": {
+      "en": "Create a 30-second ultra-realistic, next-generation open-world action-adventure gameplay showcase inspired by GTA VI. 16:9 widescr…",
+      "zh-CN": "社区 MAGI-2 视频案例（@mehvishs25）：霓虹都市的开放世界试玩片段。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "视频"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Create a 30-second ultra-realistic, next-generation open-world action-adventure gameplay showcase inspired by GTA VI. 16:9 widescreen, photorealistic AAA graphics, smooth third-person camera, realistic physics, detailed environments, neon-soaked Vice City atmosphere, and authentic in-game HUD.\n\nCHARACTER LOCK – JAMIE: Young adult woman with a natural attractive face, long dark hair in a high ponytail, fitted black tank top, loose light-blue denim jeans, white sneakers, and silver necklace. Maintain identical face, hairstyle, outfit, and proportions throughout.\n\n30-SECOND GAMEPLAY – 9 CONNECTED MOMENTS\n\n0–3s | Downtown Trouble: Jamie walks through a busy Vice City street at sunset. A black luxury SUV speeds past with two police cruisers chasing it. Pedestrians react naturally. Mission: “Something’s going down.”\n\n3–6s | Running Escape: Jamie runs into a multilevel parking garage as police sirens echo through the streets. Dynamic over-the-shoulder gameplay camera.\n\n6–9s | Rooftop Shortcut: She races up a parking ramp and reaches the rooftop, revealing a spectacular city skyline and ocean.\n\n9–12s | Stunt Jump: Jamie leaps across a gap between two parking structures and lands on the opposite rooftop. Brief cinematic camera movement, realistic landing animation.\n\n12–15s | Motorcycle Getaway: She descends a metal fire escape into an alley, approaches a parked motorcycle, and gets on. Interaction: “Press E – Enter Vehicle.”\n\n15–18s | Police Chase: Jamie accelerates through busy neon-lit streets, weaving between traffic as police cruisers follow. Wanted level rises to two stars.\n\n18–21s | Waterfront Ride: She takes a sharp turn onto a seaside boulevard, passing palm trees, luxury hotels, restaurants, and glowing storefronts.\n\n21–25s | Escape: Jamie rides through an underpass and reaches a quiet marina. Police lights disappear in the distance. HUD: “WANTED LEVEL CLEARED.”\n\n25–30s | City Finale: She parks beside luxury yachts and walks toward the waterfront railing. Camera slowly pulls back and rises, revealing the spectacular illuminated Vice City skyline, ocean reflections, and nighttime atmosphere. Mission: “Explore Vice City.”\n\nHUD: Consistent circular mini-map bottom-left, cash counter top-right, wanted stars, mission objectives, interaction prompts, and contextual notifications. Keep everything legible.\n\nVISUAL QUALITY: Premium AAA gameplay graphics, realistic character animations, believable NPC behavior, detailed vehicles, dynamic lighting, ray-traced reflections, natural movement, and seamless scene transitions.\n\nMake it feel like actual uninterrupted gameplay footage, not a slideshow or collection of cinematic clips. No character morphing, outfit changes, duplicated characters, unnatural physics, or artificial-looking environments. Preserve Jamie’s identity in every scene.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.3,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-1a76655c/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 霓虹都市的开放世界试玩片段 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《霓虹都市的开放世界试玩片段》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/78478529-368d-41c9-94f3-6b929c68eef6.mp4",
+    "source": {
+      "url": "https://x.com/mehvishs25/status/2125859663866679782",
+      "author": "@mehvishs25",
+      "author_url": "https://x.com/mehvishs25",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@mehvishs25",
+      "license_url": null
+    },
+    "added_at": "2026-11-28",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型为作者自述的 MAGI-2，未经独立核实。",
+      "zh-CN": "模型为作者自述的 MAGI-2，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-ac09eb92",
+    "status": "published",
+    "title": {
+      "en": "废墟骑士与三头犬",
+      "zh-CN": "废墟骑士与三头犬"
+    },
+    "summary": {
+      "en": "Inputs: @Image1 = my key art of the ruin and the Cerberus / @Image2 = the knight's character sheet / @Image3 = 3x3 depth-map grid…",
+      "zh-CN": "社区 MAGI-2 视频案例（@AwajiAqua）：废墟骑士与三头犬。"
+    },
+    "category": "omni-reference",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "omni-ref",
+      "视频"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Inputs: @Image1 = my key art of the ruin and the Cerberus / @Image2 = the knight's character sheet / @Image3 = 3x3 depth-map grid rendered from a gray-box previs\nSettings: 16:9 / 1080p / 15s / audio on / prompt enhance off\n\n@Image1 defines the location, the Cerberus, the hounds and the art style (not the camera framing). @Image2 defines Leon only.\n\n@Image3 is a 3x3 grid of linear depth maps of this exact shot (white = near, black = far), in time order from top-left to bottom-right. Use it only for depth, layout, occlusion, the Cerberus's four-legged body and its path down the steps, camera positions and the relative scale. Do not show any grayscale image, panel borders or the grid.\n\nA 15-second high-fantasy action shot in four cuts at a sunlit ancient ruin: a giant three-headed Cerberus, a four-legged wolf beast, roars, breathes violet-black flame, gallops down the stone steps on all four legs and is knocked back by the golden light wall of Leon's shield.\n\nStyle lock: the exact look of @Image1, a painting: dreamlike, ultra-detailed, semi-photoreal high fantasy, ancient ivory-and-gold ruins with two giant robed stone statues holding staffs on either side of wide stone steps, waterfalls behind, soft golden morning haze, sun shafts and glittering mist. Keep this painterly-photoreal finish, its color grade and its fine detail in every frame.\n\nThe Cerberus from @Image1: one giant three-headed wolf beast with long flowing white-silver fur, a crown of spiked golden horns on each head, glowing amber eyes, dark black-iron armor plates with gold trim on its back, shoulders and legs, and a faint pale-blue crystal glow in its chest. Its body is horizontal like a wolf's, carried on four thick legs. Scale: 5 meters at the shoulder and 10 meters long. Leon's head reaches only the height of its elbow, and one of its paws is as wide as Leon's shoulders.\n\nLeon from @Image2: a young knight with short brown hair, silver plate armor with sapphire-blue panels and a gold sun emblem on the chest, a royal-blue cape, a large silver kite shield with a golden sunburst crest (no face) strapped to his LEFT forearm, and a longsword in his RIGHT hand. The shield stays on his left arm in every shot.\n\nThe hounds: wolf-sized black iron-furred hounds with red eyes.\n\n[0s-4s | Roar] Wide low three-quarter shot from the front right of the steps, so the whole length of the Cerberus's body and all four legs are visible: it stands on all four paws planted at the top of the stone steps between the two statues, lowers its shoulders like a wolf about to pounce, stretches its three necks forward and roars with all three jaws wide open; the black hounds at the foot of the steps scatter to the left and right; chunks of stone fall from the arch behind it. Camera: slow dolly in.\n[4s-7s | Flames] Low-angle medium shot of the three heads, the front legs and chest visible below them: the heads swing down, jaws open wide, and pour out three streams of violet-black flame that roll down the steps; the fur ripples in the heat wave. Camera: slow push in.\n[7s-11s | Charge] Over Leon's right shoulder: the Cerberus bounds down the steps in a low four-legged gallop like a giant wolf, front paws landing halfway down so the steps crack and burst, and charges straight at Leon, growing until its body fills the frame; dust and stone fragments fly toward the camera. Camera: locked behind Leon, with ground shake on each footfall.\n[11s-15s | Claw and shield] Low wide angle from behind and to the right of Leon, with Leon and the whole Cerberus in the same frame: the Cerberus skids to a stop on its four paws, lifts ONE front paw high and slams its claws down at Leon while the other three paws stay on the ground; Leon braces behind the kite shield on his left arm, the golden sunburst crest flares and spreads into a round wall of golden light; the claw hits the light wall with a shockwave of gold sparks; the Cerberus is knocked back, sliding backward on all four paws with its three heads recoiling; Leon slides back one step and holds. Camera: static, strong shake on the impact.\nLight and color: warm low morning sun from behind the ruins through the haze, bright rim light on the white fur; the violet-black flames throw flickering purple light on the fur and stone; the shield wall glows warm gold. Base color ivory stone and golden haze, secondary white-silver fur and black iron, accent violet-black flame and the shield's gold.\nKeep: the Cerberus is a quadruped in every shot: it always stands, runs and fights on four legs like a wolf, its body stays horizontal, and it never rises onto its hind legs or stands upright like a bear or a person; exactly one Cerberus with exactly three heads; exactly one Leon; the shield on Leon's left arm; the same location as @Image1; the camera stays on the same side of the action. Do not introduce: text, subtitles, logos, watermarks, panel borders or numbers, a grey untextured 3D look, extra characters, extra heads, blood, gore. Audio: roars, roaring flames, cracking stone, a heavy impact and a metallic shield clang only; no music, no speech.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "omni-ref",
+      "duration_sec": 15.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-ac09eb92/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 废墟骑士与三头犬 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《废墟骑士与三头犬》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/338df081-e42e-475a-aed8-a312a5e5efe3.mp4",
+    "source": {
+      "url": "https://x.com/AwajiAqua/status/2125795267643589086",
+      "author": "@AwajiAqua",
+      "author_url": "https://x.com/AwajiAqua",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@AwajiAqua",
+      "license_url": null
+    },
+    "added_at": "2026-11-28",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型为作者自述的 MAGI-2，未经独立核实。",
+      "zh-CN": "模型为作者自述的 MAGI-2，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-70a5da83",
+    "status": "published",
+    "title": {
+      "en": "工业竞技场的机器人拳赛",
+      "zh-CN": "工业竞技场的机器人拳赛"
+    },
+    "summary": {
+      "en": "A premium futuristic robot boxing match inside a huge industrial arena. Two athletic humanoid robots stand opposite each other ins…",
+      "zh-CN": "社区 MAGI-2 视频案例（@VirgowatiShema）：工业竞技场的机器人拳赛。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "视频"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "A premium futuristic robot boxing match inside a huge industrial arena. Two athletic humanoid robots stand opposite each other inside a glowing circular ring. One robot is white and chrome, the other is matte black with orange illuminated details. They exchange extremely fast but believable boxing combinations: jab, block, dodge, body movement, counterpunch and spinning strike. Their feet maintain realistic contact with the floor and every movement has convincing mechanical weight. The camera moves around the ring with dynamic sports cinematography, alternating wide shots, close-ups of mechanical fists, slow-motion impact moments and tracking shots. Spectators appear only as abstract silhouettes. No visible damage or gore. Ultra HD, sharp colors, realistic metal textures, dramatic arena lighting, cinematic 1080p, 16:9.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 17.6,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-70a5da83/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 工业竞技场的机器人拳赛 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《工业竞技场的机器人拳赛》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/37d6aed9-cb7f-434d-986c-3b1194634388.mp4",
+    "source": {
+      "url": "https://x.com/VirgowatiShema/status/2125775625797632020",
+      "author": "@VirgowatiShema",
+      "author_url": "https://x.com/VirgowatiShema",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@VirgowatiShema",
+      "license_url": null
+    },
+    "added_at": "2026-11-28",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型为作者自述的 MAGI-2，未经独立核实。 提示词来自同一作者的关联回复：https://x.com/VirgowatiShema/status/2125779194303152500。",
+      "zh-CN": "模型为作者自述的 MAGI-2，未经独立核实。 提示词来自同一作者的关联回复：https://x.com/VirgowatiShema/status/2125779194303152500。"
+    }
+  },
+  {
+    "id": "cms-3a8e19c6",
+    "status": "published",
+    "title": {
+      "en": "荒漠中的超自然对决",
+      "zh-CN": "荒漠中的超自然对决"
+    },
+    "summary": {
+      "en": "DURATION: 30 SECONDS REFERENCE: @ image1 — Absolute protagonist identity, facial features, hairstyle, physique, and wardrobe. Main…",
+      "zh-CN": "社区 MAGI-2 视频案例（@aanggaamc）：荒漠中的超自然对决。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "视频"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "DURATION: 30 SECONDS\n\nREFERENCE:\n@ image1 — Absolute protagonist identity, facial features, hairstyle, physique, and wardrobe. Maintain full character consistency.\n\nVISUAL CORE:\nPremium Japanese live-action supernatural combat, grounded cinematic photorealism, authentic stunt performance, hyperkinetic martial arts, escalating momentum, extreme speed ramping, precision editorial cutting, dynamic bullet time, macro–micro impact freezes, physically integrated supernatural VFX, and cinematic DOF.\n\nENVIRONMENT:\nAn enormous ancient desert with towering sandstone formations, buried temple ruins, fractured monoliths, abandoned structures, and endless golden dunes.\n\nViolent winds carry fine sand across the battlefield. Harsh sunlight creates volumetric golden shafts, directional shadows, natural heat distortion, and immense atmospheric depth.\n\nENEMIES:\nSix supernatural desert serpents with armored scales, muscular elongated bodies, and enormous fangs.\n\nThree gigantic demonic scorpions with obsidian exoskeletons, articulated claws, and segmented venomous tails.\n\nOne colossal 35-meter demonic desert serpent with black-gold armored scales, curved horns, crimson eyes, and supernatural energy beneath its armor.\n\nTONE / MOOD:\nRelentless, savage, mythological, oppressive, explosive, increasingly chaotic, and overwhelmingly powerful.\n\n30-SECOND ACTION SEQUENCE\n\n[00:00–00:04] — DESERT AMBUSH\n\nThe protagonist sprints diagonally down a steep desert dune.\n\nThe sand behind him erupts.\n\nA gigantic serpent bursts from beneath the surface, opening its jaws toward his upper body.\n\nHe plants his leading foot, lowers his center of gravity, and slides beneath the incoming jaws.\n\nUsing his sliding momentum, he rotates his hips, plants one palm against the sand, and drives an explosive rising heel kick into the serpent's lower jaw.\n\nIMPACT — DUARR!\n\nMICRO FREEZE — TWO FRAMES.\n\nExtreme macro detail of heel-to-scale contact, localized compression, vibrating scales, and suspended sand particles.\n\nImmediate velocity restoration.\n\nThe serpent's head violently redirects upward, its body following through muscular inertia.\n\nThe protagonist lands, stumbles half a step through loose sand, recovers his balance, and accelerates.\n\nCAMERA:\n24mm ground-skimming frontal tracking, aggressive lateral interception, 85mm contact insert, explosive environmental pullback.\n\n[00:04–00:08] — PREDATOR INTERCEPTION\n\nTwo serpents emerge independently from opposite dunes.\n\nOne strikes toward his torso while another sweeps its tail across his legs.\n\nHe redirects the first serpent's head with both forearms, absorbing the collision through his shoulders before rotating away.\n\nHe jumps over the sweeping tail, retracts both knees, rotates his torso, and delivers a descending axe kick into the second serpent's skull.\n\nIMPACT — BOOOOM!\n\nThe creature's head crashes into the dune, erupting sand vertically.\n\nA third serpent attacks through the rising sand cloud.\n\nThe protagonist pivots, slips outside its bite trajectory, and delivers a compact elbow into its exposed jaw hinge.\n\nIMPACT — CRACK!\n\nThe serpent recoils sideways as he continues running through the collapsing sand cloud.\n\nCAMERA:\n35mm frontal overtaking pursuit, low-angle lateral tracking, descending diagonal crane, 70mm impact compression, rapid overhead reveal.\n\nEDITING:\nAggressive 4–8-frame contact inserts within readable full-body choreography.\n\n[00:08–00:12] — SCORPION COLLISION\n\nThree enormous demonic scorpions emerge from beneath the ruins.\n\nThe first swings its massive claw horizontally.\n\nThe protagonist ducks, plants both feet, and redirects the claw upward through forearm contact and shoulder rotation.\n\nHe steps inside its reach and drives a devastating punch into the exposed joint beneath its claw.\n\nIMPACT — THOOM!\n\nThe damaged claw collapses into the sand.\n\nA second scorpion thrusts its segmented tail downward.\n\nHe sidesteps the stinger as it penetrates the ground.\n\nUsing the embedded tail as a foothold, he compresses his supporting leg and launches upward.\n\nHis airborne rotation transitions into a spinning heel kick against the scorpion's armored head.\n\nIMPACT — DUARR!\n\nBULLET TIME ACTIVATION.\n\nA rapid 120-degree camera arc reveals exact heel-to-armor contact.\n\nSand grains, armor fragments, and vibrating exoskeleton plates become suspended.\n\nTwo-frame maximum-compression freeze.\n\nSudden kinetic release.\n\nThe scorpion rotates violently, crashing into and collapsing a sandstone column.\n\nCAMERA:\nGround-level stinger interception, vertical ascending pursuit, 120-degree bullet-time arc, aggressive 24mm destruction reveal.\n\n[00:12–00:16] — HYPERKINETIC DESERT CHAOS\n\nThe remaining serpents and scorpions converge with independent attack timing.\nThe protagonist accelerates through physically connected defensive and offensive movements.\n\nA serpent lunges.\n\nHe slips outside its jaws and drives a rising knee into its exposed lower head.\n\nTHUD!\n\nA scorpion claw approaches from the opposite direction.\nHe parries and redirects its momentum into an attacking serpent.\n\nCRAAASH!\n\nAnother serpent sweeps its tail toward his waist.\nHe performs an evasive aerial rotation, lands against a sloping sandstone surface, and rebounds toward the creature.\nHis flying side kick connects against its armored neck.\nDUARR!\nMICRO FREEZE.\nMACRO RELEASE.\n\nA directional sand shockwave erupts from the collapsing serpent.\n\nHe lands with bent knees, rolls beneath another descending stinger, and rises into a powerful upward elbow against the scorpion's exposed underside.\n\nBOOOOM!\n\nCAMERA:\nAggressive pendulum repositioning, frontal interception, ground-skimming FPV pursuit, elevated diagonal tracking, 160-degree collision orbit, rapid macro inserts.\nEDITORIAL MOMENTUM:\nAccelerating choreography interrupted by precise contact freezes, each releasing into increasingly violent acceleration.\n\n[00:16–00:20] — THE DESERT GOD AWAKENS\n\nThe entire desert trembles.\nAncient sandstone monuments collapse sequentially.\n\nAn enormous moving ridge approaches beneath the dunes.\n\nA colossal demonic serpent erupts vertically, rising above the ruins as millions of sand particles cascade from its scales.\nThe creature roars and drives its enormous head toward the protagonist.\n\nHe sprints directly toward it.\n\nThe serpent crashes into the ground.\n\nBOOOOOOM!\n\nA massive sand eruption expands across the battlefield.\n\nHe escapes the descending jaws by running diagonally along a collapsing sandstone slab.\n\nLaunching from its edge, he rotates his hips and delivers an airborne kick against the serpent's cheek armor.\n\nIMPACT — DUARR!\n\nThe serpent's head shifts slightly, its immense mass resisting the attack.\n\nThe protagonist rebounds backward, slides several meters across the sand, and recovers into a low defensive stance.\n\nCAMERA:\n18mm environmental scale reveal, aggressive frontal retreat, diagonal ascending tracking, 70mm impact compression, violent wide-angle pullback.\n\n[00:20–00:24] — BREAKING THE COLOSSUS\n\nThe colossal serpent coils around the protagonist, crushing surrounding sandstone structures.\n\nIt swings its armored tail horizontally.\n\nHe accelerates toward a fractured monolith, plants one foot against its surface, and performs an explosive wall-assisted aerial evasion.\n\nThe tail destroys the monolith beneath him.\n\nCRAAAAASH!\n\nHe lands against the serpent's moving body and sprints upward along its rising neck, dynamically balancing across shifting scales.\n\nThe serpent violently twists its head.\n\nHe jumps away, retracts his knees, and rotates into a descending double-foot strike against an exposed armor seam.\n\nFIRST MAJOR IMPACT — DUARR!\n\nEXTREME MICRO FREEZE.\n\n100mm macro captures scale deformation, vibrating armor, compressed sand, and supernatural energy beneath the damaged surface.\n\nTwo-frame impact hold.\n\nMACRO EXPANSION.\n\nThe camera explosively pulls backward into a 24mm environmental wide shot.\n\nA directional shockwave travels through the serpent's neck, fracturing armor plates sequentially.\n\nThe serpent crashes sideways through an ancient stone archway.\n\nThe protagonist rebounds toward the collapsing ruins.\n\nCAMERA:\nVertical scale tracking, body-mounted pursuit, 135-degree descending impact arc, extreme macro insert, explosive environmental expansion.\n\n[00:24–00:27] — KINETIC OVERDRIVE\n\nThe wounded serpent rises again.\n\nCrimson supernatural energy pulses through its fractured armor.\n\nIt launches one final full-body strike.\n\nThe protagonist accelerates across collapsing ruins, each footstep producing concentrated sand displacement.\n\nHis breathing intensifies, shoulders loosen, and hips lower.\n\nHe slips beneath the enormous jaws, plants his leading foot against solid sandstone, and transfers momentum through his ankle, knee, hips, torso, shoulder, and fist.\n\nHe drives a devastating rising punch beneath the serpent's exposed jaw.\n\nSECOND MAJOR IMPACT — BOOOOOOM!\n\nMICRO CONTACT FREEZE.\n\nExtreme close-up of fist-to-armor compression, progressive scale fractures, and suspended dust.\n\nMACRO ENVIRONMENTAL FREEZE.\n\nTime nearly stops across the battlefield.\n\nThe camera travels through a rapid 150-degree ascending bullet-time arc.\n\nThe protagonist remains naturally extended through the strike.\n\nThe serpent's head rotates upward, its neck follows, and its colossal body lifts from the dunes.\n\nSudden restoration of real-time velocity.\n\nDUAAAAARRR!\n\nAccumulated kinetic force detonates upward.\n\nA massive directional sand column erupts beneath the serpent.\n\nThe protagonist compresses his legs and launches himself after the airborne creature.\n\n[00:27–00:30] — FINAL EXECUTION: HEAVEN-SHATTERING KICK\n\nThe protagonist ascends alongside the airborne serpent.\n\nThe creature attempts one final desperate bite.\n\nHe twists outside its jaws, retracts his leading knee, counterbalances with both arms, and explosively rotates through his hips.\n\nHis extended heel connects against the previously fractured skull armor.\n\nFINAL IMPACT — COMPLETE BULLET TIME.\n\nEXTREME 100mm MACRO:\n\nHeel-to-scale contact.\nArmor compression.\nProgressive fractures.\nSuspended sand particles.\nVibrating fabric fibers.\nSupernatural pressure concentrated around the impact point.\n\nTWO-FRAME ABSOLUTE CONTACT FREEZE.\n\nThe camera violently expands from extreme macro into an enormous environmental wide shot.\n\nA dynamic 170-degree descending bullet-time arc reveals the protagonist suspended beside the colossal serpent.\n\nThe entire desert becomes momentarily still.\n\nSudden full-speed kinetic release.\n\nDUAAAAAAAAARRRRRR!\n\nThe serpent's fractured armor catastrophically collapses.\n\nIts enormous body is driven downward into the desert.\n\nA colossal directional shockwave expands across the dunes.\n\nSandstone formations fracture, buried ruins collapse, and a towering wall of sand erupts skyward.\n\nThe protagonist completes his airborne rotation, descends naturally, and lands in a controlled low stance.\n\nFINAL HERO SHOT:\n\nLow-angle 35mm lateral dolly toward a three-quarter close-up.\n\nHe slowly rises, breathing heavily as violent winds move his wardrobe and hair.\n\nBehind him, the colossal serpent disappears beneath collapsing dunes.\n\nThe enormous sand cloud expands across the horizon.\n\nHARD CUT TO BLACK.\n\nMASTER EXECUTION\n\nHUMAN PERFORMANCE:\nAuthentic live-action stunt choreography, flexible joints, natural spinal rotation, shoulder articulation, hip engagement, asymmetrical posture, reactive balance correction, muscular tension, and organic breathing.\n\nEvery movement flows naturally through physical momentum and realistic recovery.\n\nKINETIC CHAIN:\nEvery strike originates from believable foot placement, ground reaction force, weight transfer, hip rotation, torso engagement, limb acceleration, visible contact, force transfer, follow-through, and recovery.\n\nAdapt naturally to unstable sand, shifting terrain, moving creatures, and collapsing structures.\n\nENEMY BEHAVIOR:\nSerpents attack through muscular extension, coiling, lunging, constriction, tail sweeps, and aggressive head strikes.\n\nScorpions use articulated claws, defensive armor, lateral movement, and descending stingers.\n\nThe colossal serpent's mass creates delayed rotational reactions, powerful inertia, sequential body movement, and environmental displacement.\n\nIMPACT SYSTEM:\nEvery attack produces a distinct physical reaction corresponding to contact point, direction, intensity, and target mass.\n\nCompact strikes create localized recoil.\nRotational kicks produce sequential body displacement.\nSupernatural finishers generate directional shockwaves.\nEnvironmental destruction originates from physical collisions.\n\nBULLET-TIME SYSTEM:\nProgressively escalate from localized two-frame micro freezes into complex spatial bullet time.\n\nMid-sequence impacts introduce moving orbital bullet time.\n\nThe final three impacts combine extreme macro photography, environmental time suspension, dynamic camera movement, and explosive velocity restoration.\n\nFreeze at maximum compression, then immediately release accumulated momentum.\n\nCAMERA SYSTEM:\nAggressive frontal overtaking, ground-skimming pursuit, lateral interception, vertical ascending tracking, diagonal aerial descent, pendulum repositioning, partial orbital arcs, dynamic bullet-time traversal, extreme macro photography, and explosive environmental pullbacks.\n\nCamera movement continuously responds to attack trajectories, defensive reactions, collisions, and environmental destruction.\n\nLENS SYSTEM:\n18mm — Monumental desert scale.\n24mm — Environmental destruction and shockwaves.\n28mm — Hyperkinetic full-body combat.\n35mm — Dynamic close-range tracking.\n50mm — Character performance and spatial compression.\n70–85mm — Physical impact compression.\n100mm macro — Contact deformation, scale fractures, and micro-impact details.\n\nSHUTTER SYSTEM:\n180-degree shutter during continuous movement.\n90-degree shutter during rapid combat.\n45-degree shutter bursts during major impacts.\nTwo-frame freezes at maximum compression.\n\nCINEMATIC DOF:\nDynamic f/2.0–f/5.6 aperture according to subject distance, environmental scale, and combat readability.\n\nPrecise focal transitions between approaching threats, protagonist reactions, contact points, and environmental consequences.\n\nSOUND DESIGN:\nContinuous desert wind, shifting sand, creature breathing, armored scale friction, scorpion articulation, heavy footfalls, fabric movement, physical collisions, structural fractures, and environmental resonance.\n\nEvery impact has distinct acoustic weight.\n\nBullet time introduces localized acoustic compression, suspended low-frequency resonance, and explosive sound restoration.\n\nPhysical impacts form the rhythmic foundation. Continuous environmental ambience bridges every editorial cut.\n\nQUALITY:\nPremium grounded live-action cinematic photorealism, authentic Japanese supernatural stunt choreography, believable creature anatomy, physically integrated supernatural VFX, realistic destruction, organic motion blur, cinematic DOF, volumetric desert atmosphere, and overwhelming kinetic momentum.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 60,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-3a8e19c6/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 荒漠中的超自然对决 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《荒漠中的超自然对决》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/743193ed-d762-4336-b0d0-52453aec43ed.mp4",
+    "source": {
+      "url": "https://x.com/aanggaamc/status/2125654127535665301",
+      "author": "@aanggaamc",
+      "author_url": "https://x.com/aanggaamc",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@aanggaamc",
+      "license_url": null
+    },
+    "added_at": "2026-11-28",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型为作者自述的 MAGI-2，未经独立核实。 提示词来自同一作者的关联回复：https://x.com/aanggaamc/status/2125654132703060389。",
+      "zh-CN": "模型为作者自述的 MAGI-2，未经独立核实。 提示词来自同一作者的关联回复：https://x.com/aanggaamc/status/2125654132703060389。"
+    }
+  },
+  {
+    "id": "cms-bfa2c992",
+    "status": "published",
+    "title": {
+      "en": "紫色雷霆降临战场",
+      "zh-CN": "紫色雷霆降临战场"
+    },
+    "summary": {
+      "en": "DURATION: Exactly 15 seconds FORMAT: 16:9, 4K, 60fps GENRE: Action blockbuster VISUAL: Ultra-photorealistic live-action, ARRI Alex…",
+      "zh-CN": "社区 MAGI-2 视频案例（@Gwsubsa）：紫色雷霆降临战场。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "视频"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "DURATION: Exactly 15 seconds\nFORMAT: 16:9, 4K, 60fps\nGENRE: Action blockbuster\nVISUAL: Ultra-photorealistic live-action, ARRI Alexa 65, IMAX cinematic scale, anamorphic cinematography, physically realistic VFX.\nCHARACTER REFERENCE LOCK — IMAGE 1\nUse the uploaded female portrait as the absolute facial identity reference.\nTransform the illustrated character into a believable real human actress while preserving her recognizable facial characteristics:\nIdentical face shape and facial proportions.\nSame expressive almond-shaped eyes.\nSame nose, lips and natural facial details.\nDistinctive short black bob haircut with straight bangs.\nSame hair length, silhouette and fringe.\nNatural realistic skin texture, visible pores and subtle skin imperfections.\nShe is an adult woman with a fearless, confident expression.\nWARDROBE: Black fitted tactical action jacket, black combat trousers, black boots and fingerless tactical gloves. Functional, elegant, athletic. No armor, no crown, no fantasy costume.\nHer weapon is a long metallic staff infused with brilliant purple electrical energy.\nHer face, hairstyle, body proportions and outfit must remain identical throughout the entire sequence.\nENVIRONMENT\nA vast golden alpine grassland surrounded by autumn trees, natural rock formations and towering snow-covered mountains beneath dramatic golden-hour sunlight.\nFourteen identical-design hell monsters attack her. Charred black muscular bodies, enormous horns, dorsal spikes, glowing red eyes, molten-red cracks and massive claws.\nACTION SEQUENCE\n0.0–3.0s — PURPLE LIGHTNING BLITZ\nSTART MID-BATTLE!\nGround-level wide shot. Fourteen monstrous creatures charge toward the woman through the golden grass.\nShe instantly disappears in a violent purple lightning flash.\nWHIP PAN!\nShe materializes between the monsters, spinning her staff through three consecutive devastating strikes: horizontal smash, diagonal reversal, overhead crushing blow.\nEach impact launches monsters backward with realistic body momentum.\nPurple lightning illuminates her face. Grass, dirt and rocks explode outward.\n3.0–5.5s — TELEPORTATION COMBAT\nAggressive 180-degree camera orbit.\nThree monsters attack simultaneously.\nShe teleports behind the first, dodges the second monster’s enormous claw, then leaps above the third.\nMid-air, she performs a powerful spinning staff strike.\nSix translucent purple spectral staffs materialize around her, intercepting incoming monsters with synchronized strikes.\nShe lands in a low sliding stance, dragging her staff across the ground.\nA semicircular purple energy shockwave blasts through the surrounding enemies.\n5.5–8.0s — DIMENSIONAL RUPTURE\nExtreme close-up of her determined eyes.\nShe drives her staff into the earth.\nBOOM!\nPurple electrical fractures spread across the ground. Rocks rise into the air. Grass bends outward under the pressure.\nTwelve spectral staffs materialize in a rotating formation around her.\nShe pulls her weapon upward and swings horizontally.\nA gigantic purple dimensional rift tears open across the battlefield.\nMonsters are violently pulled into the rupture, disintegrating into black smoke and glowing particles.\nCamera rapidly pushes toward the rift, then whip-pans back to her.\n8.0–11.5s — TWELVE STAFF EXECUTION\nA massive horned monster leaps directly toward her.\nShe instantly teleports through its attack, appearing behind its back.\nTwelve spectral staffs orbit her at incredible speed.\nShe performs a rapid three-direction teleportation combo:\nLEFT — horizontal lightning strike.\nRIGHT — diagonal crushing strike.\nABOVE — devastating aerial downward strike.\nSimultaneously, the spectral staffs fire concentrated purple lightning projectiles at the remaining monsters.\nMultiple explosions illuminate the mountains.\nShe launches vertically into the sky, leaving a spiraling purple lightning trail.\n11.5–15.0s — DIVINE THUNDER ANNIHILATION\nEXTREME LOW-ANGLE SHOT!\nAll twelve spectral staffs merge into one colossal purple lightning staff above her.\nShe grabs the enormous weapon with both hands.\nPurple electrical storms spiral around her body and the weapon.\nShe plunges vertically toward the battlefield at supernatural speed.\nCAMERA FOLLOWS HER DESCENT!\nAt 13.2 seconds, the colossal staff SMASHES into the ground.\nCATASTROPHIC PURPLE THUNDER EXPLOSION!\nA gigantic circular shockwave tears through the golden grassland.\nRocks, earth and debris blast outward. Every remaining monster disintegrates into black smoke and glowing particles.\nAt 14.2 seconds, the camera rapidly pulls into an enormous aerial wide shot, revealing the expanding purple shockwave against the majestic snow-covered mountains.\nAt 14.8 seconds, purple lightning, dust and atmospheric debris engulf the frame.\nEND EXACTLY AT 15 SECONDS.\nCINEMATOGRAPHY\nExtremely kinetic Hollywood action cinematography.\nAggressive low-angle tracking shots.\nFast whip pans following teleportation.\nExtreme close-up facial shots.\nRapid 180-degree orbital movements.\nDynamic aerial pursuit shots.\nCrash zooms on weapon impacts.\nControlled speed ramps.\nDramatic perspective distortion.\nPrecise action-match cuts.\nEvery camera movement must follow the actual character movement. Maintain spatial continuity and readable choreography.\nPHOTOREALISM\nUltra-photorealistic human actress, natural skin pores, realistic facial anatomy, physically accurate hair movement, realistic fabric simulation, natural body mechanics.\nHollywood-grade practical lighting, volumetric atmosphere, realistic destruction physics, physically grounded explosions, detailed environmental interactions.\nGolden sunlight contrasts dramatically with electric purple lightning and molten-red monster details.\nNo anime aesthetics, no manga rendering, no illustration, no plastic CGI, no video-game appearance.\nAUDIO & MUSIC\n130 BPM orchestral-electronic fantasy action soundtrack.\nAggressive cinematic brass, powerful taiko percussion, rapid strings, deep sub-bass and escalating orchestral impacts.\nSynchronized sound effects:\nElectrical teleportation discharges.\nHeavy metallic staff impacts.\nMonster roars.\nExplosive shockwaves.\nCracking earth.\nPurple lightning thunder.\nMassive final cinematic BRAAAM.\nMusic escalates continuously throughout the 15-second sequence and reaches maximum intensity at the final impact.\nSTRICT CONTINUITY & NEGATIVE\nOne female protagonist only.\nPreserve the exact facial identity from IMAGE 1 in every shot.\nSame bob haircut, same bangs, same facial proportions, same outfit.\nNo face morphing, no gender transformation, no duplicate protagonist, no extra limbs, no deformed hands, no weapon duplication outside the specified spectral staffs.\nNo random teleportation, no disconnected choreography, no frozen poses, no static camera.\nNo subtitles, typography, logos or watermarks.\nACTION PRIORITY: Immediate combat → supernatural teleportation → spectral weapons → dimensional rupture → twelve-staff combat → colossal thunderstaff impact → catastrophic shockwave.\nEND EXACTLY AT 15 SECONDS, 16:9.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.2,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-bfa2c992/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 紫色雷霆降临战场 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《紫色雷霆降临战场》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/c25ef453-cf14-412c-82a3-0b188711a02d.mp4",
+    "source": {
+      "url": "https://x.com/Gwsubsa/status/2125723926001225871",
+      "author": "@Gwsubsa",
+      "author_url": "https://x.com/Gwsubsa",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@Gwsubsa",
+      "license_url": null
+    },
+    "added_at": "2026-11-28",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型为作者自述的 MAGI-2，未经独立核实。",
+      "zh-CN": "模型为作者自述的 MAGI-2，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-aa4fdb64",
+    "status": "published",
+    "title": {
+      "en": "从海滩到烟火的三段流行音乐短片",
+      "zh-CN": "从海滩到烟火的三段流行音乐短片"
+    },
+    "summary": {
+      "en": "A vibrant, high-end international pop music video montage about love and joy, 30 seconds, fast rhythmic editing with every cut on…",
+      "zh-CN": "社区 MAGI-2 视频案例（@MaAyyoub）：从海滩到烟火的三段流行音乐短片。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "视频"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "A vibrant, high-end international pop music video montage about love and joy, 30 seconds, fast rhythmic editing with every cut on the beat, many varied shots and angles, saturated vivid colors (hot pink, sunflower yellow, turquoise, tangerine orange, violet), golden sunlight, glossy premium music-video look, shot on ARRI Alexa with anamorphic lens flares and shallow depth of field.\nMain characters, identical in every shot: a young couple in their twenties — a woman with long curly dark hair in a flowing bright yellow sundress, and a man with short dark hair in an open light-blue linen shirt and white trousers.\n0-3s: extreme close-up, their hands intertwine, colorful confetti falls in slow motion against a clear turquoise sky.\n3-6s: wide aerial drone shot, the couple runs barefoot along a turquoise beach at golden hour, laughing, waves splashing.\n6-9s: medium tracking shot, they dance and spin through a narrow street of a colorful seaside town with pink bougainvillea and pastel walls.\n9-12s: low-angle shot, the woman throws her head back laughing, holding a bunch of pink and gold balloons, sun flare behind her.\n12-15s: fast whip-pan transition into a night rooftop party, neon pink and purple lights, the man twirls her, sparkles in the air.\n15-18s: slow-motion close-up, she blows a cloud of colored powder toward the camera, bursts of pink, orange and blue.\n18-21s: top-down overhead shot, they lie in a field of sunflowers smiling at each other.\n21-24s: handheld follow shot, she pulls him by the hand, running through a joyful festival crowd under string lights.\n24-27s: side-profile close-up, foreheads touching, magenta and orange sunset bokeh.\n27-30s: final wide shot on a cliff above the sea at sunset, they hug and spin, a huge burst of colorful fireworks fills the sky, camera cranes up.\nAudio: upbeat, euphoric, catchy international pop-dance track with a punchy beat, handclaps and joyful wordless 'oh-oh-oh' vocal hooks, cuts synced to the beat. No dialogue, no subtitles, no on-screen text, no logos.\n\nOverview: A high-end international pop music video about love and joy. A young couple sing an upbeat love song to each other and to camera across bright, colorful locations. Their singing voices and the music are generated together with the picture, so every sung word matches their lips exactly.\nFormat: 30 seconds, 16:9, fast cuts landing on the beat.\nReferences: @Image 1 and @Image 2 control the couple's faces, hair, wardrobe and bright color grade only; ignore their backgrounds and framing.\nShot timeline:\n0-8s: Medium close-up on a sunlit turquoise beach, the woman sings straight to camera, smiling, the man behind her joins on the second line. She sings: \"You paint my world in color, pink and gold and blue. Every day's a summer when I'm here with you.\"\n8-16s: Night rooftop with neon pink and purple lights, sparkles falling. The man sings to her face to face: \"Neon on the rooftop, sparkles in your eyes. Sunflowers and laughter underneath the sky.\"\n16-24s: Handheld tracking shot, they run hand in hand through a colorful city street at dusk under string lights; she turns to camera and sings: \"Running through the city, we don't stop tonight. Every little moment with you feels so right.\"\n24-30s: He spins her round and round as pink and orange colored powder bursts around them; both sing together, close-up cheek to cheek: \"Spin me round, round, round, don't let me touch the ground.\"\nSound: An euphoric summer pop-dance song at about 123 BPM with bright synths, four-on-the-floor kick, handclaps and warm bass. Clear radiant female lead vocal, warm male vocal on his lines, both voices together on the last line. Vocals clearly audible and in sync with the lips. No spoken dialogue.\nContinuity: Woman with long curly dark hair in a flowing bright yellow sundress; man with short dark hair in an open light-blue linen shirt and white trousers, identical in every shot. Saturated vivid colors (hot pink, sunflower yellow, turquoise, tangerine, violet), anamorphic flares.\nOn-screen text: none. No subtitles, no logos.\n\nOverview: The grand finale of a high-end international pop music video about love and joy. A young couple sing the final chorus of their love song at a sunset festival and end under fireworks. Their singing voices and the music are generated together with the picture, so every sung word matches their lips exactly.\nFormat: 30 seconds, 16:9, fast cuts landing on the beat.\nReferences: @Image 1 and @Image 2 control the couple's faces, hair, wardrobe and bright color grade only; ignore their backgrounds and framing.\nShot timeline:\n0-8s: Wide then medium shot at a vibrant open-air summer festival at sunset; the woman sings on a small flower-covered stage, the man in front of a cheering crowd sings with her. Both sing: \"You paint my world in color, pink and gold and blue.\"\n8-15s: Confetti cannons blast pink and gold, the crowd dances and claps; close-up of the woman singing joyfully to camera: \"Every day's a summer when I'm here with you.\"\n15-22s: He lifts her and twirls her on the beach at blue hour as glowing lanterns rise; both sing face to face: \"Oh-oh-oh, we're shining brighter, light it up so bright.\"\n22-28s: On a cliff above the sea at night, colorful fireworks explode behind them; close-up as they sing together: \"You paint my world in color, oh-oh-oh, this is love.\"\n28-30s: They hug and laugh, the camera cranes up into a sky full of giant colorful fireworks as the music ends on a final chord.\nSound: The same euphoric summer pop-dance song at about 123 BPM with bright synths, four-on-the-floor kick, handclaps and warm bass, crowd cheering under the music in the festival shots. Clear radiant female lead vocal with a warm male harmony, vocals clearly audible and in sync with the lips. No spoken dialogue.\nContinuity: Woman with long curly dark hair in a flowing bright yellow sundress; man with short dark hair in an open light-blue linen shirt and white trousers, identical in every shot. Saturated vivid colors (hot pink, sunflower yellow, turquoise, tangerine, violet), anamorphic flares.\nOn-screen text: none. No subtitles, no logos.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 90.5,
+      "fps": 25,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-aa4fdb64/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 从海滩到烟火的三段流行音乐短片 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《从海滩到烟火的三段流行音乐短片》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/4c18487f-1be1-4ff6-b4de-816645acfcd0.mp4",
+    "source": {
+      "url": "https://x.com/MaAyyoub/status/2125673356015927750",
+      "author": "@MaAyyoub",
+      "author_url": "https://x.com/MaAyyoub",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@MaAyyoub",
+      "license_url": null
+    },
+    "added_at": "2026-11-28",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型为作者自述的 MAGI-2，未经独立核实。 提示词来自同一作者的关联回复：https://x.com/MaAyyoub/status/2125673359295885406；https://x.com/MaAyyoub/status/2125673361980190830；https://x.com/MaAyyoub/status/2125673364882657285。",
+      "zh-CN": "模型为作者自述的 MAGI-2，未经独立核实。 提示词来自同一作者的关联回复：https://x.com/MaAyyoub/status/2125673359295885406；https://x.com/MaAyyoub/status/2125673361980190830；https://x.com/MaAyyoub/status/2125673364882657285。"
+    }
   }
 ]

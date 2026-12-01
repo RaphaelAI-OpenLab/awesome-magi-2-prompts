@@ -7063,5 +7063,963 @@
       "en": "作者自述使用 MAGI-2，未经独立核实。完整提示词来自同一作者在原帖下的回复 https://x.com/Kiber_Alla/status/2125596461802926122",
       "zh-CN": "作者自述使用 MAGI-2，未经独立核实。完整提示词来自同一作者在原帖下的回复 https://x.com/Kiber_Alla/status/2125596461802926122"
     }
+  },
+  {
+    "id": "cms-43612d68",
+    "status": "published",
+    "title": {
+      "en": "雨夜高架上的机甲对决",
+      "zh-CN": "雨夜高架上的机甲对决"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@MaAyyoub): 雨夜高架上的机甲对决.",
+      "zh-CN": "社区 MAGI-2 视频案例（@MaAyyoub）：雨夜高架上的机甲对决。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "科幻短片"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "# global_caption\n\ncore_caption:一段30秒、由10个镜头组成的电影级真人实拍科幻动作段落：一台红眼刃臂的黑曜石螳螂机甲从暴风云中坠落到雨夜霓虹城市的高架公路上，一架黑色战斗机在空中变形为炮铜色骑士机甲，两者挥刃对决，直到骑士将螳螂斩倒，情绪从震惊走向胜利。\nformat_and_structure:30秒，21:9，实时运动。10个镜头，硬切点在2.6秒、7.4秒、10.0秒、13.6秒、15.6秒、18.4秒、23.6秒、26.6秒和28.6秒。\nnarrative_and_emotional_design:安静的雨夜，然后螳螂坠地苏醒，战斗机赶到变形，双方对峙交锋，骑士一斩定胜负；情绪由体量、光线和配乐承载。\nvisual_design:商业大片胶片质感，变形宽银幕，胶片颗粒；深蓝与黑色夜景，品红和青色霓虹，橙色火花，红色机甲眼睛，高反差，湿润反光的表面；主光来自霓虹和路灯，雨丝和金属上有硬轮廓光；广角表现体量，特写用85mm焦段，亮光处有水平光晕；大雨，路面蒸汽。\naudio_design:持续的大雨声；音效与画面事件对应：撞击、变形机械声、刀刃交击、倒地声；音乐：约120 BPM的管弦电子混合动作配乐，深沉鼓点和低音铜管；无对白。\n\ncontinuity_requirements:红眼刃臂的黑曜石螳螂机甲始终是黑色装甲、两条刃臂和两只红眼 | 带金色面罩的炮铜色骑士机甲成形后始终是深灰装甲、金色面罩和右臂长刃 | 两者同框时螳螂在左、骑士在右 | 每个镜头都在下雨\n\n# reference_bank\n\n## reference_bank1\n\nreference_identifier:ref_mantis\nreference_type:character\nlabel:螳螂\nrole:从天而降并最终被击败的入侵者。\ndescription:红眼刃臂的黑曜石螳螂机甲\nappearance_or_design:约一百米高的昆虫形机甲，光亮的黑色装甲板，接缝透出细红光，三角形头部有两只大红眼，四条细腿带钢爪，胸前两条锯齿长刃前臂。\n\n## reference_bank2\n\nreference_identifier:ref_knight\nreference_type:character\nlabel:骑士\nrole:以战斗机形态赶到并赢得对决的守护者。\ndescription:带金色面罩的炮铜色骑士机甲\nappearance_or_design:先是一架哑光黑色三角翼战斗机，有金色座舱罩；变形后是约八十米高的人形机甲，深灰装甲，机翼构成肩部，头盔有发光金色面罩，右前臂可滑出一把直长刃。\n\n## reference_bank3\n\nreference_identifier:ref_city\nreference_type:setting\nlabel:霓虹城市\nrole:战场。\ndescription:雨水浸透、有一条八车道高架公路的霓虹城市\nappearance_or_design:夜晚密集的高楼，挂满没有文字的品红和青色霓虹，一条架在立柱上的八车道高架公路笔直穿过楼群，路上无车，湿沥青倒映霓虹。\n\n# shot_timeline\n\n## shot_timeline1\n\nshot_identifier:shot_01_red_streak\n\ntime_range_seconds:0.0 | 2.6\nscene_reference_identifier:ref_city\nshot_caption:雨水浸透、有一条八车道高架公路的霓虹城市在暴风雨中一片寂静；一道红光撕开低垂的云层，朝高架公路坠落；红光在下落中越来越亮。\ncamera_lighting_and_composition:全景，正面，在公路上的低角度，35mm广角，大景深；固定机位；公路在楼群之间通向画面中央，云层在上方三分之一；红光是画面中最亮的点。\nmotion_and_physical_logic:雨垂直落下。0.8秒起红光以稳定速度从画面顶部落向公路远端。\n\nreference_identifiers:ref_city | ref_mantis\n\naudio_event_identifiers:audio_rain_bed | audio_score\n\n## shot_timeline2\n\nshot_identifier:shot_02_impact\n\ntime_range_seconds:2.6 | 7.4\nscene_reference_identifier:ref_city\nshot_caption:切到红眼刃臂的黑曜石螳螂机甲重重砸落在公路上，呈蹲伏姿态；混凝土在它的爪下开裂，一圈雨水和尘土向外炸开；尘土落定后它抬起头，两只红眼亮起，盯着公路远方。\ncamera_lighting_and_composition:全景，左前方，低角度，35mm广角；固定机位；螳螂在左半边，公路在它身后延伸；楼宇的霓虹光照在它湿润的黑色装甲上。\nmotion_and_physical_logic:2.8秒它的爪子砸在沥青上。路面向外开裂，一圈水和尘土扩散后落下。身体沉入蹲伏，3.6秒停住。5.4秒到6.2秒头部抬起，6.2秒红眼亮起。\n\nreference_identifiers:ref_mantis | ref_city\n\naudio_event_identifiers:audio_rain_bed | audio_score | audio_impact\n\n## shot_timeline3\n\nshot_identifier:shot_04_jet_arrives\n\ntime_range_seconds:7.4 | 10.0\nscene_reference_identifier:ref_city\nshot_caption:切到带金色面罩的炮铜色骑士机甲，此时仍是战斗机形态，在楼群之间低空飞向高架公路；它倾斜转弯一次，然后在公路上方改平。\ncamera_lighting_and_composition:全景，左后方，与战斗机同高的平视角度，35mm广角；以战斗机的速度在其后方跟拍；霓虹楼宇从两侧飞掠而过；金色座舱罩反射着霓虹。\nmotion_and_physical_logic:战斗机直线飞行。8.2秒向右倾斜转弯，9.2秒改平。雨丝划过机翼。尾焰留下一道发光的轨迹。\n\nreference_identifiers:ref_knight | ref_city\n\naudio_event_identifiers:audio_rain_bed | audio_score\n\n## shot_timeline4\n\nshot_identifier:shot_05_transformation\n\ntime_range_seconds:10.0 | 13.6\nscene_reference_identifier:ref_city\nshot_caption:切到带金色面罩的炮铜色骑士机甲在公路上方展开；机翼向后折成肩部，双腿向下摆出，躯干立起；它以蹲伏姿态落在公路右侧。\ncamera_lighting_and_composition:中景，右侧面，低角度，35mm广角；缓慢向下摇，跟随机甲落到路面；霓虹光在移动的装甲板上闪烁。\nmotion_and_physical_logic:第一阶段，10.2秒到11.0秒：机翼向后摆并锁定为肩部。第二阶段，11.0秒到11.8秒：两条腿从机身向下展开。第三阶段，11.8秒到12.6秒：躯干立起，头盔从机头升起。12.8秒双脚落地，身体沉入蹲伏。\n\nreference_identifiers:ref_knight | ref_city\n\naudio_event_identifiers:audio_rain_bed | audio_score | audio_transform\n\n## shot_timeline5\n\nshot_identifier:shot_06_visor_blade\n\ntime_range_seconds:13.6 | 15.6\nscene_reference_identifier:ref_city\nshot_caption:切到带金色面罩的炮铜色骑士机甲；金色面罩亮起，一把笔直的长刃从右前臂滑出；它把刃低垂持住。\ncamera_lighting_and_composition:特写，左前方，平视角度，85mm焦段，浅景深；固定机位；焦点先在面罩上，随后是右下方的刃口；青色霓虹映在灰色装甲上。\nmotion_and_physical_logic:13.8秒面罩亮起金光。14.2秒到15.0秒长刃滑出到全长后停住。雨水从刃上流下。\n\nreference_identifiers:ref_knight\n\naudio_event_identifiers:audio_rain_bed | audio_score | audio_transform\n\n## shot_timeline6\n\nshot_identifier:shot_07_standoff\n\ntime_range_seconds:15.6 | 18.4\nscene_reference_identifier:ref_city\nshot_caption:切到霓虹高楼之间的高架公路；红眼刃臂的黑曜石螳螂机甲站在左边，带金色面罩的炮铜色骑士机甲站在右边，相隔很远，彼此对峙；螳螂展开两条刃臂；双方保持不动。\ncamera_lighting_and_composition:全景，右侧面，与路面同高的平视角度，35mm广角，大景深；固定机位；完全对称的构图，公路横贯画面，背后是楼群；左边是红眼，右边是金色面罩。\nmotion_and_physical_logic:16.2秒到17.2秒螳螂把刃臂向外向上展开。两者之间的沥青上升起蒸汽。雨垂直落下。\n\nreference_identifiers:ref_mantis | ref_knight | ref_city\n\naudio_event_identifiers:audio_rain_bed | audio_score\n\n## shot_timeline7\n\nshot_identifier:shot_08_clash\n\ntime_range_seconds:18.4 | 23.6\nscene_reference_identifier:ref_city\nshot_caption:切到红眼刃臂的黑曜石螳螂机甲和带金色面罩的炮铜色骑士机甲沿公路冲向对方；螳螂用右刃向下劈，骑士在画面中央用刃挡住；火花迸出，两把刃死死抵住。\ncamera_lighting_and_composition:全景，正面，在路面上的低角度，35mm广角；固定机位；螳螂在左，骑士在右，在中央相遇；迸发的橙色火花照亮两台机甲。\nmotion_and_physical_logic:18.6秒到19.6秒双方迈着三步沉重的步子向前冲，每一步都踩裂路面。19.8秒两刃相接。火花一次性向外喷溅后落下。双方身体停住，刃抵着刃，微微颤抖，雨水打在灼热的金属上化成蒸汽，一直僵持到23.6秒。\n\nreference_identifiers:ref_mantis | ref_knight | ref_city\n\naudio_event_identifiers:audio_rain_bed | audio_score | audio_clash\n\n## shot_timeline8\n\nshot_identifier:shot_10_decisive_cut\n\ntime_range_seconds:23.6 | 26.6\nscene_reference_identifier:ref_city\nshot_caption:切到带金色面罩的炮铜色骑士机甲从僵持中扭身脱出，把刃向上挥斩；红眼刃臂的黑曜石螳螂机甲的右刃前臂被斩断，落在公路上；骑士最后把刃高高举起。\ncamera_lighting_and_composition:中景，左侧面，低角度，35mm广角；固定机位；骑士在右半边，螳螂在左半边；斩口处一道明亮的火花线。\nmotion_and_physical_logic:23.8秒骑士向右跨步。24.2秒到24.8秒它的刃从低向高挥过。24.8秒螳螂的前臂断开落下，25.6秒砸在路面上弹起一次。骑士保持举刃。\n\nreference_identifiers:ref_mantis | ref_knight | ref_city\n\naudio_event_identifiers:audio_rain_bed | audio_score | audio_clash\n\n## shot_timeline9\n\nshot_identifier:shot_11_collapse\n\ntime_range_seconds:26.6 | 28.6\nscene_reference_identifier:ref_city\nshot_caption:切到红眼刃臂的黑曜石螳螂机甲向前倒在公路上；它的红眼熄灭；它静静躺在飞溅的水花中。\ncamera_lighting_and_composition:全景，左前方，贴近路面的低角度，35mm广角；固定机位；身体朝摄影机倒下；撞击激起一道雨水浪。\nmotion_and_physical_logic:26.8秒到27.6秒身体向前倾倒。27.6秒砸在沥青上，水一次性向外溅成一道浪。28.0秒眼睛暗下去。\n\nreference_identifiers:ref_mantis | ref_city\n\naudio_event_identifiers:audio_rain_bed | audio_score | audio_collapse\n\n## shot_timeline10\n\nshot_identifier:shot_12_knight_stands\n\ntime_range_seconds:28.6 | 30.0\nscene_reference_identifier:ref_city\nshot_caption:切到带金色面罩的炮铜色骑士机甲独自站在雨中的公路上，刃已垂下，身后是霓虹高楼；最后一秒它保持不动。\ncamera_lighting_and_composition:全景，正面，低角度，35mm广角，大景深；固定机位；骑士在画面中央，金色面罩是最亮的点，湿润的路面倒映着它的轮廓。\nmotion_and_physical_logic:28.8秒刃垂到身侧。装甲上升起蒸汽。雨水从肩上流下。\n\nreference_identifiers:ref_knight | ref_city\n\naudio_event_identifiers:audio_rain_bed | audio_score\n\n# audio_event_timeline\n\n## audio_event_timeline1\n\naudio_event_identifier:audio_rain_bed\nevent_type:ambient\n\ntime_range_seconds:0.0 | 30.0\nsource_reference_identifier:ref_city\naudio_caption:持续的大雨声和远处城市嗡鸣。\nsynchronization_note:贯穿全片。\n\n## audio_event_timeline2\n\naudio_event_identifier:audio_score\nevent_type:music\n\ntime_range_seconds:0.0 | 30.0\naudio_caption:约120 BPM的动作配乐：合成器脉冲开场，撞击时鼓点进入，交锋时重击，斩击时终止和弦。\nsynchronization_note:鼓点在2.8秒，重击在19.8秒，终止和弦在24.8秒。\n\n## audio_event_timeline3\n\naudio_event_identifier:audio_impact\nevent_type:sound effect\n\ntime_range_seconds:2.6 | 4.2\nsource_reference_identifier:ref_mantis\naudio_caption:音爆接着巨大的金属撞击和沥青开裂声。\nsynchronization_note:落在2.8秒爪子触地。\n\n## audio_event_timeline4\n\naudio_event_identifier:audio_transform\nevent_type:sound effect\n\ntime_range_seconds:10.2 | 15.0\nsource_reference_identifier:ref_knight\naudio_caption:装甲板锁定的机械声、液压声、落地声和刃滑出的金属鸣响。\nsynchronization_note:落地声在12.8秒，刃鸣在14.2秒。\n\n## audio_event_timeline5\n\naudio_event_identifier:audio_clash\nevent_type:sound effect\n\ntime_range_seconds:19.8 | 25.6\nsource_reference_identifier:ref_knight\naudio_caption:钢铁相击的鸣响、刃相抵的摩擦声、斩切声和断臂落地声。\nsynchronization_note:交击在19.8秒，斩切在24.8秒，落地在25.6秒。\n\n## audio_event_timeline6\n\naudio_event_identifier:audio_collapse\nevent_type:sound effect\n\ntime_range_seconds:27.6 | 28.6\nsource_reference_identifier:ref_mantis\naudio_caption:巨大金属身躯砸在湿沥青上的轰响和水花声。\nsynchronization_note:落在27.6秒。\n\ngeneration_requirements:纯文本生成 | 切点：9个 | 台词：0句 | 画面文字：0个 | 风格：照片级真实的电影真人实拍 | 只有两台机甲，没有人和车辆",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 25,
+      "resolution": "720p",
+      "aspect_ratio": "2.35:1",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-43612d68/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 雨夜高架上的机甲对决 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《雨夜高架上的机甲对决》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/947fadb8-7806-4a1c-a9ae-d6bcded35f22.mp4",
+    "source": {
+      "url": "https://x.com/MaAyyoub/status/2125765023653843175",
+      "author": "@MaAyyoub",
+      "author_url": "https://x.com/MaAyyoub",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@MaAyyoub",
+      "license_url": null
+    },
+    "added_at": "2026-12-01",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型 MAGI-2 为作者自述，未经独立核实。 提示词来自作者在原帖下的回复：https://x.com/MaAyyoub/status/2125765027219067080",
+      "zh-CN": "模型 MAGI-2 为作者自述，未经独立核实。 提示词来自作者在原帖下的回复：https://x.com/MaAyyoub/status/2125765027219067080"
+    }
+  },
+  {
+    "id": "cms-43073406",
+    "status": "published",
+    "title": {
+      "en": "暖阳下的韩剧式告白",
+      "zh-CN": "暖阳下的韩剧式告白"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@johnAGI168): 暖阳下的韩剧式告白.",
+      "zh-CN": "社区 MAGI-2 视频案例（@johnAGI168）：暖阳下的韩剧式告白。"
+    },
+    "category": "dialogue-lip-sync",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "爱情短片"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "韩剧高光浪漫告白 导演提示词\nDuration：15秒\nAspect ratio：16:9横屏\nOverall style：高质感韩式浪漫电影实拍，35mm 胶片质感，暖金色午后秋阳自然逆侧光（约 5200K），通透浅景深与柔美散景，真实皮肤肌理、清澈眼神高光与随微风轻扬的发丝；情绪张力饱满，女主明媚灿烂如阳光炸开，男主被直球击中瞬间失神，形成极致浪漫反差；每个镜头开场人物已在呼吸与动作中，严禁静止发呆开场，严禁任何字幕、花字和水印。\n\nSUBJECT / 角色与道具绑定：\n@图片1 命名为【男主】，人物面容、发型、体型与全套着装严格以角色卡为准，全片保持一致，不额外描述或更改穿着；\n@图片2 命名为【女主】，人物面容、发型、体型与全套着装严格以角色卡为准，全片保持一致，不额外描述或更改穿着；\n（@只在此处声明一次，正文与负面约束严禁再出现@或图片编号，一律使用中文角色名指代）\n比例与状态约束：【男主】明显高于【女主】（约半个头至一头身高差），两人面对面站立，间距约 1.2 米；【女主】全程仰头望向【男主】，【男主】全程垂眸俯视【女主】。\n\nENVIRONMENT / 空间轴线：\n欧式老城石砌高台街角，日外午后暖阳。空间轴线全程严格锁定：【女主】始终在画左、面朝画右，【男主】始终在画右、面朝画左。背景为暖灰色老石墙、铁艺栏杆、复古路牌、球形街灯与远处沐浴在金光里的秋日坡地树林。午后暖金色斜阳从画右后上方洒下，照亮两人脸颊与发梢轮廓，营造极具宿命感与心动感的浪漫光影。\n\nAUDIO / 声音与台词位置，严格按时间：\n- 0.0s-2.5s：轻柔的午后户外微风与极远处微弱城市环境音。\n- 0.7s-2.2s：【女主】（韩语原声，清亮甜润、带着满溢笑意与直球告白的雀跃气音）\"사랑해요\"\n- 2.6s-15.0s：切到【男主】愣神特写的瞬间，清澈空灵的电吉他分解和弦原创浪漫抒情配乐准点切入（纯器乐无人声），旋律温柔流淌并缓缓推升至片尾，定格心跳漏拍的瞬间。\n\n--------------------------------------------------------------------------------\n\nSHOT 1（0.0s-2.6s）| 【女主刹那灿烂·韩语直球告白】\nSubject：【女主】（画右边缘带入虚化的【男主】肩部轮廓）\nAction：0.0s 开场时【女主】正歪着头仰望【男主】，眼底蓄满藏不住的欢喜与俏皮期待，嘴角已经轻轻勾起、胸口带着轻快的吸气微抬；0.7s 刹那间整张脸像被阳光瞬间点亮——她头颈顺着情绪俏皮地向右上方再轻歪并微点一下，嘴角毫不保留地向两侧大幅扬开，颧骨苹果肌饱满高高顶起，双眼瞬间笑弯成闪亮亮的月牙，带着毫无畏惧的明媚与甜蜜，清脆响亮地朝【男主】说出韩语\"사랑해요\"；2.2s-2.6s 尾音刚落，她嘴角依然灿烂地大大咧开、露出明亮整齐的上齿，整个人在阳光下发光般洋溢着热烈的喜悦，眼神亮晶晶地直盯着【男主】不躲不闪。\nEnvironment：暖灰色石墙在浅景深下柔化，金色午后阳光直直洒满【女主】扬起的脸庞与笑弯的眉眼，发丝在微风中轻晃泛着金边。\nCamera：85mm 过肩中近景 (OTS Medium close-up)，机位在【男主】右肩后方略微俯拍，极轻微手持呼吸感 (Subtle handheld breathing)，稳稳接住她刹那绽放的灿烂神采。\nStyle：清透暖金胶片影调，真实皮肤纹理与明亮眼神光，突出青春感与扑面而来的浪漫生命力。\nPerformance / Dialogue：0.7s-2.2s【女主】朝画右的【男主】说出韩语台词「사랑해요」，口型必须与韩语四个音节逐字精准同步 (Lip-sync)：\"sa\" 轻启笑口 → \"rang\" 嘴角张开扬起 → \"hae\" 颊肌顶高、嘴角拉满灿烂弧度 → \"yo\" 双唇轻圆收音后立刻顺势定格在明媚大笑上。\nConstraints：严格保持【女主】面容与角色卡一致；韩语四音节口型自然流畅不生硬；笑容必须彻底舒展灿烂，严禁拘谨抿嘴或苦情压抑。\n\nSHOT 2（2.6s-5.6s）| 【男主被击中·心跳漏拍愣神】\nSubject：【男主】（画左下前景带入虚化的【女主】侧发轮廓）\nAction：2.6s 正反打硬切 (Shot-reverse-shot hard cut)，【男主】被这句突如其来、灿烂到耀眼的韩语告白彻底击中——整个人瞬间像时间暂停一样定住，原本平静垂眸的眼神骤然微微睁大、瞳孔一瞬不瞬地锁死在【女主】脸上，眉心极轻微地向内拢起一丝难以置信的震动，呼吸明显停顿了一拍；3.8s-5.6s 他一眨不眨地凝视着眼前的她，嘴唇微闭轻抿、下颌略紧，脸颊在暖阳下毫无防备地僵在原地，眼神里翻涌着措手不及的错愕与心脏被猛然撞击后的空白感。\nEnvironment：背景街景化作柔和的暖棕与深蓝光斑，午后暖阳斜斜照亮【男主】一侧鼻梁与眼底，另一侧落入细腻阴影，光影层次极富电影浪漫张力。\nCamera：85mm 过肩面部特写 (OTS Close-up)，机位在【女主】左肩后方微仰拍，极缓慢平滑推近约 3 厘米 (Ultra-slow push-in / Dolly in)，将观众拉进他失神震动的内心瞬间。\nStyle：极浅景深聚焦【男主】双眼，睫毛、瞳孔倒影与肌肤细节清晰真实。\nPerformance / Dialogue：无台词；表演核心是\"猝不及防的静止感\"——前 2 秒完全不眨眼、呼吸屏住，第 4.8 秒鼻翼极轻微一动、轻吸半口气，情绪全压在骤然定住的眼神里。\nConstraints：严格保持【男主】面容与角色卡一致；严禁夸张张嘴或大幅度摇头，用极度克制的静止与女主的灿烂形成强烈戏剧反差。\n\nSHOT 3（5.6s-8.6s）| 【女主沐光盛放·无畏甜笑】\nSubject：【女主】\nAction：5.6s 硬切回【女主】干净的中近景，她此刻下巴自信又俏皮地微微扬起，头从轻歪缓缓回正一点又随呼吸轻灵微晃，整张脸迎着金色阳光灿烂盛放；6.3s-7.6s 她自然轻眨一次眼，笑意不仅毫无退怯，反而更明亮地溢满整双眼睛——下眼睑弯出满满的笑弧，双颊苹果肌高高扬起，嘴角大大绽开露出明朗的露齿大笑，带着\"我就这么勇敢说出口了\"的笃定、灵动与满心欢喜；7.6s-8.6s 她仰头亮晶晶地望着【男主】，笑眼弯弯、发丝随微风轻拂脸颊，整个人美得耀眼又真挚。\nEnvironment：午后暖金阳光正面偏侧洒满她的眉眼与脸颊，背景老石墙与天空彻底虚化，空气中透出温暖清透的浪漫光晕。\nCamera：85mm 面部中近景 (Medium close-up)，平视略微仰拍，柔和极轻的手持呼吸感 (Subtle handheld breathing)，无前景遮挡，让她的灿烂笑容撑满整个画面。\nStyle：韩式浪漫电影高光色调，肤色暖润通透，瞳孔里映出灿烂阳光。\nPerformance / Dialogue：无台词；保持发自内心的灿烂露齿笑，眼波流转、自然呼吸与轻盈眨眼，绝不僵硬定格。\nConstraints：与 SHOT 1 的【女主】五官、发型、光线方向完全统一；笑容自然有感染力，嘴型与牙齿结构自然不崩坏。\n\nSHOT 4（8.6s-11.6s）| 【男主心防融化·深情暗涌】\nSubject：【男主】（画左下前景保留虚化的【女主】发丝边缘）\nAction：8.6s 硬切回【男主】更紧的面部特写，被她那毫无保留的灿烂笑容持续照耀着，他的视线一寸也移不开；9.2s 眉心那抹错愕的微皱悄悄化开，紧绷的下颌线缓缓松动一丝，眼眶底端泛起一层温柔而滚烫的微光（绝不落泪），目光从震撼慢慢沉入深不见底的心动与珍视；10.4s-11.6s 他喉结极轻地上下滚动一次，像是把千言万语都咽回心底，紧抿的唇瓣在中央微不可察地松开一条极细的缝，整个人在安静中彻底沦陷在这一刻的浪漫里。\nEnvironment：背景完全融化成深浅交织的暖金暗调散景，面部光影立体细腻。\nCamera：100mm 极近面部特写 (Tight close-up)，极缓慢平滑推进 (Ultra-slow push-in / Dolly in)，焦点死锁双眼，推高无声胜有声的心动峰值。\nStyle：电影胶片细腻肤质与眼眸微光，与 SHOT 2 保持严密一致的色调与光位。\nPerformance / Dialogue：无台词；严格呈现\"错愕消融 → 眼底起光 → 喉结轻吞 → 唇缝微松\"的递进微表情，深情克制不流泪。\nConstraints：严格保持【男主】身份与光影连续；视线始终锁定向左下方的【女主】，严禁瞟向镜头。\n\nSHOT 5（11.6s-15.0s）| 【秋日高台静默对望·时间定格】\nSubject：【女主】与【男主】双人全身同框\nAction：11.6s 硬切拉出全景，两人依旧面对面立在阳光洒满的石砌高台上——画左的【女主】微微仰着头、脸上还留着明媚笑意望着他，画右的【男主】微微垂首、一动不动地静静回望她，两人之间仿佛笼罩着一层旁人无法打扰的浪漫结界；12.4s-15.0s 高台下方远处的石阶上，一两名普通路人神态如常地走过阶梯，微风轻拂远处金黄秋林的树梢，世界的流动与高台上纹丝不动的两人形成唯美对照，画面平稳延展至 15.0 秒余韵收尾。\nEnvironment：欧式石墙、画左复古黑色路牌、画右经典球形街灯、石阶与铁栏杆完整入画，远处秋日山坡树林在午后金光与薄雾中层叠展开，地面拉出长长的暖阳斜影。\nCamera：35mm 落地固定机位全景 (Locked-off wide shot)，隔阶平视远拍，机位完全静止不推拉不摇移，以克制辽阔的电影构图收束这段心动瞬间。\nStyle：35mm 胶片宽广景深与温暖秋日色温，电影经典名场面收尾质感。\nPerformance / Dialogue：无台词；两人保持自然站姿与轻缓呼吸，彼此目光牢牢相接，不刻意摆拍。\nConstraints：严格锁定画左【女主】、画右【男主】的空间轴线与身高差；路人仅作自然远景陪衬，绝不遮挡两位主角；严禁广角畸变。\n\n--------------------------------------------------------------------------------\n\nNEGATIVE / 全片负面约束：\n静止发呆开场，任何字幕、文字、水印、Logo、UI界面，跨镜头换脸，人物身份漂移，服装造型变化，身高比例错乱，空间轴线左右反转，女主表情拘谨严肃，苦情悲伤，僵硬假笑，男主夸张瞪眼，提前落泪，目光看镜头，韩语口型与台词不同步，多手多指，肢体穿模，塑料CG皮肤，过度磨皮，动漫渲染，广角畸变，镜头闪烁跳帧。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.2,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-43073406/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 暖阳下的韩剧式告白 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《暖阳下的韩剧式告白》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/fcf92f10-3380-40ee-9315-a619526394f5.mp4",
+    "source": {
+      "url": "https://x.com/johnAGI168/status/2125578530272821680",
+      "author": "@johnAGI168",
+      "author_url": "https://x.com/johnAGI168",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@johnAGI168",
+      "license_url": null
+    },
+    "added_at": "2026-12-01",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型 MAGI-2 为作者自述，未经独立核实。 提示词来自作者在原帖下的回复：https://x.com/johnAGI168/status/2125578676754366859",
+      "zh-CN": "模型 MAGI-2 为作者自述，未经独立核实。 提示词来自作者在原帖下的回复：https://x.com/johnAGI168/status/2125578676754366859"
+    }
+  },
+  {
+    "id": "cms-426b111e",
+    "status": "published",
+    "title": {
+      "en": "秋日列车上的速写本",
+      "zh-CN": "秋日列车上的速写本"
+    },
+    "summary": {
+      "en": "Exquisitely detailed hand-drawn anime with traditional painted backgrounds, delicate linework, golden autumn colors and subtle cha…",
+      "zh-CN": "社区 MAGI-2 视频案例（@airina_xyz）：秋日列车上的速写本。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "手绘动画"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Exquisitely detailed hand-drawn anime with traditional painted backgrounds, delicate linework, golden autumn colors and subtle character animation. An original young adult woman with short black hair, a mustard-yellow coat and a red scarf travels on an old countryside train.\n00:00–00:04: Extreme close-up of an autumn maple leaf pressed against the moving train window before the wind carries it away.\n00:04–00:09: Wide aerial tracking shot of a cream-and-green train winding through a vast golden forest.\n00:09–00:14: Interior profile shot of the woman watching the scenery, shifting sunlight passing across her face.\n00:14–00:19: Over-the-shoulder shot as she opens a small notebook and sketches the mountains outside.\n00:19–00:24: Exterior low-angle shot as the train crosses a stone bridge above a glittering river, scattering autumn leaves.\n00:24–00:30: Close-up of her sketchbook. A real maple leaf blows through the slightly open window and lands precisely on her drawing. She smiles.\nRich layered backgrounds, natural parallax, consistent character design, convincing wind and cloth movement. SFX: rhythmic railway sounds, rustling leaves, pencil strokes and gentle wind. No music or dialogue.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-426b111e/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 秋日列车上的速写本 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《秋日列车上的速写本》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/e2c436c9-3421-4a8d-90e9-9bca67b8b76c.mp4",
+    "source": {
+      "url": "https://x.com/airina_xyz/status/2125737839417872491",
+      "author": "@airina_xyz",
+      "author_url": "https://x.com/airina_xyz",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@airina_xyz",
+      "license_url": null
+    },
+    "added_at": "2026-12-01",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型 MAGI-2 为作者自述，未经独立核实。",
+      "zh-CN": "模型 MAGI-2 为作者自述，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-59894827",
+    "status": "published",
+    "title": {
+      "en": "湿地动物的悬崖闹剧",
+      "zh-CN": "湿地动物的悬崖闹剧"
+    },
+    "summary": {
+      "en": "CHARACTER LOCK Style: premium 3D animated comedy film, Pixar/Illumination quality, glossy soft-light render, rich saturated colour…",
+      "zh-CN": "社区 MAGI-2 视频案例（@AskChief_Leo）：湿地动物的悬崖闹剧。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "三维动画"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "CHARACTER LOCK Style: premium 3D animated comedy film, Pixar/Illumination quality, glossy soft-light render, rich saturated colours, sunny wetland valley with tall green reeds and brown cattails, crisp blue sky with fluffy clouds, 16:9, cinematic 24fps, dynamic but readable camera, fast slapstick timing, no text, no subtitles. Characters (keep identical in every shot): FROG – chubby bright-green frog, huge glossy red lips, bulging yellow eyes, dramatic over-the-top expressions. PIG – small round pink piglet, big ears, shiny pink skin, cute curly tail. HAMSTER – tiny orange-and-cream hamster, huge black eyes, round cheeks. WOLF – grumpy grey wolf with thick shaggy fur, light-grey belly, pale eyes, villain scowl, eyes pop out like ping-pong balls when shocked. HYENA – goofy spotted brown hyena with a messy hair bun on top of her head, buck-toothed grin, spiral-eyed when dizzy. Sound (always): loud, crisp, full-range cinematic cartoon mix — punchy whooshes, boings, splats, thuds, squeaks, cartoon voices (gasps, yells, giggles, screams, no words), bright orchestral comedy score, deep clean bass, no muffled audio.  \nClip 1 – Cliff & eagle (0:00–0:12)  \nHigh on a mossy cliff edge above a wide wetland valley, a twig nest with big speckled eggs. FROG clings to the rock, stretching for the eggs with greedy eyes; PIG and HAMSTER peek over the ledge behind him. A huge bald eagle dives out of the clouds straight at camera, wings spread wide, and snatches PIG in its talons; PIG grabs FROG's leg, HAMSTER clings on top — a dangling chain of three swinging through the open sky. The chain slips loose: all three plunge down the vertical cliff face, bouncing off the rock wall in fast tumbling shots, then smash into the wall in a cartoon pile — HAMSTER on PIG on FROG — and peel off, flipping downward. Sound: eagle screech, wind rush, wing flaps, squeals and frog scream, fast rock bonks, comic slide-whistle fall.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 12.3,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-59894827/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 湿地动物的悬崖闹剧 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《湿地动物的悬崖闹剧》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/29609bdc-b8b8-4d76-a612-166421f1a6d2.mp4",
+    "source": {
+      "url": "https://x.com/AskChief_Leo/status/2125608844764262805",
+      "author": "@AskChief_Leo",
+      "author_url": "https://x.com/AskChief_Leo",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@AskChief_Leo",
+      "license_url": null
+    },
+    "added_at": "2026-12-01",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型 MAGI-2 为作者自述，未经独立核实。 提示词来自作者在原帖下的回复：https://x.com/AskChief_Leo/status/2125608986536002042",
+      "zh-CN": "模型 MAGI-2 为作者自述，未经独立核实。 提示词来自作者在原帖下的回复：https://x.com/AskChief_Leo/status/2125608986536002042"
+    }
+  },
+  {
+    "id": "cms-ded77551",
+    "status": "published",
+    "title": {
+      "en": "校园走廊里的念力定格",
+      "zh-CN": "校园走廊里的念力定格"
+    },
+    "summary": {
+      "en": "In a telekinetic action scene, a South Korean high school girl in a white short-sleeved shirt and gray pleated skirt stands calmly…",
+      "zh-CN": "社区 MAGI-2 视频案例（@Gwsubsa）：校园走廊里的念力定格。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "奇幻短片"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "In a telekinetic action scene, a South Korean high school girl in a white short-sleeved shirt and gray pleated skirt stands calmly in the middle of a corridor. She is being attacked from both sides; some attackers, wearing brown school uniform jackets, wield short sticks, while others are dressed as black ninjas, creating a tense standoff in the corridor. As the enemies rush towards her, the girl unleashes a powerful telekinetic attack. Suddenly, everything around her enters a state of weightlessness and time freezes. Dozens of items—open textbooks, notebooks, a red soda can, and a wooden school chair—leave the ground, perfectly suspending themselves in mid-air. The attackers, in their lunging movements, are frozen in mid-air by an invisible force. Paper pages, scraps of paper, and dust float and swirl around her weightlessly. The camera slowly zooms in on the girl, perfectly freezing the chaotic corridor in the telekinetic-induced state of stillness and suspension. In the extreme stillness of the slowly zooming-in, frozen image, the girl's calm eyes narrow slightly. Immediately afterward, she calmly raised her right hand, her fingers loosely clenched, and then made a light yet decisive flick of her sleeve to either side of her body. In an instant, frozen time and gravity seemed to explode with this subtle gesture. A low rumble echoed in the air, and dozens of objects that had been suspended in mid-air—a heavy wooden school chair, scattered textbooks, even the red soda can—transformed into a dense projection, carrying powerful air currents, and were precisely launched towards the enemies attacking from both sides. At the same time, an invisible circular psychic shockwave violently spread out from the girl. The brown-uniformed attackers and black-clad ninjas, who had been frozen in mid-air, were instantly struck by this immense force, their bodies jolted violently, and they were sent flying backward like kites with broken strings to either end of the corridor. As gravity instantly returned, the wooden chairs shattered upon impact, textbooks scattered into a flurry of pages, and with the dull thud of heavy objects hitting the ground, the attackers collapsed onto the corridor floor, incapacitated. Silence returned to the corridor, broken only by countless tattered papers and fine dust drifting slowly in the air. The aftershocks of the shockwave ruffled the girl's bangs and hair. She remained composed, not even glancing at her fallen opponent. The girl slowly lowered her right hand, raised her slender left, and gracefully and calmly tucked a strand of black hair behind her ear, revealing her delicate and serene profile. The camera froze on this moment, the white papers falling around her like snowflakes, highlighting her still figure in a white short-sleeved shirt and gray pleated skirt. Then, the image faded out.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.2,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-ded77551/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 校园走廊里的念力定格 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《校园走廊里的念力定格》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/471b4834-cd9c-4a3c-96e9-d2ca8581e82f.mp4",
+    "source": {
+      "url": "https://x.com/Gwsubsa/status/2125726369917350176",
+      "author": "@Gwsubsa",
+      "author_url": "https://x.com/Gwsubsa",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@Gwsubsa",
+      "license_url": null
+    },
+    "added_at": "2026-12-01",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型 MAGI-2 为作者自述，未经独立核实。",
+      "zh-CN": "模型 MAGI-2 为作者自述，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-dfdf12b6",
+    "status": "published",
+    "title": {
+      "en": "从实验桌到 Kimi 字标",
+      "zh-CN": "从实验桌到 Kimi 字标"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@TATALAB_AI): 从实验桌到 Kimi 字标.",
+      "zh-CN": "社区 MAGI-2 视频案例（@TATALAB_AI）：从实验桌到 Kimi 字标。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "复刻 kimi K3 概念宣传片\n制作一支 30 秒、16:9 横屏的 Kimi K3 科技预热视频。用实验桌上的实拍动作、纸面图像和物理现象，讲清楚一个变化：零散的信息经过观察、测量和对齐，显露出原先看不见的秩序。全片从一张摆满材料的工作台开始，以一个安静、清晰的 KIMI 字标结束。观众应当能从画面里看懂这场变化，无需旁白解释。\n\n【产品理念】\n\n这支片把推理拍成一个可以看见的过程。研究者先收集线索，再通过对照、测量、叠加和验证，找出线索之间的关系。开头的材料各自独立。中段的圆环、刻度和场线反复出现，逐渐建立联系。后半段的铁粉受看不见的力牵引，从散乱的颗粒排列成清楚的弧线。最后，场线淡出，只留下一个可以辨认的名字。\n\n让“把复杂的问题看清楚”贯穿三个可见的动作：手从一堆材料里取出一件，手把两张透明片对齐，散落的铁粉自行排成结构。观众先看到人的观察和判断，再看到规律通过材料显现。KIMI 在结尾出现，作为整个推理过程的落点。\n\n【画面风格与背景调性】\n\n实拍感的科学实验短片，带有纸质研究档案的质地。场景围绕一张长方形透射光箱展开。冷白灯面微偏灰绿，四周有深灰框边。主要材料是暖棕牛皮纸、钴蓝植物蓝晒、浅灰技术图、透明胶片、细长黑色测量器具、银色金属和近黑铁粉。饱和色集中在蓝晒、蓝册和数字“3”上。其余颜色安静、克制，让变化发生在明暗、透明度和纹理上。\n\n灯箱从下方打亮纸页和胶片，图纸中的细线随叠放而变深。深蓝硬面册用低角度掠射光照亮，压印线只在翻页改变角度时显现。台秤用柔和侧光形成连续的金属反射，银球上有一个清晰的软高光。铁粉微距使用浅景深和高反差侧光，焦点内看见颗粒棱角，焦点外形成真实的模糊。保持纸边卷曲、胶片反光、袖口褶皱、表盘玻璃和粉末散落的细节。\n\n人物以同一位研究者的双手和浅卡其袖口出现。动作有明确目的，轻拿、抬起、对齐、转动、落下。观众主要看到手与材料接触的位置、遮挡和受力。画面可以保留图纸上的小型英文标签与刻度，视觉焦点始终落在实物和动作上。\n\n【镜头调度与剪辑】\n\n前半段用分析蒙太奇建立空间。先从正上方看清整张工作台，再切到其中一个档案标签、一张蓝晒、一组工具或一个测量动作，随后回到同一张桌面。回到广角时，观众能认出原来的位置关系，也能看出新增、拿走或重新摆放了哪件物品。\n\n中段用图形匹配剪辑建立联系。圆形放大镜、台秤表盘、透明片上的同心环、月面和最后的场线圆核，在不同场景中反复出现。选几处让圆形主体在切镜前后落到相近位置，形成形状上的呼应。其余切镜保持各自构图，留下几次构图突然改变的节拍。\n\n后半段用联想蒙太奇把纸面线条转成真实材料。深蓝纸上的压印弧线引向铁粉中的细脊。微距先给出看似散乱的局部，再切到较宽的画面，揭示颗粒围绕中心形成的场线。最后将粗粝的颗粒曲线收束为浅底上清晰、对称的图形。\n\n主要用干净的硬切。器具和科研图纸的快切以约 0.1–0.2 秒为一拍。持图、放球、对齐透明片和铁粉聚拢等有明确因果的动作，留出足够时间让观众看清。短促的曝光闪白只出现在指定节点。圆规之后使用一次不等宽竖向分屏。把最长的留白和定格留给最后几秒。\n\n【分镜与时间轴】\n\n00.000–03.000 秒｜观察从一张完整的工作台开始\n\n首帧全黑。约半秒内淡入正俯拍，整张透射光箱占据画面，深灰边框刚好可见。中部略偏右放一本闭合的深蓝硬面册。四周布置牛皮纸档案、透明图纸、两张蓝晒、剪刀、金属细杆和小圆件。物品之间留有明确缝隙，画面像一张刚整理好的研究桌。\n\n约 01.47 秒，灯面短促提亮。01.50 秒硬切到浅灰绿底上的一份竖版牛皮纸档案，档案居中，纸张边缘有突出的小标签。约 02.07 秒切标签边缘特写，纸面斜着入画，焦点从纸边移到标签。约 02.80 秒切到斜拍的纸面线图。约 02.97 秒回到整桌俯拍，一只手从下边缘伸向深蓝册，动作跨过三秒边界继续。\n\n03.000–06.000 秒｜取出材料，第一次看到规律的轮廓\n\n手掀起深蓝册，露出下面的浅灰平面。约 03.27 秒开始一组短硬切。依次闪现竖排细工具、深蓝底上的白色植物枝条、棕色折封、拼接图纸、带圆环的器件、浅蓝剖视图、灰色几何图、并排的浅色图纸和两个圆形零件。每个镜头只给一个清楚的视觉重点。\n\n约 04.03 秒闪过灯箱上的蓝色数字“3”。紧接着切到三张扇形错叠的植物蓝晒，卡片中央留一个小三角。镜头固定，背光抬升，纸面从近黑转为钴蓝，白色枝条逐渐显出。\n\n05.00 秒硬切到另一幅黑框灯箱全景。研究者的手从右下举起透明磁场图。镜头切近，让手掌的暗部轮廓压在纸面下缘。约 05.80 秒短促提亮，下一镜进入铺满画面的技术图。中心是一个小环，周围分布细密场线、刻度和几块留白。\n\n06.000–09.000 秒｜用工具把零散材料组织起来\n\n技术图在画面里继续片刻。约 06.33 秒回到灯箱俯拍。双手把一张小卡放进构图下方，深蓝片留在左下，牛皮纸封袋落在右上。通过几次固定机位跳切，纸张、小零件和细工具逐件填满灯面。台面和机位保持稳定，让新增物件成为剪辑的唯一显著变化。\n\n约 07.90 秒进入器具快切。剪刀、手持圆环、组合器械、竖列细工具、半圆角度尺和两枚圆件，在浅灰绿底上居中亮相，各停约两到四帧。08.40 秒切到横排器具，一只手从画面下方伸向中间那件。保留手指遮挡器具的连续动作，延续到下一段。\n\n09.000–12.000 秒｜从查看细节到做一次实物测量\n\n约 09.13 秒切高反差黑白地形图。浅卡其袖口从右上斜入，手握尖细工具沿网格移动，到交点附近短暂停住。约 10.03 秒切回冷白磁场图，一只手从下方把圆形放大镜移到右下角，镜片中的小字明显放大。约 10.37 秒开始快速切过曲线、圆形轮廓、剖面和密集刻度。技术图以细黑线为主，可短暂出现小字“FIELD STUDY 01”。\n\n约 10.87 秒短闪，切到高反差的黑白颗粒微距。约 11.20 秒切到浅底上的黑色小球，细粉贴着球缘，并向两侧拖成弧。约 11.40 秒闪白，随即切到灰背景下的机械台秤。右手从右侧把一颗有冷色反光的银球轻放进浅金属盘。球落稳后，手指自然松开。\n\n12.000–15.000 秒｜把物理变化转译成可读的图\n\n约 12.13 秒硬切机械秤淡绿圆表盘特写。红色指针顺时针转向右下并稳定。约 12.50 秒切到整秤，摆在浅底中央偏右。左侧用几条细线和小标注指向秤盘、球和表盘，让实物与读数同时可见。\n\n约 13.23 秒切暖棕牛皮纸上的等宽黑字。镜头短暂纵向滑过纸面，字行变成拖影，再停到并列三幅场线图上。每幅图都有不同的线条密度和弯曲方向，纸面可见细小纤维。约 14.17 秒纸面提亮，硬切到黑白放射颗粒微距。约 14.53 秒切回浅底黑球，一圈贴附球缘的粉粒在右侧拖出不规则细尾。\n\n15.000–18.000 秒｜图形匹配与透明片叠加\n\n约 15.03 秒黑球画面闪亮。紧接三个同中心快切：大号蓝色数字“3”、小灰卡上的细线“3”、暖棕纸上的小号“3”。接着依次闪过蓝色建筑穹顶图、带圆体的场线图、圆顶仰视图、浅色技术图和球面三角网格。约 16.17 秒切到网格特写，右手移动透明圆片，圆片内外的线条产生可见偏移。\n\n约 16.73 秒切到两张并排的透明方片，左边是由蓝色圆点构成的同心环，右边是灰月面。17.07 秒切近。双手从下边缘举起月面片，将它慢慢滑到环形图上。两个圆在画面中心重合，形成一张带深蓝环的复合图。重合后停一小拍，让观众看清从两张独立资料到一个新结构的变化。\n\n18.000–21.000 秒｜再次验证，翻到最后一页\n\n18.00 秒硬切到俯拍几何草图。手持金属圆规，一脚落在纸面交点，另一脚画过短弧。约 18.57 秒切一次不等宽的竖向双分屏，左侧窄栏是笔尖沿场线移动的动作，右侧宽栏是放大的标注图。随后快速切过几张居中的科学图纸，再回到灯箱上的散排器具。浅卡其袖口从右边进入，手在工具之间收停。\n\n约 20.40 秒切斜摆在冷白底上的深蓝硬面册。画面从正俯拍改为低一点的斜俯视。约 20.70 秒纸面扫过一道短促反光，册子翻开。约 20.93 秒切压印近景，焦点落在沿对角线翻起的深蓝纸页，细弧线在掠射光里若隐若现。\n\n21.000–24.000 秒｜看不见的力，让铁粉自己排成图\n\n先延续深蓝页近景。约 21.50 秒硬切到高亮浅底上散乱的黑铁粉。粉粒先向几个深色节点聚拢，再沿不规则弧线相接。约 22.13 秒短闪到散粒特写，随后切浅景深颗粒。约 22.40 秒用接近桌面的低角度拍摄，细粒一颗颗竖起，逐渐集中成锯齿状黑脊。\n\n约 23.07 秒切较宽的俯拍微距。先看到中心粉粒翻涌，随后中间让出一个亮孔，外围粒子沿弧向排列成数道曲线。约 23.77 秒切低视角平行纹特写，逐渐伏平的颗粒在画面中留下黑色细线。让聚拢、竖起、排列和伏平具有连贯的受力方向与真实惯性。\n\n24.000–27.000 秒｜从复杂现象收束成一个图形\n\n先保留平行细纹。约 24.13 秒切到从画面下方向上打开的扇形黑线。约 24.67 秒切平行弧线特写，几个深色节点沿线轻移。约 25.17 秒切正面居中的简洁场线图。浅灰绿底上，深色小圆核位于正中心，细线沿横轴向左右展开，在上下形成近对称的弧。内圈保留一点轻微流动，整个构图逐步安静下来。约 26.60 秒起，细线和圆核缓慢降低反差，淡入同一浅灰绿底色。约 27 秒，画面只剩干净的底色和极轻的纸面纹理。\n\n27.000–30.000 秒｜短暂变字，定格在 KIMI\n\n先在浅灰绿底中央留白。约 27.17 秒出现一行很小的黑色手写“Kimi”。在同一位置短促切换手写、小写、细衬线和更简洁的字形，随后闪过几组由括号、几何符号和不完整字母构成的中间形态。每个形态保持相近的字宽和居中位置，变化看起来像多个候选正在收束。\n\n约 28.93 秒定为清晰可读的黑色全大写“KIMI”。使用简洁无衬线字形，水平和垂直居中，字标总宽约占画面 12%。从定稿出现到 30.000 秒结束，固定机位、字标和底色。片尾只保留这一行字。\n\n【声音与成片要求】\n\n采用无旁白的声音设计。从安静的房间底噪和轻柔灯箱电流声开始。让纸页翻动、金属工具接触、银球落盘、表针稳定、圆规擦过纸面和颗粒细响分别落在对应动作上。快切段可以使用克制的短音或机械点拍加强节奏。铁粉聚拢时，声音从分散的细砂声逐渐集中为低而稳定的质感。场线开始淡出后逐步减掉声层，最终 KIMI 定格时只留一小段自然尾音。\n\n输出完整 30.000 秒，16:9 横屏，目标分辨率 1280 × 720，以 30 fps 为时间基准。画面中央的品牌文字以最终定格的 KIMI 为准。全片的视觉变化从材料散列推进到关系显现，再收束为一个清晰的字标。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.0,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "3:4",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-dfdf12b6/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 从实验桌到 Kimi 字标 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《从实验桌到 Kimi 字标》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/5c7a841a-3d20-4a45-8c79-8d9174ce27b0.mp4",
+    "source": {
+      "url": "https://x.com/TATALAB_AI/status/2125478261924995210",
+      "author": "@TATALAB_AI",
+      "author_url": "https://x.com/TATALAB_AI",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@TATALAB_AI",
+      "license_url": null
+    },
+    "added_at": "2026-11-30",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在该原帖下的回复：https://x.com/TATALAB_AI/status/2125513284292075695",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在该原帖下的回复：https://x.com/TATALAB_AI/status/2125513284292075695"
+    }
+  },
+  {
+    "id": "cms-5bf15e3a",
+    "status": "published",
+    "title": {
+      "en": "从晚自习逃到婚礼草坪",
+      "zh-CN": "从晚自习逃到婚礼草坪"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@TanLuAI): 从晚自习逃到婚礼草坪.",
+      "zh-CN": "社区 MAGI-2 视频案例（@TanLuAI）：从晚自习逃到婚礼草坪。"
+    },
+    "category": "omni-reference",
+    "tags": [
+      "cms-synced",
+      "omni-ref"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "【影像风格——全片最高优先级】 极度写实的电影质感，观感如同真实拍摄的电影片段，不能有CG感、AI光滑感、偶像剧滤镜或广告片的精致感。35毫米胶片质感，有自然细腻的颗粒和真实的镜头景深，24帧电影运动质感，自然的运动模糊。结尾必须低角度构图！！！\n\n只使用场景中真实存在的光源，没有美化打光。夜晚操场的光来自远处教学楼一排排亮着的窗户，以及场边一盏昏黄的路灯，画面偏暗，至少一半处于阴影中，暗部保留细节和胶片噪点。婚礼段的光来自真实的黄昏阳光，低斜、温暖，不过曝。色彩克制，不使用浓重滤镜。\n\n人物是真实的人：皮肤有毛孔、细小的绒毛和自然的血色变化，奔跑后脸颊泛红，额角有细汗，碎发被汗粘在脸边，不磨皮、不美颜。运动服是真实的涤纶面料，有褶皱和起球；婚纱的蕾丝和纱裙有真实的重量和质感。动作有真实的重量和惯性。\n\n全片没有魔法光效、粒子特效或卡通感。换装在同一个连续的跟拍镜头中瞬间完成，没有渐变过程，没有闪光、火花或光点。\n\n【时长】 10秒，16:9横屏，共5个镜头，镜头之间硬切。镜头5是一个连续不切的侧面低角度中景跟拍镜头，在其中完成瞬间换装。\n\n【方位与光线】 学校的足球场是一片平坦的草地，教学楼在球场远处，窗户亮着暖黄色的灯。手电筒的光从画面右侧照来。两人被照到之后，向画面左侧逃跑。镜头5中，两人始终在平坦的草地上从画面右侧向左侧奔跑，男主在前，牵着女主的手，女主在他身后半步。婚礼段的夕阳从画面右侧照来，也就是从两人的身后照来。\n\n【人物】 女主严格参考图@女主运动服参考图 {{Mixed 3}} 和@女主婚纱参考图 {{Mixed 4}} ，男主严格参考图@男主运动服参考图 {{Mixed 1}} 和@男主西装参考图 {{Mixed 2}} ，都由二十岁出头的成年演员饰演，两套造型中面容一致。\n\n女主：黑色长发，中分，脑后束低马尾，两侧有几缕碎发。校园段穿白色衣身、宝蓝色插肩袖和立领的运动服外套，白色T恤，宝蓝色带两道白条纹的运动长裤，白色运动鞋。婚礼段穿白色高领蕾丝婚纱：贴颈高领缀着珠片，上身是缀珠饰的蕾丝胸衣，半透明薄纱长袖点缀着蕾丝花片，下身是蓬大的多层纱裙和长长的拖尾，发型仍是低马尾。\n\n男主：黑色短发，自然纹理，刘海略垂在额前。校园段穿与女主同款的运动服。婚礼段穿黑色礼服西装，缎面戗驳领，白衬衫，黑色领结，左胸别一朵白色玫瑰胸花，黑色西裤和皮鞋。\n\n老师只出现声音和手电筒的光，全片不出现老师的身影。\n\n【场景】 学校足球场：夜晚，一片平坦的天然草地球场，草地有些磨损，露出几块泥土，白色的场地线有些斑驳。远处教学楼的窗户亮着，那是正在上晚自习的教室。\n\n婚礼草坪：黄昏，一片平坦开阔的草坪，草地修剪整齐。夕阳从画面右侧低低地照来，在两人的头发、肩膀和婚纱边缘镶上一道金边。草坪上只有他们两个人，远处立着一座缀满白花和绿叶的婚礼拱门。\n\n【镜头1｜00:00—00:02｜男主第一视角，追女主】\n男主的第一视角，摄影机在他的视线高度，随着他的奔跑上下颠簸，带着真实的呼吸感和晃动。\n画面前方几步远，女主在夜晚的球场草地上向前奔跑，低马尾左右甩动，运动服在远处的窗光下泛着淡淡的白。她回头看了一眼，笑出了声，又加快脚步。男主的右手从画面下方伸出来，向她够去，越来越近。\n音效：男主急促的喘气声、两人踩在草地上的脚步声、女主的笑声、远处的虫鸣。\n\n【镜头2｜00:02—00:03｜牵手特写】\n紧接镜头1，两人仍在奔跑。摄影机在两人的侧面，与他们同速跟拍，构图为两只手的特写。\n男主的手一把握住女主的手，女主的手指先是一僵，随即和他的手指扣在一起。两人的脚步慢了下来。\n音效：手掌握住的轻响、放慢的脚步声、两人的喘气声。\n\n【镜头3｜00:03—00:04.30｜侧面双人面部近景，对视】\n紧接镜头2，两人停下脚步，面对面站在草地上，手仍然牵着。摄影机在两人的侧面，与他们视线平齐，构图为两人的面部近景：男主在画面左侧，面朝右；女主在画面右侧，面朝左，两人都是侧脸。\n远处的窗光在两人的脸侧勾出一道淡淡的轮廓光，脸的另一半在暗处。两人还在轻轻喘气，脸颊泛红。女主抿着嘴笑，有点害羞地看着他，男主安静地看着她。\n音效：两人轻轻的呼吸声、远处的虫鸣。\n\n【镜头4｜00:04.30—00:05.80｜手电筒，老师的画外音】\n紧接镜头3，构图不变，两人仍在对视。\n一道雪白的手电筒光从画面右侧直直地照在两人的脸上。两人同时眯起眼睛，转头看向光源，表情一愣。\n画外传来一位中年男老师的声音，用标准的普通话，语气严厉又带点无奈：“你们不上晚自习在干嘛？”\n音效：手电筒开关“咔嗒”一声，随后是老师的画外音。\n\n【镜头5｜00:05.80—00:10｜一镜到底的侧面低角度中景跟拍，瞬间换装】\n紧接镜头4。这是一个连续不切的镜头。摄影机在两人的右侧，放在腰部以下的低位，略微向上仰拍，与他们同速平行跟拍。构图为两人的中景：两人从膝盖往上入画，并排占据画面约八成的宽度和高度，画面边缘只留出少量背景。整个镜头中，摄影机的位置、高度、仰角和跟拍速度保持不变，两人在画面中的大小、位置和奔跑方向也保持不变。\n\n00:05.80—00:07.30，夜晚的球场：两人对视一眼，忍不住笑出来。男主牵着女主的手，转身沿着平坦的草地向画面左侧全速跑去，女主被拉着跟在身后半步，笑着回头看了一眼光源。低角度的背景里，是夜空和远处教学楼亮着的窗户，手电筒的光从画面右侧晃动着追来。\n\n00:07.30，瞬间换装：在两人同时落脚的那一瞬间，画面在一刹那间完成切换，没有任何过渡。男主的运动服变成了黑色礼服西装，女主的运动服变成了白色蕾丝婚纱，夜晚的球场变成了黄昏的婚礼草坪，冷暗的夜色变成了金色的夕阳。两人的奔跑动作在切换前后完全连贯，下一步自然地迈出，牵着的手没有松开，面容和发型不变。\n\n00:07.30—00:10，黄昏的草坪：两人穿着西装和婚纱，在平坦的草坪上继续向画面左侧奔跑。保持中景构图，依旧是占据85%以上的画面。低角度的背景里，是粉金色的黄昏天空，夕阳从两人身后照来，在他们的头发、肩膀和婚纱的蕾丝边缘镶上一道金边。男主牵着女主的手跑在前面，西装的下摆随着步伐摆动；女主一只手提着裙摆，蕾丝长袖和纱裙随着奔跑飘动，低马尾在逆光中甩动。两人一边跑一边笑，男主回头看她，两人相视而笑，和刚才在球场上一样。画面在两人奔跑的笑容中结束。\n\n音效：两人的笑声和踩在草地上的脚步声贯穿整个镜头；换装的瞬间，远处的虫鸣一下子变成了风声，之后是婚纱裙摆扫过草地的沙沙声。\n\n【视觉约束】 女主在两套造型中面容、发型完全一致，男主在两套造型中面容、发型完全一致。镜头1中只看到男主的手，不看到他的脸。\n\n镜头5全程是侧面低角度中景跟拍，两人从膝盖往上入画，占据画面约八成，不使用全景或远景。换装在00:07.30一瞬间完成，是瞬间切换，不是渐变，没有切镜、遮挡、闪白或叠化。换装前后，摄影机的位置、高度和仰角，两人的大小、位置、奔跑方向和牵手的姿势完全一致。换装之后，两人穿着西装和婚纱至少奔跑2.5秒。两段奔跑都在平坦的草地上。\n\n婚礼段的草坪上只有男女主两个人，没有宾客。\n\n老师只出现画外音和手电筒的光，不出现身影。全片只有老师的一句话：“你们不上晚自习在干嘛？”，用标准普通话说出，没有其他对白。\n\n无字幕、无水印、无背景音乐，只有环境声、动作音效、笑声和老师的那一句画外音",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "omni-ref",
+      "duration_sec": 10.1,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-5bf15e3a/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 从晚自习逃到婚礼草坪 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《从晚自习逃到婚礼草坪》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/3bbed12f-cc83-46d3-9ccc-9f2f8a17e042.mp4",
+    "source": {
+      "url": "https://x.com/TanLuAI/status/2125431625991524398",
+      "author": "@TanLuAI",
+      "author_url": "https://x.com/TanLuAI",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@TanLuAI",
+      "license_url": null
+    },
+    "added_at": "2026-11-30",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在该原帖下的回复：https://x.com/TanLuAI/status/2125431629363736997",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在该原帖下的回复：https://x.com/TanLuAI/status/2125431629363736997"
+    }
+  },
+  {
+    "id": "cms-ec7a40b8",
+    "status": "published",
+    "title": {
+      "en": "雾中接住坠马骑士",
+      "zh-CN": "雾中接住坠马骑士"
+    },
+    "summary": {
+      "en": "Create a 15-second, 16:9 horizontal, ultra-realistic live-action medieval atmosphere film. Show one simple and emotionally clear a…",
+      "zh-CN": "社区 MAGI-2 视频案例（@Gwsubsa）：雾中接住坠马骑士。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Create a 15-second, 16:9 horizontal, ultra-realistic live-action medieval atmosphere film. Show one simple and emotionally clear action: an exhausted knight slowly falls from his horse, and his beloved catches him.\nQUALITY LOCK: Preserve premium photorealistic cinematic quality throughout the entire video. Detailed steel armor, realistic horse anatomy, natural fabric movement, soft diffused overcast lighting, misty atmosphere, stable anatomy, subtle film grain, realistic motion blur, and smooth professional camera movement. Do not reduce, blur, simplify, or stylize the image.\nThe knight wears a complete enclosed medieval helmet throughout the entire video. The visor is fully lowered, locked, and opaque. His face, eyes, skin, and hair must never be visible. He wears scratched plate armor, chainmail, dark clothing, and a faded burgundy cape.\nThe entire image uses a consistent overcast gray-blue color grade with light drizzle, pale fog, wet grass, and low contrast. No bright sunlight, no dramatic color changes.\nSHOT 1 — 0.0–3.0s\nWide cinematic landscape shot of a misty medieval meadow with wet grass, dark red roses, bare trees, and distant Gothic ruins. The exhausted knight slowly rides a tired dark horse through the fog. The composition emphasizes the lonely atmosphere and surrounding landscape.\nSHOT 2 — 3.0–6.0s\nSide-tracking medium-wide shot following the horse walking slowly through the meadow. The knight's posture gradually becomes weaker and his upper body begins to lean slightly. His faded burgundy cape moves naturally and drags lightly across the wet grass. His fully enclosed helmet remains securely in place.\nSHOT 3 — 6.0–9.0s\nNear a ruined stone chapel, his beloved appears through the mist and walks toward the horse. The horse gradually slows and stops beside her. She gently reaches toward the knight's armored arm, preparing to support him.\nSHOT 4 — 9.0–12.0s\nThe exhausted knight gradually loses his balance and slides gently from the saddle. His beloved catches and supports him, guiding his weight down carefully onto the wet grass. The movement is slow, realistic, emotionally restrained, and dignified. No sudden fall, no awkward movement, no violence.\nSHOT 5 — 12.0–15.0s\nThe horse lowers its head and stands quietly close beside them. The woman cradles and supports the knight, holding his sealed helmet close against her shoulder as he rests. Pale mist slowly thickens around the three figures. The camera gently settles into a wide emotional composition. End with quiet grief and stillness.\nBACKGROUND MUSIC STYLE:\nOriginal slow medieval elegy, approximately 52 BPM, minor key. Felt piano, solo cello, low viola, soft sustained strings, and a distant dark harmonic texture. Very sparse opening, gradual emotional swelling, then a fragile unresolved ending. No vocals, lyrics, choir, heroic brass, trailer drums, or sudden climax.\nSOUND DESIGN:\nWet horse hooves, light rain, wet grass movement, saddle leather, armor creaks, chainmail movement, horse breathing, quiet human breathing, and one distant church bell. Sounds should be natural, subtle, cinematic, and spatially consistent.\nSTRICT NEGATIVE CONSTRAINTS:\nNo dragon, battle, blood, gore, visible wounds, magic, modern objects, dialogue, text, logos, watermarks, bubble sound, water-drop sound effect, magical chime, synthetic whoosh, cartoon effect, UI sound, or digital transition sound.\nNo exposed knight face, no visible eyes, no open visor, no helmet removal, no changing armor, no distorted anatomy, no extra limbs, no sudden movements, no unnatural horse movement, no abrupt cuts, no dramatic lighting changes.\nFORMAT: 16:9 horizontal landscape, 15 seconds, premium photorealistic live-action cinematic film, smooth continuous visual storytelling, natural motion and consistent character design.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.2,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-ec7a40b8/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 雾中接住坠马骑士 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《雾中接住坠马骑士》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/be5f52e3-0f4e-47fa-a44f-d6cefc09f0df.mp4",
+    "source": {
+      "url": "https://x.com/Gwsubsa/status/2125780053917376894",
+      "author": "@Gwsubsa",
+      "author_url": "https://x.com/Gwsubsa",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@Gwsubsa",
+      "license_url": null
+    },
+    "added_at": "2026-11-30",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。提示词原文来自 X 原帖。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。提示词原文来自 X 原帖。"
+    }
+  },
+  {
+    "id": "cms-b96bc971",
+    "status": "published",
+    "title": {
+      "en": "蒸汽城堡的齿轮重启",
+      "zh-CN": "蒸汽城堡的齿轮重启"
+    },
+    "summary": {
+      "en": "Use image 1 (the storyboard) for framing and shot order, reading left to right, top to bottom. Use image 2 (the castle) for the ar…",
+      "zh-CN": "社区 MAGI-2 视频案例（@deebeeeff）：蒸汽城堡的齿轮重启。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Use image 1 (the storyboard) for framing and shot order, reading left to right, top to bottom. Use image 2 (the castle) for the architecture, countryside, and photorealistic look. The castle stands alone above farmland and woodland.\n0:00–0:02.5\nWide from the country lane. Ease toward the castle as thin steam drifts from its chimneys. Wind and a low mechanical hum.\n0:02.5–0:04\nTight on the tower gears. They jerk to a stop with a metallic clank. The hum cuts out.\n0:04–0:05.5\nInside the tower, the engineer turns sharply toward the stalled gears. Her braid swings over her shoulder.\n0:05.5–0:07.5\nClose on her gloved hand pulling the brass lever down. It locks with a click. Hold for half a second.\n0:07.5–0:09.5\nReturn to the same gear close-up. The gears twitch, catch, and turn steadily as the hum returns.\n0:09.5–0:11\nLook up at the twin chimneys. Two white plumes burst upward and bend in the wind.\n0:11–0:12.5\nIn profile at the arched window, the engineer exhales and smiles, her hand still on the lever.\n0:12.5–0:15\nReturn to the opening view. Sunlight breaks across the castle as steam drifts above the pastures. Hold through the end.\nUse natural sound throughout. No dialogue or on-screen text.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "dialogue"
+    },
+    "preview": {
+      "path": "assets/examples/cms-b96bc971/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 蒸汽城堡的齿轮重启 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《蒸汽城堡的齿轮重启》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/c8859b8b-2a6b-421f-ae2f-268d0fb95962.mp4",
+    "source": {
+      "url": "https://x.com/deebeeeff/status/2125766975502848337",
+      "author": "@deebeeeff",
+      "author_url": "https://x.com/deebeeeff",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@deebeeeff",
+      "license_url": null
+    },
+    "added_at": "2026-11-30",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。提示词原文来自 X 原帖。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。提示词原文来自 X 原帖。"
+    }
+  },
+  {
+    "id": "cms-ceea5886",
+    "status": "published",
+    "title": {
+      "en": "倒放的感恩节餐桌",
+      "zh-CN": "倒放的感恩节餐桌"
+    },
+    "summary": {
+      "en": "20-second visually mesmerizing experimental Thanksgiving film in which the aftermath of a chaotic family dinner transforms backwar…",
+      "zh-CN": "社区 MAGI-2 视频案例（@airina_xyz）：倒放的感恩节餐桌。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "20-second visually mesmerizing experimental Thanksgiving film in which the aftermath of a chaotic family dinner transforms backward into a perfectly arranged festive table. Realistic live-action cinematography, sophisticated warm lighting, autumn-colored decorations and detailed macro photography. Every action is intentionally presented in reverse motion.\n- 00:00–00:02: Wide shot of a completely messy Thanksgiving table covered with empty plates, crumbs, crumpled napkins and scattered cutlery.\n- 00:02–00:04: Extreme macro of scattered bread crumbs flying backward and reassembling into a complete dinner roll.\n- 00:04–00:06: Side-view macro of spilled cranberry sauce flowing upward into its serving bowl.\n- 00:06–00:08: Overhead shot of scattered cutlery sliding backward into perfectly aligned place settings.\n- 00:08–00:10: Close-up of a crumpled linen napkin unfolding and refolding itself into an elegant arrangement.\n- 00:10–00:12: Macro shot of separate pumpkin pie slices sliding together to reconstruct a complete pie.\n- 00:12–00:14: A stream of water rises backward from a drinking glass into a transparent pitcher.\n- 00:14–00:16: Several empty serving dishes refill with colorful Thanksgiving food through elegant reverse-motion match cuts.\n- 00:16–00:18: Smooth aerial descent toward the now immaculate dinner table.\n- 00:18–00:20: Normal forward motion resumes. A hungry family member enters the frame, reaches for the pie and says, \"Round two?\"\nMaintain exact table geometry, consistent serving dishes and visually coherent object reconstruction. Convincing reversed liquid dynamics, precise macro detail and elegant transitions between reverse and forward motion. SFX: reversed liquid sounds, sliding cutlery, unfolding fabric and normal synchronized dialogue at the end. No music.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 20.3,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "dialogue"
+    },
+    "preview": {
+      "path": "assets/examples/cms-ceea5886/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 倒放的感恩节餐桌 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《倒放的感恩节餐桌》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/1119218e-2dfd-4454-97a4-791663437cee.mp4",
+    "source": {
+      "url": "https://x.com/airina_xyz/status/2125771811107557743",
+      "author": "@airina_xyz",
+      "author_url": "https://x.com/airina_xyz",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@airina_xyz",
+      "license_url": null
+    },
+    "added_at": "2026-11-30",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。提示词原文来自 X 原帖。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。提示词原文来自 X 原帖。"
+    }
+  },
+  {
+    "id": "cms-7f5b7368",
+    "status": "published",
+    "title": {
+      "en": "失重餐厅的镇定侍者",
+      "zh-CN": "失重餐厅的镇定侍者"
+    },
+    "summary": {
+      "en": "Photorealistic surreal comedy set inside an elegant Art Deco restaurant, emerald-green walls, golden lamps, immaculate white table…",
+      "zh-CN": "社区 MAGI-2 视频案例（@airina_xyz）：失重餐厅的镇定侍者。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Photorealistic surreal comedy set inside an elegant Art Deco restaurant, emerald-green walls, golden lamps, immaculate white tablecloths. The protagonist is a distinguished middle-aged waiter with a thin mustache, black waistcoat and white gloves. He remains impeccably professional throughout the increasingly absurd situation.\n00:00–00:04: Extreme close-up of red wine rising out of an upright wineglass in a perfectly spherical blob. The waiter watches, visibly confused.\n00:04–00:09: Wide-angle dolly shot revealing plates, cutlery, napkins and food slowly floating above the restaurant tables.\n00:09–00:14: Medium tracking shot. The waiter calmly walks between the tables, catching a floating plate with one hand.\n00:14–00:19: Over-the-shoulder shot as he uses a fork to guide a floating cherry tomato toward a customer's mouth.\n00:19–00:25: Side-view medium shot. A seated customer catches the tomato, nods approvingly and continues eating.\n00:25–00:30: Close-up of the waiter looking directly at the camera, adjusting his bow tie and saying, completely deadpan, \"We do apologize for the gravity.\"\nMaintain consistent characters, restaurant layout, costumes and object identities. Elegant cinematic lighting, believable zero-gravity movement, expressive reaction shots. SFX: porcelain clinking, subtle restaurant ambience, fabric movement and synchronized dialogue. No music.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-7f5b7368/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 失重餐厅的镇定侍者 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《失重餐厅的镇定侍者》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/5a665d93-5c5d-49ba-a74e-2e5a253dfe1d.mp4",
+    "source": {
+      "url": "https://x.com/airina_xyz/status/2125723008610492900",
+      "author": "@airina_xyz",
+      "author_url": "https://x.com/airina_xyz",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@airina_xyz",
+      "license_url": null
+    },
+    "added_at": "2026-11-30",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。提示词原文来自 X 原帖。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。提示词原文来自 X 原帖。"
+    }
+  },
+  {
+    "id": "cms-779455dd",
+    "status": "published",
+    "title": {
+      "en": "蓝调时刻的末班电车",
+      "zh-CN": "蓝调时刻的末班电车"
+    },
+    "summary": {
+      "en": "Finish @Video 1 as realistic blue-hour urban cinematography. Video 1 sets the exact two shots, camera heights, relative motion, sc…",
+      "zh-CN": "社区 MAGI-2 视频案例（@HexxRL）：蓝调时刻的末班电车。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Finish @Video 1 as realistic blue-hour urban cinematography. Video 1 sets the exact two shots, camera heights, relative motion, screen direction and hard cut at 5.0 s. @Image 1 sets the three connected brushed-silver carriages, coral-orange lower stripe, dark glazing, black door frames and headlamp shape. Keep the same tram and same three connected carriages across both shots.\n\n0–5 s. Match the platform-side track with the nose moving screen right and foreground pillars sliding left. Light the covered platform with cold cyan tubes. Reflections slide naturally across the silver and the wet concrete.\n5–10 s. Match the low rear angle as the tram recedes along the same rails. Use two small warm rear lights, steady horizon and realistic scale falloff. Keep the doors closed and the platform empty.\n\nSound starts close with wheel hum and a soft rail-joint clack, then fades with distance. Give the roof a little rain patter. No score, lettering, readable signage, or added clips.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 10.0,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-779455dd/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 蓝调时刻的末班电车 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《蓝调时刻的末班电车》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/29ece39e-3cb3-4b4c-9d10-9c8464d244e5.mp4",
+    "source": {
+      "url": "https://x.com/HexxRL/status/2125831087607669059",
+      "author": "@HexxRL",
+      "author_url": "https://x.com/HexxRL",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@HexxRL",
+      "license_url": null
+    },
+    "added_at": "2026-11-30",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。提示词和视频来自作者同一篇 X 原文中的对应示例。X 原视频媒体编号为 2125817679613227008。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。提示词和视频来自作者同一篇 X 原文中的对应示例。X 原视频媒体编号为 2125817679613227008。"
+    }
   }
 ]

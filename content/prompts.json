@@ -8501,5 +8501,725 @@
       "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/liyue_ai/status/2125766740907102543",
       "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/liyue_ai/status/2125766740907102543"
     }
+  },
+  {
+    "id": "cms-f1660f45",
+    "status": "published",
+    "title": {
+      "en": "城市路口的诺瓦与石兽之战",
+      "zh-CN": "城市路口的诺瓦与石兽之战"
+    },
+    "summary": {
+      "en": "[Generation Goal] One continuous fight in the late afternoon at a huge downtown intersection. A colossal stone beast smashes throu…",
+      "zh-CN": "社区 MAGI-2 视频案例（@0kncn）：城市路口的诺瓦与石兽之战。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "奇幻",
+      "视频"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "[Generation Goal]\nOne continuous fight in the late afternoon at a huge downtown intersection. A colossal stone beast smashes through the elevated train viaduct and charges down the avenue while a crowd flees past Nova. It attacks her again and again with its fists, a hurled taxi and two blasts of green plasma breath from its mouth. Nova dodges in the air, hits back with a volley of blasts, then meets its second breath head-on with her full beam. The two beams lock in the middle of the avenue; Nova overpowers the green breath, drives her beam into the beast's mouth and chest, and finishes with a diving strike that brings it crashing down in front of the tower of giant screens.\n\n[Reference Material Roles]\n@[Image 1] defines only Nova: a 25-year-old woman, 1.7 m tall, platinum white pixie cut with darker roots, pale ice-blue eyes, faint freckles, black boiled-leather armour plates on shoulders, chest, forearms and shins over a black quilted suit, a high leather collar, blued-steel gauntlet knuckles, fingerless gloves, a wide black belt with pouches, black boots, an old scar line across the left forearm plate. 100% matches the reference.\n@[Image 2 ]defines only the beast: an alligator-snapping-turtle head with a hooked, chipped dark horn beak and wet dark amber eyes, a silverback-gorilla body that charges on its knuckles, hexagonal charcoal basalt plates set like pangolin scales with thin dull orange molten seams between them, folded grey elephant-like hide at the elbows, wrists and neck, a snapped steel street-lamp pole and twisted rusty rebar embedded in its left shoulder, concrete and asphalt chunks stuck to its forearms. 100% matches the reference. Its body, surfaces and colours come from @[Image 2]; its surroundings come from @[Image 3].\n@[Image 3] defines only the place and its light: the downtown intersection, the skyscrapers, the elevated train viaduct across the far side, the tower wrapped in giant colour screens straight ahead, the abandoned yellow taxis with open doors on the left, the bus stopped across the lanes, the crosswalk stripes, and the low late-afternoon sun shining down the avenue between the towers.\n\n[Scale — the point of the shot]\nThe beast is 30 m tall at the shoulder hump: as tall as a ten-storey building, twice the height of the elevated viaduct, half the height of the screen tower. Its head alone is the size of a city bus; each fist is bigger than a bus. Standing, Nova reaches only halfway up one of its planted knuckles. Even when she flies 5 m up she is smaller than its forearm. When it rears up its head is level with the tenth floor of the towers. The camera always looks up at it, and its body fills most of the frame height whenever it is close.\n\n[Fight Style Lock]\nThe beast fights like an enraged silverback: every attack is heavy and committed, the whole body thrown behind it, with a short visible wind-up before each blow so every hit reads clearly. Its blows land with full weight: asphalt bursts, cars flip, glass explodes, the ground jumps. Nova never trades fist blows with it: she moves fast and light, staying out of reach by short bursts of flight, and strikes with energy from her palms; her strikes are as powerful as its blows. Every attack gets an immediate answer.\n\n[The Green Breath — drawn exactly this way every time]\nBUILD-UP: a deep green light kindles in the beast's throat and runs along every molten seam of its body from the tail end forward to the neck, turning the seams from dull orange to bright acid green, plate by plate, in one second; its beak opens wide and green light pours out between the teeth of the beak.\nBREATH: a thick, straight, roaring column of green plasma, as wide as a bus, pours from its open beak: a white-green core inside a churning acid-green sheath with ragged edges of heat shimmer. Everything it touches flashes, melts and bursts into green-tinged fire; the air around it ripples with heat.\nAFTER: when the breath stops, the seams fade back to dull orange from the neck backward, and green smoke curls out of its beak.\n\n[Nova's Energy — drawn exactly this way every time]\nCHARGE: pale blue-white light gathers in her palms into dense spheres; thin crackling arcs crawl over her blued-steel knuckles; her irises glow pale ice-blue.\nSHORT BLAST: a single bolt from one palm, a straight white-core, electric-blue line as thin as a wrist, gone in a quarter second.\nFULL BEAM: from both palms pressed together, a straight solid cylinder as thick as her torso, white-hot core, electric-blue sheath with fine spiralling filaments; it stays bright and cold blue against the warm sunlight and throws blue light on everything near it. At full power it swells to the width of a car.\nDIVE STRIKE: her whole body wrapped in a skin of blue-white light, both fists forward, she flies like a missile; on contact a ring of blue light blasts outward.\nIMPACT: a blue-white burst on the target; basalt plates crack and blow outward in heavy dark slabs, orange sparks and embers fountain, grey stone dust and smoke roll out.\n\n[Location Map]\nForeground: the near crosswalk, damp asphalt with puddles, yellow taxis with open doors on the left.\nEvery car, taxi and bus in the intersection is abandoned and parked: engines off, nobody inside, wheels still, each one standing exactly where @[Image 3] shows it.\nMidground: Nova in the open centre lanes; the bus stopped across the lanes on the right.\nBackground: the elevated train viaduct crossing the avenue about 60 m ahead, and behind it the tower wrapped in giant colour screens; skyscrapers on every side rising out of the top of the frame. The low sun sits at the far end of the avenue, behind the towers.\n\n[First Frame]\nLow behind Nova's right shoulder at the near crosswalk: Nova in the lower right of frame, feet planted, facing up the avenue. Dozens of people are running toward and past the camera on both sides of her. Far ahead, the beast is already bursting through the elevated viaduct, its shoulders far above the broken deck: a whole span of concrete breaking around its chest, train-track girders bending, chunks falling to the street.\n\n[Format Mode]\nOne continuous shot in real time; the camera does not cut on its own. Every change of view is a physical move of the camera.\n\n[Optics]\n84° FOV throughout: a wide worked low and close to Nova so the full height of the beast stays readable above her.\n\n[Camera]\nHandheld and fast, always on the action, at hip height and tilted up to the beast, jolted hard by every blow that lands. It travels with Nova in smooth fast arcs when she flies, keeping the horizon level apart from the jolts, so both Nova and the beast stay readable in every frame.\n\n[Event Script]\n0–3.0s — BREAKTHROUGH: the beast crashes through the viaduct, drops onto the avenue on its knuckles and charges toward Nova, the ground jumping with each stride, flattening a bus under one fist. The fleeing crowd streams past Nova and out of frame past the camera. Nova stands her ground, palms opening at her sides. END STATE: the street around Nova empty of people, the beast 25 m away and still coming, her palms glowing.\n3.0–6.0s — SMASH: the beast rears up, its head level with the tenth floor of the towers, and brings both fists down on the spot where she stands. At the last instant Nova launches upward and back 5 m into the air; the asphalt where she stood explodes into a crater wider than the avenue, cars on either side flip, slabs and puddle water spray outward. END STATE: Nova airborne beside the crater, small against the beast's buried fists.\n6.0–9.0s — SWIPE: the beast rips one fist out of the crater and swings its whole arm sideways at her, sweeping three cars across the lanes; she shoots straight up and the arm passes under her boots, the wind of it whipping her hair. END STATE: Nova hanging 5 m up to the beast's right, the beast turning its head after her.\n9.0–12.0s — FIRST BREATH: BUILD-UP, then the beast swings its head and sprays the GREEN BREATH in a sweeping arc across the avenue toward her. Nova flies sideways just ahead of the sweep; behind her a line of parked cars bursts into green-tinged fire one after another and the lower windows of a tower blow out. END STATE: the breath stops, AFTER; Nova unhurt, hovering beside the burning line of cars.\n12.0–15.0s — THROW: the beast grabs a yellow taxi and hurls it at her end over end. Nova fires a SHORT BLAST that splits the taxi in two mid-air; the burning halves fly past her on either side and smash into the asphalt behind. END STATE: Nova unhurt, already flying at the beast.\n15.0–18.0s — VOLLEY: Nova streaks along the beast's flank and fires SHORT BLASTS from both palms in rapid alternation, a dozen bolts into its face and eyes; plates burst off its cheek and skull, it rears back roaring, one eye clenched shut, and staggers two steps. END STATE: the beast reeling, head turned away; Nova hovering in front of it in the middle of the avenue, 20 m from its head.\n18.0–23.0s — BEAM CLASH: the beast turns back, BUILD-UP, and fires the GREEN BREATH straight at her. Nova presses both palms together and meets it with the FULL BEAM. The green column and the blue column collide halfway between them into a single blazing ball of churning blue and green light; a shockwave ring ripples out from it, peeling up asphalt and blowing out windows on both sides of the avenue. The green pushes the clash point toward her and Nova slides back through the air 3 m, arms shaking. Then her eyes blaze, she roars through clenched teeth, the FULL BEAM swells to the width of a car, and the blue drives the clash point back along the green column all the way into the beast's open beak. END STATE: the blue beam pouring into the beast's mouth and chest, the green breath gone.\n23.0–27.0s — FINISH: IMPACT across its face and chest: plates blast away in slabs, its head snaps back, it is thrown back on its hind legs into the base of the screen tower and the giant screens shatter and go dark in a cascade of sparks and falling panels. It drops onto one knee and both fists. Nova shoots forward in a DIVE STRIKE straight into the centre of its stripped chest; a ring of blue light blasts outward, the beast collapses forward onto its belly across the avenue, its head crashing down onto the asphalt. END STATE: the beast lying flat, chest cracked open, its seams fading from green to dull orange; dust and smoke rolling over the intersection.\n27.0–30.0s — AFTERMATH: Nova drops out of the dust and lands on a slab of broken asphalt right in front of the beast's head, which is as big as a bus beside her. Steam rises from her gloves; she breathes hard and stands upright, right palm still glowing, watching it. The beast's one open amber eye stays fixed on her, a last curl of green smoke rising from its beak. END STATE: Nova small and upright beside the enormous fallen head, the sun behind the towers rim-lighting her hair, both of them still.\n\n[Performance]\nNova is fierce and controlled: jaw set, eyes locked on the beast, breath driven through her teeth on every move. In the beam clash her face shows real strain, arms shaking, then a fierce roar as she pushes through. The beast is pure rage: beak open on every blow, amber eyes fixed on her. The crowd runs in genuine panic, every person moving away from the beast.\n\n[Physics]\nParked vehicles stay completely still in their places; a vehicle moves only at the moment the beast, a blast, the breath or a shockwave physically hits it, and then it is thrown, crushed or burns with real weight. Real mass and impact: each fist that lands throws up asphalt, water and dust and makes the camera jump; concrete and girders fall from the viaduct with gravity; cars flip and skid; burning wrecks smoke; dust hangs in the sunbeams. Nova's flight is fast and precise, with clear take-offs and hard landings. Every part of the beast stays solid and moves around the buildings, vehicles and viaduct it touches.\n\n[Lighting]\nLate afternoon, white balance fixed at 5000K so the low sun reads warm gold. The sun shines down the avenue from the far end, behind the towers, backlighting the action: long warm beams cut through the dust and smoke, rim-lighting Nova's hair and the edges of the beast's plates in gold, while the faces of the buildings and the street between the beams lie in cool blue shade. When the green breath fires it floods everything in front of the beast with acid-green light; Nova's beam floods everything near her with cold blue-white; in the clash the avenue is split between green and blue light.\n\n[Color Grade]\nAbout 35% warm gold and orange: sunbeams, lit dust and haze, rim light, molten seams and embers. About 25% cool blue-grey: shaded street and building faces. About 20% near-black: Nova's armour, the basalt plates, deep shadow. About 10% electric blue-white: Nova's energy and eyes. About 10% acid green: the beast's breath and its glowing seams.\n\n[Audio]\nDiegetic sound only. The crowd's screams and running feet fading away; the crash of the viaduct breaking; pounding knuckle impacts that shake the ground; car alarms; crushing metal; the explosion of the crater; the whoosh of the swiping arm; a deep rising hum from the beast's throat before each breath and the roaring hiss of the green breath; cars bursting into flame; the screech of the thrown taxi; the sharp cracks of the blasts; the whine and roar of the full beam; the grinding, crackling roar of the beam clash and its shockwave; the shatter of the giant screens; the boom of the dive strike; the ground-shaking thud of the beast falling; Nova's strained breaths and her roar in the clash. No music.\n\n[Style]\nPhotoreal daylight action footage with fine organic film grain and soft halation around the sun, the beams and the blasts; real dust and haze in the light, real skin on Nova, real pitted stone and folded hide on the beast.\n\n[Maintain Consistency]\nNova and the beast are the only two who fight; the fleeing crowd is gone from the frame by 3.0s.\nEvery parked vehicle stays in its place, wheels still, until something physically hits it; the only vehicles that move are the ones being thrown, crushed or blasted.\nThe beast stays 30 m tall in every frame, twice the height of the viaduct, with the lamp pole in its left shoulder.\nNova's face, hair and armour match @[Image1] in every frame; her energy is always blue and comes from her palms; the beast's breath is always green and comes from its mouth.\nNo subtitles, no on-screen text, no watermarks.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-f1660f45/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 城市路口的诺瓦与石兽之战 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《城市路口的诺瓦与石兽之战》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/63d9c88d-f0d7-4ba0-8e63-1c8ba5c484c8.mp4",
+    "source": {
+      "url": "https://x.com/0kncn/status/2127750955588571286",
+      "author": "@0kncn",
+      "author_url": "https://x.com/0kncn",
+      "platform": "X",
+      "published_at": "2026-12-01"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@0kncn",
+      "license_url": null
+    },
+    "added_at": "2026-12-02",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者对原帖的回复：https://x.com/0kncn/status/2127751681559425356",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者对原帖的回复：https://x.com/0kncn/status/2127751681559425356"
+    }
+  },
+  {
+    "id": "cms-46a819b0",
+    "status": "published",
+    "title": {
+      "en": "环形行星下的复古动画对决",
+      "zh-CN": "环形行星下的复古动画对决"
+    },
+    "summary": {
+      "en": "MAGI-2, 30s, 1080p, 16:9, audio on, prompt enhance off. 3 refs: image 1 = pilot sheet, image 2 = enemy sheet, image 3 = location.…",
+      "zh-CN": "社区 MAGI-2 视频案例（@Iancu_ai）：环形行星下的复古动画对决。"
+    },
+    "category": "omni-reference",
+    "tags": [
+      "cms-synced",
+      "omni-ref"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "MAGI-2, 30s, 1080p, 16:9, audio on, prompt enhance off. 3 refs: image 1 = pilot sheet, image 2 = enemy sheet, image 3 = location.\n\nSTYLE FIRST: a late-1980s Japanese sci-fi OVA, hand-drawn cel animation. Crisp black ink outlines, flat cel color with one hard-edged shadow tone, sharp glossy white highlight streaks on hair, skin, gloves and boots, big sparkling eyes with layered round highlights, thin hatching blush lines on the cheeks. Painted poster-colour backgrounds with an airbrushed night sky. Palette: indigo, navy, dark teal, white, orange, hot pink, cyan. Limited-animation timing with strong held poses, speed lines, smear frames and white impact frames. Tense action-thriller editing: fast cutting, constantly changing camera angles and shot sizes, low angles, high angles, tilted Dutch angles, crash zooms, whip pans, extreme close-up inserts of eyes, hands, boots and weapons, camera shake on every impact. No 3D, no CG, no glossy modern digital anime, no film grain, no noise. Match the line quality and colors of the character sheets in every shot.\n\nREFERENCES:\nimage 1 = THE PILOT: a young woman, 168cm, long thick wavy jet-black hair to her waist with one hot-pink streak over her forehead, amber eyes, a thin white scar across the bridge of her nose, light tan skin, a cyan earpiece headset with a small mic. White sleeveless high-neck pilot top with an orange stripe down the center, a round cyan light at the collar and a black \"07\" on the chest; white high-waisted shorts with a grey utility belt; long white gloves above the elbows with grey metal cuffs; tall white combat boots with orange stripes and cyan lights; a white and orange helmet clipped at her left hip. She carries a compact white and orange ray pistol in her right hand; it fires hot-pink bolts. Clipped at the back of her belt is a short white and orange sword hilt; when she ignites it, a straight blade of hot-pink light about one metre long snaps out of it: her BEAM SWORD. VOICE: a low, cool, confident young woman's voice, a little amused.\nimage 2 = THE ENEMY SHEET, two designs on one sheet, never mix them: on the left THE OFFICER, a tall faceless black android, 190cm, glossy black segmented armor, a smooth black helmet with one glowing orange visor slit, a short dark grey cape on his left shoulder only, an energy glaive (a black staff with a curved blade of orange light). On the right THE DRONE, a small floating black sphere with orange panel lines, one round glowing orange eye lens and three thin rear fins. There is exactly one officer. He never speaks.\nimage 3 = PLACE, use this exact location and look: an alien planet at night, a high flat rock ledge that ends in a sheer cliff, a misty valley glowing orange far below, a huge pale ringed planet in the sky, large four-pointed stars.\n\nGROUND PLAN: a wide flat rock shelf that runs from WEST to EAST. The cliff edge, the valley and the ringed planet are to the EAST. THE PILOT fights on the WEST part of the shelf, facing EAST. THE OFFICER fights on the EAST part, facing WEST. The drones come from his side.\nCAMERA RULE: the camera always stays on the SOUTH side of the line between them and never crosses to the north, so the pilot's side is screen LEFT and the officer's side is screen RIGHT. Inside that rule the camera moves all the time: no two shots in a row use the same angle or the same shot size. A flat full-body side view of the two of them is used ONLY in shot 17 and shot 20.\nBLOCKING RULE: exactly one pilot and exactly one officer. They never swap sides.\nCREATURE RULE: in every shot the officer is faceless with only the orange visor slit, glossy black armor, grey cape on the left shoulder, orange energy glaive. The drones are small black spheres with one orange eye and three fins; they fire thin orange bolts.\nWEAPON RULE: her pistol fires hot-pink bolts. Her beam sword blade is hot pink. His glaive blade is orange. Never swap the colours.\nDIALOGUE RULE: Japanese. Only the one line written below, said once by the pilot, lip-synced. Nothing else is said. No subtitles.\n\nSHOT LIST, 30 seconds, 20 shots, in exactly this order:\n1. (0.0–1.2s) Extreme close-up of the pilot's amber eyes. A small orange light reflected in her eye grows larger. Her pupils tighten.\n2. (1.2–2.5s) Low angle from behind the officer, camera at the height of his knees: his cape and glaive fill the right of the frame, the pilot is tiny in the distance on the left. He raises his free hand and snaps it forward.\n3. (2.5–3.5s) DRONE POINT OF VIEW: the camera races low over the rock straight at the pilot, an orange glow at the edges of the frame. She grows fast in the frame, lifts the pistol and aims it into the lens.\n4. (3.5–4.2s) Extreme close-up of the pistol muzzle: a hot-pink flash fills the screen. White impact frame.\n5. (4.2–5.5s) Very low angle, the camera at her boots looking up: two drones burst in the sky above her, burning pieces rain down around her as she pivots.\n6. (5.5–7.5s) FRONT CLOSE-UP: the camera directly in front of her face, the pistol held toward the camera slightly to one side. She fires again and again, every muzzle flash lighting her face pink. An orange bolt streaks past her cheek and cuts a few strands of her hair; she does not blink.\n7. (7.5–8.5s) High angle straight down from above: she stands in the centre, six drones circle her in a closing ring, their shadows turning on the rock.\n8. (8.5–10.0s) Handheld medium shot that whip-pans with each shot: she spins on her heel, three fast shots in three directions, three drones burst. Smoke rolls across the shelf.\n9. (10.0–11.0s) Insert close-up on the pistol in her hand: a small gauge blinks red, steam hisses from the barrel.\n10. (11.0–12.5s) Her point of view into the wall of smoke: silence, then the orange visor slit lights up deep inside it. Crash zoom onto the slit.\n11. (12.5–14.0s) Low tilted angle: the officer bursts out of the smoke straight at the camera, cape streaming, the glaive coming down.\n12. (14.0–15.0s) She throws herself aside and rolls; the orange blade carves a glowing molten gash in the rock where she stood. Camera shake.\n13. (15.0–16.5s) Over her shoulder from behind, the officer advancing in front of her: she fires twice, he knocks both bolts aside in bursts of sparks. The pistol gives a dry click. Quick close-up: her eyes flick down to the gun.\n14. (16.5–18.5s) She hurls the pistol at him. Close on the pistol spinning through the air, reflected in his black helmet. He slashes it: white impact frame, then a huge hot-pink and white explosion that swallows him.\n15. (18.5–20.5s) Hold. Smoke and silence, only her breathing. Insert on her hand closing on the short white hilt at the back of her belt. She draws it; the hot-pink blade snaps out. Low angle on her face as the pink light climbs across it and the half smirk returns.\n16. (20.5–21.5s) The orange blade cuts sideways out of the smoke at the height of her neck. Extreme close-up: the pink blade catches it a hand's width from her cheek, sparks across her face.\n17. (21.5–24.0s) Rapid exchange in four very short cuts: a low-angle slash from her; a close-up of his visor as he parries; her boots sliding back across the rock; then a wide flat silhouette of the two of them trading blows in front of the huge ringed planet.\n18. (24.0–26.0s) The blades lock. Tilted close two-shot, their faces a blade apart, pink light on her face and orange on his helmet. The camera pushes slowly in, the energy between the blades swells, the sound drops away.\n19. (26.0–27.0s) White shockwave impact frame. Both are thrown backward.\n20. (27.0–30.0s) Low wide shot: both slide back across the rock on their feet and stop at the same moment, dust trailing. Insert: a thin crack runs across his visor. Insert: a cut strand of her pink hair drifts down past her cheek. Final flat wide shot of the two of them, blades raised at each other under the ringed planet. She smirks and says 「…やるじゃない。」 Hold on the standoff.\n\nSOUND: wind, the rising buzz of the drone swarm, sharp retro laser shots, small explosions, a bolt hissing past, the hiss of the overheated pistol, a beat of silence, heavy armored boots, rock splitting, the dry click, one huge explosion, her breathing, the snap and steady hum of the beam sword, the crackle and clang of energy blades, the sound dropping out before the final shockwave, then wind. No music with vocals, no on-screen text, no subtitles, no logo, no watermark.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "omni-ref",
+      "duration_sec": 30.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-46a819b0/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 环形行星下的复古动画对决 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《环形行星下的复古动画对决》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/0ed5514b-f520-4ed9-9c54-70ba81fc1175.mp4",
+    "source": {
+      "url": "https://x.com/Iancu_ai/status/2127611809943450073",
+      "author": "@Iancu_ai",
+      "author_url": "https://x.com/Iancu_ai",
+      "platform": "X",
+      "published_at": "2026-12-01"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@Iancu_ai",
+      "license_url": null
+    },
+    "added_at": "2026-12-02",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型 MAGI-2 由作者自述，未经独立核实。 完整提示词见作者回复：https://x.com/Iancu_ai/status/2127611814766858361",
+      "zh-CN": "模型 MAGI-2 由作者自述，未经独立核实。 完整提示词见作者回复：https://x.com/Iancu_ai/status/2127611814766858361"
+    }
+  },
+  {
+    "id": "cms-245a9427",
+    "status": "published",
+    "title": {
+      "en": "米兰时装系列发布之夜",
+      "zh-CN": "米兰时装系列发布之夜"
+    },
+    "summary": {
+      "en": "Milan — The Next Collection Model: MAGI-2 | Higgsfield Duration: 30 seconds Location: Milan, Italy — Armani Hotel Milano Time: Eve…",
+      "zh-CN": "社区 MAGI-2 视频案例（@PrometheanAIX）：米兰时装系列发布之夜。"
+    },
+    "category": "omni-reference",
+    "tags": [
+      "cms-synced",
+      "omni-ref"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Milan — The Next Collection\n\nModel: MAGI-2 | Higgsfield\n\nDuration: 30 seconds\n\nLocation: Milan, Italy — Armani Hotel Milano\nTime: Evening\n\nCharacter: An international fashion brand's creative director attending an exclusive industry presentation to secure executive approval for an upcoming fashion campaign.\n\nScene 1 | 0–4s — Arrival at Armani Hotel Milano\nStarting from the reference image, Man 1 walks through the elegant hotel entrance surrounded by exquisitely dressed fashion industry professionals. Illuminated Armani Hotel Milano signage, dark polished stone, smoked glass and sophisticated architectural lighting.\n\nSignature camera move 1: A fluid, sweeping 180-degree camera arc from his front three-quarter angle to the opposite side while moving alongside him. Cinematic foreground parallax as guests pass between the camera and protagonist. He surveys the room with composed confidence.\n\nScene 2 | 4–7s — Professional Connections\n\nInside the minimalist luxury hotel lobby, he greets an exceptionally beautiful female fashion executive with a handshake. Genuine smiles, direct eye contact and understated professional familiarity.\nWoman 1: “Good to see you.”\n\nMan 1: “I'm so glad you could make it.”\n\nScene 3 | 7–11s — Collection Preview\n\nInside a private presentation suite, he reviews luxury garments, fabric samples and campaign mood boards with two fashion designers. One designer presents a fabric sample while Man 1 examines its texture thoughtfully.\nMan 1: “This is exactly the direction we need.”\n\nThe designers exchange approving expressions.\n\nScene 4 | 11–15s — Final Preparations\n\nHe discusses the collection with an exquisitely beautiful female fashion model while a stylist makes final adjustments to her elegant avant-garde outfit.\n\nMan 1: “How does it feel?”\nWoman 2: “I love the silhouette.”\n\nHe nods with a subtle, satisfied smile.\n\nScene 5 | 15–19s — Private Runway Presentation\n\nAn intimate runway presentation unfolds before an exclusive audience of fashion executives. Beautiful models showcase sophisticated contemporary Italian designs.\n\nSignature camera move 2: A cinematic low-angle tracking shot alongside a passing stunningly beautiful runway model, aged 19, smoothly rising and sweeping toward Man 1 seated in the front row. Finish with a controlled push-in and rack focus onto his face as his expression shifts from intense concentration to understated satisfaction.\nScene 6 | 19–23s — The International Campaign\n\nHe stands beside a distinguished senior fashion executive reviewing campaign imagery on a tablet. Warm architectural lighting, bronze accents and expansive windows overlooking Milan at night.\n\nMan 2: “Are we ready for the international launch?”\n\nMan 1: “Absolutely.”\n\nConfident eye contact and subtle affirmative gestures.\n\nScene 7 | 23–27s — The Approval\nThe senior executive extends his hand.\n\nMan 2: “Let's move forward then.”\n\nMan 1: “Excellent.”\n\nThey shake hands. Man 1 displays a genuine expression of professional achievement, restrained excitement and relief. The female executive beside them smiles approvingly.\nScene 8 | 27–30s — The Evening Continues\n\nFixed camera positioned in an elegant hotel corridor. Man 1 and Woman 1 walk toward the camera, continuing their conversation with relaxed expressions.\n\nAs he passes, he briefly looks directly into the camera and gives a natural, confident smile before returning his attention to his colleague.\n\nHard cut to black.\n\nPhotography & Cinematography\n\nUltra-photorealistic footage captured on a professional-grade cinema camera with premium cinematic lenses. Exceptional composition, controlled depth of field, organic focus transitions, cinematic foreground layering and natural motion blur.\nMatch the reference image's luxury editorial photography aesthetic: rich blacks, warm ambient lighting, softly illuminated faces, subtle film grain and realistic exposure. Sophisticated architectural lighting without excessive bloom or artificial glow.\n\nEmphasize contemporary Italian luxury through minimalist interiors, polished dark stone, bronze details, smoked glass and refined furnishings.\n\nCharacter Appearance & Realism\n\nEvery principal cast member is exceptionally attractive with beautiful, model-like facial features, elegant styling and naturally proportioned physiques. Each person has a distinct identity, hairstyle, facial structure and wardrobe.\n\nPreserve the protagonist's exact facial identity, hairstyle, facial hair, eye color and black formal suit from the reference image.\n\nAuthentic human skin with visible pores, fine facial hair, subtle imperfections and natural tonal variation. No plastic skin, waxy faces, oily surfaces, artificial smoothing, exaggerated beauty filters or CGI appearance.\nNo character duplication or twinning. Realistic hands, body mechanics, fabric movement and physical interactions.\n\nActing & Emotional Direction\n\nNatural, nuanced performances. Use subtle eyebrow movements, genuine smiles that engage the eyes, attentive expressions, thoughtful pauses, meaningful eye contact and restrained hand gestures.\n\nShow the protagonist's emotional progression from anticipation to concentration, confidence and professional satisfaction.\n\nAll characters speak natural conversational English, with subtle Italian accents where appropriate. Accurate lip synchronization. No yelling, exaggerated expressions or theatrical acting.\n\nProduction Rules\n\nHard cuts between scenes. No rear-facing tracking shots. Protagonist visible in every scene. Believable background activity and natural crowd movement.\n\nNatural environmental audio, professional conversations, footsteps, camera shutters, fabric movement and subdued event ambience. No added musical soundtrack.\n\nAuthentic, legible signage. No invented text or gibberish. No subtitles, captions or on-screen titles.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "omni-ref",
+      "duration_sec": 30.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "3:4",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-245a9427/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 米兰时装系列发布之夜 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《米兰时装系列发布之夜》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/2771abe7-2ab9-4f90-9849-5830bcc6076f.mp4",
+    "source": {
+      "url": "https://x.com/PrometheanAIX/status/2127795019645915586",
+      "author": "@PrometheanAIX",
+      "author_url": "https://x.com/PrometheanAIX",
+      "platform": "X",
+      "published_at": "2026-12-01"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@PrometheanAIX",
+      "license_url": null
+    },
+    "added_at": "2026-12-02",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型 MAGI-2 由作者自述，未经独立核实。",
+      "zh-CN": "模型 MAGI-2 由作者自述，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-20fd6db9",
+    "status": "published",
+    "title": {
+      "en": "霓虹舞台上的赛璐璐踩点舞",
+      "zh-CN": "霓虹舞台上的赛璐璐踩点舞"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@criscxuan): 霓虹舞台上的赛璐璐踩点舞.",
+      "zh-CN": "社区 MAGI-2 视频案例（@criscxuan）：霓虹舞台上的赛璐璐踩点舞。"
+    },
+    "category": "cinematic-animation",
+    "tags": [
+      "cms-synced",
+      "t2v",
+      "动画",
+      "舞蹈",
+      "音乐短片"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "【全局设定】\n风格与画质：高预算新潮日系 2D 赛璐璐潮流音乐 MV 动画（Trigger 与 MAPPA 顶级作画质感），线条干净锐利，高饱和波普平涂光影，严禁出现 3D 塑料感。\n时长与节奏：8.0秒 | 精准 120 BPM（每0.5秒一拍）高能电子流行舞曲（Punchy Electro-Pop / Future Funk），底鼓与拍手声极其清脆干脆，无人声演唱。\n角色与舞台：深紫午夜色极简几何霓虹舞台背景。一名青春甜酷的二次元美少女舞者：银白发色发梢挑染荧光粉的高双马尾，脖子上挂着黑色猫耳头戴式耳机（初始未发光），身穿亮黄色露腰短款连帽卫衣、黑色百褶短裙、黑白条纹过膝袜。跨镜头严格保持五官、画风与服装一致；除特别说明外，所有切镜均为干脆的帧级硬切（Hard Cut），严禁画面溶解变形。\n【精确到鼓点的动画舞蹈分镜】\n[0.0s - 1.5s]（第1-3拍：转身甩发 + 震胸开场）\n音乐鼓点：0.0s 爆发饱满重低音底鼓叠加清脆拍手声（KICK + CLAP!），紧接轻快电子合成器节拍（0.5s、1.0s 各一轻拍）。\n镜头机位：镜头1，正面中全景固定镜头（膝盖以上）。\n人物舞姿：少女初始背对镜头，精准卡在 0.0s 重拍瞬间，利落 180 度转身面向镜头（银粉双马尾与黑色百褶裙随转身甩出流畅动态弧线），双手叉腰同步完成一次干脆的向上震胸卡点（Chest Pop）；随后踩准 0.5s 左点肩、1.0s 右点肩俏皮律动。\n\n画面文字：0.0s 转身定格瞬间，头顶上方弹出亮粉色波普描边粗体字“START!”，1.5s 时干脆消失。\n[1.5s - 2.0s]（第4拍：极速三连卡点之1——框眼手势）\n音乐鼓点：1.5s 清脆电子拍手声第1击（CLAP 1!）。\n镜头机位：1.5s 帧级硬切至镜头2，胸部以上正面近景镜头。\n人物舞姿：精准卡在 1.5s，少女双手拇指与食指张开成直角取景框架在双眼周围（双手框眼手势），头部向右侧俏皮歪头 15 度定格。\n画面文字：1.5s 瞬间，画面左上角弹出亮青色波普粗体字“POP”（原“START!”完全消失）。\n\n[2.0s - 2.5s]（第5拍：极速三连卡点之2——猫耳手势+爵士顶胯）\n音乐鼓点：2.0s 清脆电子军鼓拍手第2击，音调微升（CLAP 2!）。\n镜头机位：2.0s 帧级硬切至镜头3，侧面斜45度全身低角度仰拍镜头。\n人物舞姿：精准卡在 2.0s，少女双臂举过头顶手腕交叉比出俏皮V字猫耳手势，同时右腿微屈、左胯向侧面猛然发力顶出，完成一次大幅度爵士顶胯卡点（Hip Isolation Hit）。\n画面文字：2.0s 瞬间，画面右上角弹出亮黄色波普粗体字“LOCK”（左上角“POP”立即消失）。\n\n[2.5s - 3.5s]（第6-7拍：极速三连卡点之3——比枪开火+眨眼）\n音乐鼓点：2.5s 重军鼓第3击叠加俏皮电子激光音效（SNARE + PEW!）。\n镜头机位：2.5s 帧级硬切至镜头4，微倾斜荷兰角面部大特写。\n人物舞姿：精准卡在 2.5s，少女右手对准镜头比出标准单手手枪手势（Finger Gun）向前轻推作开火状，左眼单眼眨眼（Wink），嘴角扬起自信甜酷微笑，双马尾发梢因急停惯性轻微晃动。\n画面文字：2.5s 开枪瞬间，指尖旁（画面右下方）炸出带四角星芒装饰的亮粉色粗体字“BANG!”（右上角“LOCK”立即消失）。\n\n[3.5s - 5.5s]（第8-11拍：俯拍高速旋转 + 4.5s Drop 大开姿波浪律动）\n音乐鼓点：3.5s - 4.5s 为密集上扬的电子鼓滚奏蓄力（BUILD-UP ROLL）；精准在 4.5s 爆发超强 Future Bass 重低音高潮律动（HEAVY BASS DROP!）。\n镜头机位：3.5s 帧级硬切至镜头5，90度垂直正上方俯拍镜头；精准在 4.5s Drop 瞬间再次帧级硬切至镜头6，正面广角低机位冲击推镜并锁定。\n人物舞姿：3.5s - 4.5s（俯拍视角）少女单脚为轴顺时针高速原地旋转 360 度，黄色卫衣、黑色百褶裙与银粉双马尾完全甩开呈漂亮圆形；精准在 4.5s Drop 第一拍（切回正面广角瞬间），双脚宽距跳开稳稳踩地、双臂向斜上方飒爽张开卡点，紧接在 5.0s 完成一次丝滑的 S 型身体波浪律动（Body Wave）。\n画面文字：3.5s - 4.5s 旋转期间无文字；精准在 4.5s 踩地瞬间，少女身后的舞台背景墙亮起横跨全屏的巨型白粉渐变粗体字“DANCE”（文字位于人物后方图层，被前景少女身体轮廓自然遮挡）。\n\n[5.5s - 6.5s]（第12-13拍：音乐骤停静音定格陷阱）\n音乐鼓点：5.5s 瞬间所有鼓点与电子伴奏彻底切断归零静音！\n镜头机位：5.5s 帧级硬切至镜头7，正面胸部以上中近景固定镜头。\n人物舞姿：5.5s - 6.0s 少女右手食指竖在嘴唇前做出“嘘”的手势，全身连同发丝绝对静止定格半秒；6.0s - 6.5s 双手轻轻移至右脸颊旁准备收尾。\n画面文字：背景“DANCE”消失，5.5s 仅在嘴角旁浮现小号白色手写体“SHH...”，6.5s 瞬间消失。\n\n[6.5s - 8.0s]（第14-16拍：不切镜急推 + 脸颊比心亮灯绝杀）\n音乐鼓点：精准在 6.5s 爆发清脆闪亮的电子风铃音叠加饱满底鼓拍手（CHIME + KICK-CLAP!），欢快合成器尾音延续至 8.0s。\n镜头机位：保持镜头7不切镜，精准在 6.5s 鼓点瞬间触发一次干脆的镜头快速微推（Snap Zoom-In）并稳定锁死。\n人物舞姿：精准卡在 6.5s 重拍瞬间，少女双手在右脸颊旁拼出标准双手脸颊比心手势（Cheek Heart），双眼弯成月牙灿烂微笑；同一瞬间她脖子上的黑色猫耳耳机骤然亮起粉青双色霓虹光效，保持偶像舞台 Ending Pose 微微呼吸定格至 8.0s。\n画面文字：精准在 6.5s 比心瞬间，画面顶部正中央弹出闪耀亮黄色立体波普粗体大字“PERFECT”，稳定保持至 8.0s 结束。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 9.1,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-20fd6db9/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 霓虹舞台上的赛璐璐踩点舞 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《霓虹舞台上的赛璐璐踩点舞》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/7fc3d8f3-1bf0-4164-8488-38764f98f546.mp4",
+    "source": {
+      "url": "https://x.com/criscxuan/status/2125504100670530040",
+      "author": "@criscxuan",
+      "author_url": "https://x.com/criscxuan",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@criscxuan",
+      "license_url": null
+    },
+    "added_at": "2026-12-02",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者的关联回复：https://x.com/criscxuan/status/2125504249358602259",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者的关联回复：https://x.com/criscxuan/status/2125504249358602259"
+    }
+  },
+  {
+    "id": "cms-09434314",
+    "status": "published",
+    "title": {
+      "en": "公园石桌旁的老友棋局",
+      "zh-CN": "公园石桌旁的老友棋局"
+    },
+    "summary": {
+      "en": "Two elderly friends play chess on a stone table in a sunny park. One moves a knight with a confident tap. The other looks up and s…",
+      "zh-CN": "社区 MAGI-2 视频案例（@HelmyPad）：公园石桌旁的老友棋局。"
+    },
+    "category": "dialogue-lip-sync",
+    "tags": [
+      "cms-synced",
+      "t2v",
+      "国际象棋",
+      "对白",
+      "生活短片"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "Two elderly friends play chess on a stone table in a sunny park. One moves a knight with a confident tap. The other looks up and says, \"You always do that.\" The first smiles and replies, \"And you always fall for it.\" Leaves move in the background. Natural afternoon light, 50mm. Audio: the piece tapping wood, birds, distant kids playing, the two lines of dialogue.",
+    "structured_prompt": null,
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 10.1,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "dialogue"
+    },
+    "preview": {
+      "path": "assets/examples/cms-09434314/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 公园石桌旁的老友棋局 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《公园石桌旁的老友棋局》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/4d7db7d2-f35f-40c2-be8c-8c7bcddea093.mp4",
+    "source": {
+      "url": "https://x.com/HelmyPad/status/2125722448368951719",
+      "author": "@HelmyPad",
+      "author_url": "https://x.com/HelmyPad",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@HelmyPad",
+      "license_url": null
+    },
+    "added_at": "2026-12-02",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者的关联回复：https://x.com/HelmyPad/status/2125792389109551344",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者的关联回复：https://x.com/HelmyPad/status/2125792389109551344"
+    }
+  },
+  {
+    "id": "cms-8615c286",
+    "status": "published",
+    "title": {
+      "en": "棒球场边的冰镇葡萄汽水",
+      "zh-CN": "棒球场边的冰镇葡萄汽水"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@TanLuAI): 棒球场边的冰镇葡萄汽水.",
+      "zh-CN": "社区 MAGI-2 视频案例（@TanLuAI）：棒球场边的冰镇葡萄汽水。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "【影片总述】  制作一支30秒、16:9横屏、真人实拍质感的日式青春校园饮料广告。故事发生在初夏放学后，日本一所高中的棒球场边。以女生为第一视觉主角，讲一个完整的情绪变化：一颗意外滚来的棒球碰到她的脚，一个很高的棒球部男生带点挑衅地开玩笑，女生漂亮回击，男生主动赔礼，两人产生好感。全片表现青春期特有的较劲、局促和心动。叙事清楚，每个动作都有前因后果。前半段有轻微冲突和运动节奏，后半段逐渐放慢，最后落到冰镇葡萄汽水的清凉质感和两个人之间的默契上。  \n【整体影像风格】  真实摄影、真实校园、真实人物表演，具有日式青春运动电影的蓬勃感，以及校园爱情片细腻克制的情绪。人物之间带一点漫画式的戏剧张力，但所有画面都是真人实拍。人体比例、投球动作、衣服摆动、汗水和光照都遵循现实物理。不出现漫画线条、卡通表情、夸张特效、速度光带或二维文字贴纸。  整体色调略微偏暗。环境用低饱和的灰绿、青蓝、藏青和暖灰，人物皮肤保持干净自然的浅暖色。树荫下的暗部轻微偏青绿。白色水手服和白色棒球服都呈柔和的米灰白，高光不刺眼。棒球场的土地是低饱和的暖褐色。葡萄汽水的浅紫色是画面里唯一偏紫的颜色，让产品一眼就能被注意到。阳光照到的墙面和人物发丝带少量暖白光，避免大面积金黄、橙红和过重的青橙对比。画面有空气感和初夏的湿润温度，但不发灰、不糊脸，也不用浓雾掩盖细节。  画面清晰、细腻、噪点低。保留轻柔的光学过渡和极轻微的高光晕染，不加明显粗颗粒、老胶片划痕或脏污纹理。脸部保留真实皮肤质感，但不刻意放大毛孔，汗水不要表现成密集的白色颗粒。运动段落画面利落；近景里眼睛清楚；背景适度虚化，环境依然认得出来。  \n【校园环境与空间关系】  主要场景是日本一所高中的室外棒球场边，时间是下午四点半左右。最后一节课已经结束，棒球部正在训练，远处本垒附近有人在做打击练习。  球场： 地面是日本高中常见的整片土质操场，颜色是浅暖褐色，带着钉鞋踩出的痕迹和耙平的纹路。白色石灰边线略有磨损。本垒后方立着高大的绿色挡球网，三垒外侧有一个简单的球员休息区。 围网： 球场外围是深绿色铁丝围网。靠近女生的这一段围网有一扇敞开的边门，边门外紧挨着学生通行的水泥小路。 售货机： 一台日式自动售货机立在边门外、体育器材室侧面的水泥地上，头顶是一棵大树的树荫。机身干净，带轻微使用痕迹，透明展示窗里整齐排着两排饮料瓶，下方有投币口、退币口和取物口。机身上没有二维码、条形码、能读出的文字或品牌标志。 矮墙： 售货机旁边有一段到膝盖或大腿高度的浅灰色水泥矮墙，可以放饮料和书包。  固定方位（以女生面朝球场为准）：  围网的边门在她正前方偏左。 球场在围网后面，远处能看到本垒的挡球网和正在练习的队员。 售货机在她右后方，矮墙在她左侧。 棒球从边门方向滚过来。 男生从球场里穿过边门走来，停在她正前方偏左约三米处，面朝她。  女生始终站在边门外的水泥地上。全片的空间方向保持一致。  背景能看到三层浅灰白色教学楼，长窗规则排列，二楼有外侧走廊，有些窗内拉着白色窗帘。还能看到一条连接体育馆的带顶连廊和排列整齐的自行车棚。少量穿白衬衫或水手服的学生结伴离校，远处棒球部队员在收拾球具、用耙子整理场地。背景里不出现任何能读出的校名、招牌或标语。背景人物自然活动，不看镜头、不抢戏，也不突然围观起哄。  \n【女主外貌与服装】  女主是18岁的高中毕业年级女生，形象清秀、自然，有安静但不怯弱的气质。  脸型是柔和的小椭圆脸，颧骨不突兀，下颌线自然，脸颊保留轻微的青春饱满感。深棕色眼睛清楚明亮，眼神有观察力。眉毛自然平直，眉尾柔和，没有刻意修饰的锐利眉形。鼻子比例适中，嘴唇是自然的淡粉色。表情变化主要在眼睛、眉梢和嘴角，不使用夸张瞪眼、鼓腮或撅嘴。  黑色齐颈短发，发尾在下颌附近自然收拢。刘海轻薄、略有不齐，侧面有少量发丝随风贴近脸颊。妆容近乎素颜，没有浓眼线、假睫毛、闪亮唇釉或明显修容。额角因为天热有一层很薄的汗意，脸颊有健康的浅红色，整体清爽。  她穿白色短袖日式水手服：藏青色翻领上有两道细白线，胸前系藏青色布质领结。衣服合身但不紧绷，肩部和袖口有自然褶皱，白色布料完全不透明。下身是深蓝色百褶裙，长度接近膝盖，褶线整齐，走动时轻轻摆动。白色短袜配棕色乐福鞋，鞋面有柔和的皮革光泽。左肩背一个深色学生包，包上只挂着一个小巧的布质挂件。  她开场有一点被暑气困扰的疲倦。被棒球碰到后露出真实的不满，然后用行动回应男生的挑衅。她的回击干脆、有分寸，扔完球只轻轻挑一下眉，不做胜利手势。结尾的笑容从忍住到慢慢浮现，带一点“你也有今天”的得意。  \n【男主外貌与服装】  男主是18岁的高中毕业年级男生，棒球部成员。他非常高，约188厘米，比女生高出一大截。身形修长，肩膀宽而舒展，四肢有运动练出来的紧实感，是高中运动员的自然体态，不是健美式的肌肉。  他长得很帅：五官清爽立体，脸型略长，下颌线清晰。眉毛浓而自然，双眼皮，眼睛明亮，目光自信。鼻梁高挺，唇形清楚。嘴角习惯性地微微偏向一侧，形成一点不太服气的坏笑。  黑色短发，压在帽子下面，额前和鬓角露出几缕被汗打湿的头发。额角、鼻梁和颈部有少量汗水，脸颊因为训练微微泛红。没有胡须，没有浓妆，也不刻意打扮得成熟。他的“小坏”来自散漫的站姿、带笑的目光和爱逗人的性格，不表现为凶狠、轻浮或故意伤害女生。  他穿日本高中棒球部的训练打扮：  白色短袖棒球服，藏青色领边和袖口，胸前和背后印藏青色数字“7”，没有校名、队名或任何真实球队标识。 里面是藏青色短袖打底衫，袖口从棒球服袖子里露出一点。 白色棒球裤，裤腿收在膝盖下方，露出藏青色长袜；腰间系黑色皮带。 黑色棒球钉鞋，鞋面沾着褐色的土。 藏青色棒球帽，帽子上没有标志。 左手戴一只深棕色皮革棒球手套。  棒球服的领口和后背有汗湿痕迹，裤子膝盖处沾着一点土。跑过来时呼吸略急，停下后肩膀慢慢放松。  发现球碰到女生后，他先抬手碰一下帽檐、点头道歉，却因为对方瞪着自己的表情忍不住笑了，接着举起手套，挑衅地要她把球扔回来。被她一记快球打进手套后，他立刻露出意外又好笑的表情。最后他主动买饮料赔礼，神情比开场认真。  \n【饮料与道具】  全片使用同一款虚构品牌的冰镇葡萄汽水，品牌名为“紫遇”。  瓶子：500毫升透明塑料瓶，瓶身线条简洁。 液体：透亮的浅葡萄紫色。 瓶盖：深葡萄紫色。 标签：奶白色底，印着简洁的葡萄插画，留有清楚的品牌展示区。标签上没有二维码和条形码，也不出现任何真实品牌标识。 质感：瓶身有自然的冷凝水，较大的水珠慢慢滑落，瓶内能看到细小气泡不断上升。  女主开场买的那瓶和男主后来买的那瓶包装完全一样。  棒球是正常尺寸的白色硬式棒球，有红色缝线，表面带一点土痕。全片只有这一颗球。棒球、手套和饮料的大小在所有镜头里保持不变。女生的饮料和书包放到矮墙上后，由她本人拿回；男生买的新饮料一直在男生手里。棒球被扔回后一直在男生的手套里，不凭空消失。避免凭空多出或消失瓶子和球。  \n【摄影与剪辑原则】  24fps电影运动质感。人物近景用50mm到85mm焦段，交代空间和运动的全景用35mm，产品细节用85mm到100mm近摄。动作和反应交替剪辑：先拍来球，再拍女生的反应；先拍男生挑衅，再拍女生处理球；球进手套后再切男生的表情。关键的投球动作必须在一个连续镜头里看清，不用快速碎切掩盖动作关系。  拍棒球碰到脚时，用侧前方的正常低机位，只拍小腿以下和地面，不从裙底方向拍。拍女生投球时，摄影机在两人连线的侧面，高度正常，完整看到她的出手、棒球的飞行路线和男生的手套。不使用有窥视感的角度。两人产生好感的段落用正面上半身双人近景，让双方的表情都清楚可见。两人身高差明显，女生需要抬头看他。  \n【声音总要求】  配乐是无旋律的背景音乐：只有很轻、很薄的夏日氛围铺底，比如柔和的低频长音和一点空气感，没有旋律、和声、歌曲和人声哼唱，没有钢琴、弦乐或明显的节奏鼓点。  其余全部是现场音效：蝉鸣、树叶声、远处模糊的校园活动声、远处清脆的击球声、棒球在地上滚动、钉鞋踩在水泥地上的声音、球进手套的“啪”、投币、瓶子落入取物口、呼吸、衣料摩擦、塑料瓶轻碰、拧盖和气泡泄压声。  不加旁白，不加对白，不加夸张的卡通音效。校园环境声里不出现能听清的台词，不使用带旋律的上下课铃，也不出现棒球部整齐的口号声。  \n【分镜】  [00:00–00:04] 镜头一：女生的清凉瞬间被打断  85mm正面面部近景开场，摄影机在她正前方，从球场方向拍过来。女生站在售货机旁的树荫边缘，白色水手领和藏青色领结清楚可见，左肩背着深色学生包。她刚从取物口拿出一瓶冰镇“紫遇”葡萄汽水，把瓶身轻轻贴在右侧脸颊上，眼睛短暂地、放松地眯起，嘴角带一点舒服的弧度。瓶身上的冷凝水和浅紫色液体在散射光下清楚可见，背景是虚化的绿色围网和浅白色教学楼。  远处传来一声清脆的击球声。  切侧前方低机位中近景，只拍她小腿以下和地面，摄影机在她的左前方。一颗被打偏的白色棒球从她正前方偏左的边门方向滚过来，在水泥地上轻轻弹了两下，速度已经很慢，最后“咚”地碰到她左脚的乐福鞋鞋侧，停在鞋边。接触力量很小，她只是下意识把左脚往后缩了一下，身体微微后移，没有跌倒，也没有受伤。  切回她的上半身：拿着饮料的手停在脸边，她低头看了一眼脚边的球，再迅速抬眼看向边门。  音效：近处轻微的蝉鸣，远处一声清脆的击球声，瓶身和手指的摩擦声，棒球在水泥地上滚动和轻弹的声音，碰到鞋子的一声轻响，女生短促的吸气声。  [00:04–00:08] 镜头二：很高的7号棒球部男生  紧接镜头一，女生仍站在售货机旁，右手拿着饮料停在脸边，棒球停在她左脚边。切50mm中景，摄影机在女生右后方，越过她的右肩拍向边门。男生从边门慢跑出来，钉鞋从土地踩上水泥地，停在她正前方偏左约三米的地方。他比她高出一大截，胸前藏青色的数字“7”清楚可见，左手戴着棒球手套。他抬起右手碰了一下帽檐，轻轻点头表示歉意，胸口因为刚跑过来而轻轻起伏。  切男生面部近景，摄影机在女生的位置附近，略微仰拍以表现他的身高。帽檐下他的眼睛清楚可见。他看到女生不高兴地盯着自己，嘴角忍不住偏向一侧，露出一点顽皮的笑。他用眼神示意她脚边的棒球，然后把戴手套的左手懒懒地举到胸前，手套口朝着她，右手手指轻轻往自己这边勾了一下，示意她把球扔回来，好像笃定她只会软软地抛过来。  切女生正面近景，她仍抬头看着他。她没有马上回应，视线先停在他的坏笑上，再移向脚边的棒球，最后落在他胸前的手套上，眉梢极轻地扬了一下。她把贴在脸边的饮料放下来，表情从不满变成已经有了主意的平静。  音效：钉鞋从土地踩上水泥地的声音，男生轻微的喘气声，远处又一声模糊的击球声。没有口哨、挑衅台词或喜剧提示音。  [00:08–00:14] 镜头三：一记快球，漂亮回击  紧接镜头二，男生仍站在她正前方偏左约三米处，手套懒懒地举在胸前。先拍50mm腰部以上的中近景：女生把饮料稳稳放在左侧的矮墙上，瓶底碰到墙面发出一声轻响。她把左肩的学生包取下，放在饮料旁边。然后屈膝弯腰，一只手轻轻按住百褶裙前摆，另一只手捡起脚边的棒球，站直身体，右手手指搭在缝线上握好球。  切35mm连续动作镜头，摄影机在两人连线的侧面，高度正常：女生在画面右侧，男生在画面左侧，两人全身和中间三米的空间都在画面里。男生仍然松松地站着，手套随意地举在胸前。  女生左脚向他的方向迈出一小步，身体侧转，右臂从肩后挥出，用干净标准的上手投球动作把球扔出去。她不抬高腿，百褶裙随着迈步和转身轻轻摆动，短发发尾跟着甩起。棒球又快又直，水平飞过三米，“啪”的一声正中男生的手套。  男生的手套被球的力道带得往后一顿，他下意识退了半步，左手在半空停住，然后轻轻甩了甩戴手套的左手，像被震麻了。完整保留“迈步 — 出手 — 球飞行 — 进手套 — 男生反应”的连续关系。棒球不变形，不拐弯，不穿过人物身体，最后稳稳留在他的手套里。  音效：乐福鞋踩地的轻响，出手时衣料的摩擦声，棒球破空的短促风声，进手套时一声清脆响亮的“啪”，男生钉鞋后退半步的摩擦声。  [00:14–00:18] 镜头四：他的坏笑变成服气  紧接镜头三，棒球仍在男生的手套里。85mm男生近景，摄影机在女生的位置附近。男生低头看了一眼手套里的球，眉毛微微抬起，嘴角的自信停住了半拍。他又轻轻甩了一下左手，然后抬头看着女生，短促地呼出一口气，露出一个带点无奈的笑，轻轻点了点头，像是承认这一局输给了她。  切女生正面近景，她站在原地，仍面朝他。她没有大笑，只是微微抬起下巴，眼睛看着他，嘴角出现一个很小的得意弧度。然后她侧身，从左侧的矮墙上拿回自己的饮料，把学生包背回左肩，准备离开，动作从容。  镜头保持轻快。不加围观学生起哄，不出现夸张的丢脸表情。两人的较劲只是青春期的玩笑，情绪已经从小冲突变成互相注意。  音效：男生短促的呼气声，手套皮革的轻响，女生拿起饮料时瓶底擦过墙面的轻响，书包带和校服的摩擦声。蝉鸣持续，但音量低于人物动作。  [00:18–00:22] 镜头五：这一瓶，算我赔礼  紧接镜头四，女生拿着自己的饮料，刚转身准备走。50mm中近景，摄影机在售货机侧面，拍男生的侧身。男生两步跨到她右后方的售货机前，棒球仍留在左手的手套里。他用右手从棒球裤口袋里摸出几枚硬币。  用三个清楚的细节镜头完成购买：  硬币投进投币口。 他的手指按下同款葡萄汽水的按键。 饮料落进取物口。  售货机上没有二维码和可读文字。然后他俯身用右手取出饮料，直起身，转向还没走远的女生。  切正面双人中近景，女生在画面左侧，男生在画面右侧。他比她高很多，微微低头看着她。他右手把新买的葡萄汽水递到她面前，伸手的幅度自然，瓶子停在她身前，不碰到她。戴着手套的左手垂在身侧。他不再坏笑，先低头看了一眼她刚被球碰到的左脚，再看回她的脸，轻轻低一下头，用认真又有点不好意思的表情道歉。  女生看着递过来的饮料，目光在新瓶子和自己手里的瓶子之间移动，嘴角渐渐放松。  音效：几声连续但不机械的投币声，按键轻响，饮料落进取物口的闷响，塑料瓶被拿起的摩擦声。不要把售货机的声音处理成音乐节拍。  [00:22–00:26] 镜头六：两瓶刚刚好  紧接镜头五，男生仍把新饮料递在她身前。85mm正面上半身双人近景，女生在画面左侧，男生在画面右侧，两人胸前都能看到浅紫色的饮料瓶，女生抬头看着他。女生没有接过他的新饮料，而是举起自己那瓶，轻轻碰了一下他递来的瓶身，动作短小、准确。  她看着他，露出一个真正放松的笑。男生先是微微一怔，随后眉眼舒展开，嘴角自然上扬。他收回瓶子，用戴手套的左手夹住瓶身，右手拧开瓶盖。女生同时拧开自己的瓶盖，男生稍早一点，女生紧接着拧开。两声短促的气泡泄压声先后响起，空气里的尴尬随之松开。  保持两人之间的眼神交流，不突然拥抱，不牵手，不摆拍。女生的笑里有一点赢了之后的得意，男生的笑里有一点被她吸引的局促，情感停在刚刚开始的校园好感上。  音效：两只塑料瓶轻轻相碰的闷脆声，瓶盖螺纹的转动声，两声自然的“嘶”，微弱的呼吸声和衣料声。没有心跳声，没有浪漫音乐。  [00:26–00:30] 镜头七：葡萄汽水与青春的广告定格  紧接镜头六，从瓶身近景自然切到产品画面。两瓶“紫遇”葡萄汽水并排放在浅灰色矮墙上，标签朝向镜头，冷凝水清晰可见，浅紫色液体里的细小气泡缓缓上升。用85mm到100mm近摄，焦点锁定在前面的饮料上，背景适度虚化，但仍能看出是日本高中的棒球场边。  背景里，女生坐在矮墙稍远的位置，双腿自然垂下，学生包放在身旁，手里拿着拧开的那瓶饮料。男生已经回到边门旁，用右手把那颗棒球轻轻往上抛起，再用左手的手套稳稳接住，然后偏头看向女生，像是想挽回刚才的面子。女生轻轻笑了起来。两人的动作都只是陪衬，产品始终占据最主要的视觉位置。  画面右侧留出干净的空间，用纤细、清楚的深灰色字体出现两行字：  紫遇 葡萄汽水 气泡升起，刚好遇见你。  文字在第27秒前完整出现，一直保持到第30秒。最后的构图保持稳定，只允许冷凝水滑落、树叶轻晃和背景人物的轻微动作，不再切换画面。不出现任何真实品牌，也不出现未经确认的功效宣传。  音效：清楚但柔和的气泡细响，远处一声棒球落进手套的轻响，树叶沙沙声和蝉鸣。结尾自然收住，没有音乐落点。  \n【必须保持的执行约束】  第一幕始终先拍女生，男生在棒球碰到她之后才出现。 棒球是在地上慢慢滚过来、轻轻弹了两下后碰到她的左脚，不飞起来砸人，不砸脸、不撞倒人。 男生的顽皮只通过表情和姿态表现，他不会再朝女生扔球。 女生的投球必须真实可见：迈步、转身、出手连贯，棒球直线飞行，正中手套。 全片只有一颗棒球，扔回后一直留在男生的手套里或手上。 全片只有两瓶主角饮料：女生一瓶、男生一瓶，包装一致，位置连续。 人物面貌、齐颈短发、水手服、领结、百褶裙、乐福鞋、学生包、7号棒球服、棒球帽、手套和钉鞋保持一致。两人的身高差在每个双人镜头里保持一致。 日本高中校园的氛围贯穿每个镜头。至少在开场、投球镜头和结尾保留以下环境信息中的两项：教学楼、绿色围网、土质棒球场或挡球网、学生制服、社团训练。 画面保持略暗的青绿色阴影、柔和的灰白高光和干净自然的肤色，不加明显颗粒。 全片任何画面都不出现二维码、条形码或付款码，包括售货机、饮料标签、贴纸和背景墙面。 声音只有无旋律的背景音乐和现场音效：环境音、动作音效和呼吸声。不出现旋律、歌曲或人声哼唱。  \n【负面】  二维码、付款码、条形码；真实品牌标志、能读出的校名、队名、招牌或日文字样；漫画线条、卡通表情、速度光带、文字贴纸；棒球飞起砸人、砸脸、人物摔倒；棒球变形、拐弯、穿过身体、凭空出现第二颗球；手套换手；凭空多出或消失的饮料瓶；女生长发、浓妆、高抬腿投球；从裙底方向拍摄、有窥视感的角度；五官漂移、手指畸形；过度磨皮、塑料皮肤、粗颗粒、浓雾；旋律、歌曲、人声哼唱、心跳声、卡通音效、上下课铃旋律、棒球部整齐口号。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-8615c286/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 棒球场边的冰镇葡萄汽水 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《棒球场边的冰镇葡萄汽水》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/1c95eb4a-6814-42ac-a148-1aa4604ea923.mp4",
+    "source": {
+      "url": "https://x.com/TanLuAI/status/2125932574229111210",
+      "author": "@TanLuAI",
+      "author_url": "https://x.com/TanLuAI",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@TanLuAI",
+      "license_url": null
+    },
+    "added_at": "2026-12-02",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2，未经独立核实。完整提示词来自原帖正文。",
+      "zh-CN": "作者自述使用 MAGI-2，未经独立核实。完整提示词来自原帖正文。"
+    }
+  },
+  {
+    "id": "cms-c1b1dd66",
+    "status": "published",
+    "title": {
+      "en": "染成粉色的衬衫与两顿晚餐",
+      "zh-CN": "染成粉色的衬衫与两顿晚餐"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@Kiber_Alla): 染成粉色的衬衫与两顿晚餐.",
+      "zh-CN": "社区 MAGI-2 视频案例（@Kiber_Alla）：染成粉色的衬衫与两顿晚餐。"
+    },
+    "category": "dialogue-lip-sync",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "# global_caption\n\ncore_caption:一段30秒的1990年代浪漫喜剧场景，共六个镜头：在1994年夜晚城市里一间小洗衣店，一排洗衣机和一张折叠台中，穿褪色牛仔夹克、深棕色短发的男人从洗衣机里取出自己的白衬衫，发现它们被穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人的红色短裤染成了粉色，并把这次意外变成了和她的一次晚餐约会，情绪从沮丧转为俏皮的调情。\nformat_and_structure:30秒，9:16，实时运动。六个镜头以硬切连接，切点在5.0秒、9.0秒、14.0秒、18.5秒和23.0秒。\nnarrative_and_emotional_design:他打开洗衣机，以为会拿到干净的白衬衫，却发现每一件都变成了粉色，女人的红色短裤缠在里面；他转身质问她；她用一句俏皮的夸奖回应，并提出用一顿晚餐代替新衬衫；他讨价还价要两顿晚餐，两人最后相视而笑；情绪由两人的表情、短暂的停顿和他手里的粉色衬衫传达。\nvisual_design:1990年代好莱坞浪漫喜剧，35毫米彩色负片胶片拍摄；暖金色调，暗部柔和、呈奶油色，每个光源周围有柔和的光晕，整个画面带有细腻的有机胶片颗粒，饱和度克制，粉色衬衫和红色短裤是画面中唯一的强烈色彩；光线只来自天花板上的长条日光灯管发出的柔和均匀的白光，以及后墙自动售货机发出的暖琥珀色光；中景使用50mm焦距效果，特写使用85mm焦距效果，浅景深，背景高光虚化成柔和的椭圆形光斑；空气中飘着一层烘干机散出的淡淡暖色水汽。\naudio_design:烘干机持续运转的嗡嗡声和滚筒有节奏的翻转声；洗衣机门的咔哒声和湿布料柔和的啪嗒声；无音乐；男人和女人之间的英语对白，共五句台词，每次只有一个人说话。\n\ncontinuity_requirements:穿褪色牛仔夹克、深棕色短发的男人和穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人在每个镜头中保持相同的面孔、发型和服装 | 洗衣店始终保持左侧一排前开式洗衣机、右侧折叠台、后方昏暗临街窗户的布局 | 五件被染成淡粉色的男式衬衫从出现起始终是粉色，一条带白色滚边的鲜红色棉质跑步短裤始终是红色；男人一直拿着短裤，直到在shot_04_five_shirts中递给女人 | 手、手指、面孔和四肢在每个动作和剪切中保持形状\n\n# reference_bank\n\n## reference_bank1\n\nreference_identifier:ref_man\nreference_type:character\nlabel:男人\nrole:洗衣店里白衬衫被染成粉色的顾客；他说三句台词。\ndescription:穿褪色牛仔夹克、深棕色短发的男人\nappearance_or_design:约28岁的美国男人，身材偏瘦，深棕色短发头顶略显凌乱，淡淡的胡茬，温暖的棕色眼睛，浅蓝色褪色牛仔夹克里面是一件纯白圆领T恤，深色直筒牛仔裤，一双旧白色帆布鞋。\n\n## reference_bank2\n\nreference_identifier:ref_woman\nreference_type:character\nlabel:女人\nrole:在旁边折叠台叠衣服的女人，红色短裤的主人；她说两句台词。\ndescription:穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人\nappearance_or_design:约27岁的美国女人，身材纤细，栗棕色头发用玳瑁色鲨鱼夹盘起，几缕散发垂在脸旁，自然妆容，柔和的棕色唇色，小巧的金色圈形耳环，宽大的奶油色麻花针织开衫里面是一件纯白上衣，高腰浅色水洗牛仔裤。\n\n## reference_bank3\n\nreference_identifier:ref_laundromat\nreference_type:setting\nlabel:洗衣店\nrole:整个场景发生的地点。\ndescription:1994年夜晚城市里一间小洗衣店，一排洗衣机和一张折叠台\nappearance_or_design:狭长的房间；左墙一排白色前开式洗衣机，带圆形玻璃门，后面是叠放着正在转动的烘干机；右侧一张长木折叠台，上面放着塑料洗衣篮和叠好的衣服；后墙边一台发出琥珀色光的自动售货机；后方一扇大而昏暗的临街窗户，窗外有模糊的过往车灯；磨旧的棋盘格油毡地面；天花板上是长条日光灯管。\n\n## reference_bank4\n\nreference_identifier:ref_pink_shirts\nreference_type:object\nlabel:粉色衬衫\nrole:被染色的衬衫，男人的损失。\ndescription:五件被染成淡粉色的男式衬衫\nappearance_or_design:五件湿透的棉质男式正装衬衫，有领子和纽扣，全部均匀地染成柔和的淡粉色，缠在一起。\n\n## reference_bank5\n\nreference_identifier:ref_red_shorts\nreference_type:object\nlabel:红色短裤\nrole:把衬衫染成粉色的罪魁祸首，属于女人。\ndescription:一条带白色滚边的鲜红色棉质跑步短裤\nappearance_or_design:女式鲜红色棉质跑步短裤，侧缝有细白色滚边，松紧腰头，湿漉漉、皱成一团。\n\n# shot_timeline\n\n## shot_timeline1\n\nshot_identifier:shot_01_pink_reveal\n\ntime_range_seconds:0.0 | 5.0\nscene_reference_identifier:ref_laundromat\nshot_caption:穿褪色牛仔夹克、深棕色短发的男人蹲在1994年夜晚城市里一间小洗衣店，一排洗衣机和一张折叠台中一台打开的洗衣机前，把五件被染成淡粉色的男式衬衫一件接一件取出来；他举起第一件，盯着它看，再取出下一件，每一件都和第一件一样粉；他的肩膀垂了下来。\ncamera_lighting_and_composition:中景，右前方，低角度，位于洗衣机旁，50mm焦距效果；镜头缓慢推轨前推，从中景推到中近景，结束在他越过粉色衬衫的脸上；穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人在右侧背景的折叠台旁，虚焦柔和；日光灯的光均匀地照在他脸上，洗衣机玻璃门上有一道柔和的高光。\nmotion_and_physical_logic:0.3秒时他用双手把第一件衬衫拉出来，湿衬衫沉甸甸地展开，滴着水。1.8秒时他把它举到一臂远。3.0秒时他把它丢在膝盖上，把其余衬衫缠成一团粉色地拉出来。4.2秒时他的肩膀一沉，呼出一口气。\n\nreference_identifiers:ref_man | ref_woman | ref_pink_shirts | ref_laundromat\n\naudio_event_identifiers:audio_laundromat_bed | audio_washer_fabric\n\n## shot_timeline2\n\nshot_identifier:shot_02_red_shorts\n\ntime_range_seconds:5.0 | 9.0\nscene_reference_identifier:ref_laundromat\nshot_caption:切到穿褪色牛仔夹克、深棕色短发的男人的中近景，他仍蹲在洗衣机前；他把那团五件被染成淡粉色的男式衬衫扯开，从里面拉出一条带白色滚边的鲜红色棉质跑步短裤；他用两根手指拎着腰头把它举起来，看了一眼，然后转头看向折叠台旁的女人，说出他的台词。\ncamera_lighting_and_composition:中近景，左前方，平视，85mm焦距效果，浅景深；固定机位，带轻微的手持漂移；红色短裤举在画面左侧，他的脸在右三分之一处；穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人在他肩后的折叠台旁，虚焦柔和；日光灯的白光从上方均匀照下。\nmotion_and_physical_logic:5.3秒时他的手指在粉色衣团里摸到红色短裤。6.0秒时他拎着腰头把它提起来，短裤垂着，滴着水。6.8秒时他把头转向折叠台。7.2秒时他的嘴唇张开，8.2秒时合上。8.3秒时他的眉毛扬起并保持扬起。\n\nreference_identifiers:ref_man | ref_red_shorts | ref_pink_shirts | ref_woman | ref_laundromat\n\naudio_event_identifiers:audio_laundromat_bed | audio_line_01\n\n## shot_timeline3\n\nshot_identifier:shot_03_her_comeback\n\ntime_range_seconds:9.0 | 14.0\nscene_reference_identifier:ref_laundromat\nshot_caption:切到穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人的特写，她站在折叠台旁，手里拿着一条叠了一半的毛巾；她看到红色短裤，愣了一拍，脸颊微微泛红；接着她抿了抿嘴唇，歪了歪头，带着狡黠的半笑说出她的台词。\ncamera_lighting_and_composition:特写，右前方，平视，85mm焦距效果，浅景深；镜头缓慢推近；她的脸位于左三分之一处；自动售货机的暖琥珀色光从后方勾勒出她的发丝，日光灯的柔和白光从前方照亮她的脸；背景的洗衣机虚化成柔和的光斑。\nmotion_and_physical_logic:9.2秒时她叠毛巾的手停住。9.8秒时她的眼睛微微睁大，目光扫向短裤又回到他身上。10.6秒时她抿起嘴唇，头微微一歪。11.0秒时她的嘴唇张开，12.8秒时合上。13.0秒时一个半笑在她脸上停留下来。\n\nreference_identifiers:ref_woman | ref_laundromat\n\naudio_event_identifiers:audio_laundromat_bed | audio_line_02\n\n## shot_timeline4\n\nshot_identifier:shot_04_five_shirts\n\ntime_range_seconds:14.0 | 18.5\nscene_reference_identifier:ref_laundromat\nshot_caption:切到过肩中景：穿褪色牛仔夹克、深棕色短发的男人已经走到折叠台前，隔着台子站在穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人对面，一手拿着一件五件被染成淡粉色的男式衬衫中的衬衫，一手拿着一条带白色滚边的鲜红色棉质跑步短裤；他语气平淡地说出他的台词，把红色短裤递给她；她接过短裤。\ncamera_lighting_and_composition:中景，从女人的左后方越过她的肩膀拍摄，平视，50mm焦距效果；她的肩膀和鲨鱼夹在左侧前景中虚焦；他以四分之三侧脸朝向镜头；固定机位，带轻微漂移；日光灯的白光均匀照亮两人，后方窗户昏暗。\nmotion_and_physical_logic:14.3秒时他把粉色衬衫放在折叠台上。15.0秒时他的嘴唇张开，16.6秒时合上。16.8秒时他把红色短裤递过去。17.4秒时她的手抓住短裤的腰头，他在她抓牢之后才松手。17.9秒时她把短裤收到身侧。\n\nreference_identifiers:ref_man | ref_woman | ref_pink_shirts | ref_red_shorts | ref_laundromat\n\naudio_event_identifiers:audio_laundromat_bed | audio_line_03\n\n## shot_timeline5\n\nshot_identifier:shot_05_dinner_offer\n\ntime_range_seconds:18.5 | 23.0\nscene_reference_identifier:ref_laundromat\nshot_caption:切到穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人的特写；她把红色短裤藏到身后，身体微微前倾靠近他，挑起一边眉毛，说出她的台词。\ncamera_lighting_and_composition:特写，左前方，平视，85mm焦距效果，浅景深；固定机位，带轻微的手持漂移；她的脸位于右三分之一处；自动售货机的琥珀色光从后方照亮她的发丝，日光灯的柔和白光照亮她的脸。\nmotion_and_physical_logic:18.8秒时她把短裤藏到身后。19.2秒时她身体微微前倾。19.6秒时她的嘴唇张开，21.2秒时合上。21.4秒时她的一边眉毛扬起，嘴角上扬并保持。\n\nreference_identifiers:ref_woman | ref_red_shorts | ref_laundromat\n\naudio_event_identifiers:audio_laundromat_bed | audio_line_04\n\n## shot_timeline6\n\nshot_identifier:shot_06_two_dinners\n\ntime_range_seconds:23.0 | 30.0\nscene_reference_identifier:ref_laundromat\nshot_caption:切到穿褪色牛仔夹克、深棕色短发的男人的特写；他拿起一件五件被染成淡粉色的男式衬衫中的衬衫贴在胸前，低头看了看颜色，又抬眼看她，停顿片刻，说出他的台词；笑容在他脸上慢慢展开，他轻轻摇了摇头，把粉色衬衫在胸前抚平，动作一直持续到最后一帧。\ncamera_lighting_and_composition:特写，右前方，平视，85mm焦距效果，浅景深；镜头缓慢推近；他的脸位于左三分之一处，粉色衬衫在画面下方；日光灯的柔和白光照亮他的脸，背景的自动售货机虚化成暖琥珀色的椭圆光斑。\nmotion_and_physical_logic:23.4秒时他举起衬衫贴在胸前，低头看它。24.6秒时他抬眼看向她。25.6秒时他的嘴唇张开，26.8秒时合上。27.0秒时笑容在他脸上展开。28.0秒时他轻轻摇头，用一只手把粉色衬衫在胸前抚平，笑容不变，动作一直延续到最后一帧。\n\nreference_identifiers:ref_man | ref_pink_shirts | ref_laundromat\n\naudio_event_identifiers:audio_laundromat_bed | audio_line_05\n\n# audio_event_timeline\n\n## audio_event_timeline1\n\naudio_event_identifier:audio_laundromat_bed\nevent_type:ambient\n\ntime_range_seconds:0.0 | 30.0\nsource_reference_identifier:ref_laundromat\naudio_caption:烘干机持续运转的低沉嗡嗡声和滚筒有节奏的翻转声，音量低而稳定，在整个场景中保持不变。\nsynchronization_note:贯穿所有镜头，在每次硬切时保持连续。\n\n## audio_event_timeline2\n\naudio_event_identifier:audio_washer_fabric\nevent_type:foley\n\ntime_range_seconds:0.0 | 5.0\nsource_reference_identifier:ref_pink_shirts\naudio_caption:洗衣机门的一声咔哒，随后是湿棉布被拉出时沉重柔和的啪嗒声和滴水声。\nsynchronization_note:与shot_01_pink_reveal中男人从洗衣机里拉出每件衬衫的动作同步。\n\n## audio_event_timeline3\n\naudio_event_identifier:audio_line_01\nevent_type:dialogue\n\ntime_range_seconds:7.2 | 8.2\nsource_reference_identifier:ref_man\naudio_caption:约28岁的男声，温暖的中音，语气困惑又有点无奈，近距离收音；用英语说出。\nspoken_text:Is that yours?\nsynchronization_note:ref_man的唇形与shot_02_red_shorts中的每个词完全吻合；7.2秒前和8.2秒后嘴唇闭合；每次只有一个人说话。\n\n## audio_event_timeline4\n\naudio_event_identifier:audio_line_02\nevent_type:dialogue\n\ntime_range_seconds:11.0 | 12.8\nsource_reference_identifier:ref_woman\naudio_caption:约27岁的女声，略带沙哑的温暖嗓音，俏皮、自信，带着压住的笑意，近距离收音；用英语说出。\nspoken_text:Pink's a strong color on you.\nsynchronization_note:ref_woman的唇形与shot_03_her_comeback中的每个词完全吻合；11.0秒前和12.8秒后嘴唇保持不动；每次只有一个人说话。\n\n## audio_event_timeline5\n\naudio_event_identifier:audio_line_03\nevent_type:dialogue\n\ntime_range_seconds:15.0 | 16.6\nsource_reference_identifier:ref_man\naudio_caption:同一个男声，语气平淡、故作严肃，近距离收音；用英语说出。\nspoken_text:You owe me five shirts.\nsynchronization_note:ref_man的唇形与shot_04_five_shirts中的每个词完全吻合；15.0秒前和16.6秒后嘴唇闭合；每次只有一个人说话。\n\n## audio_event_timeline6\n\naudio_event_identifier:audio_line_04\nevent_type:dialogue\n\ntime_range_seconds:19.6 | 21.2\nsource_reference_identifier:ref_woman\naudio_caption:同一个女声，轻柔、调皮，语调上扬，近距离收音；用英语说出。\nspoken_text:How about one dinner?\nsynchronization_note:ref_woman的唇形与shot_05_dinner_offer中的每个词完全吻合；19.6秒前和21.2秒后嘴唇保持不动；每次只有一个人说话。\n\n## audio_event_timeline7\n\naudio_event_identifier:audio_line_05\nevent_type:dialogue\n\ntime_range_seconds:25.6 | 26.8\nsource_reference_identifier:ref_man\naudio_caption:同一个男声，停顿之后慢慢说出，带着刚刚浮现的笑意，近距离收音；用英语说出。\nspoken_text:Two dinners.\nsynchronization_note:ref_man的唇形与shot_06_two_dinners中的每个词完全吻合；25.6秒前和26.8秒后嘴唇保持不动；每次只有一个人说话。\n\ngeneration_requirements:纯文本生成，无输入图像 | 剪切：五次，在5.0秒、9.0秒、14.0秒、18.5秒和23.0秒 | 台词：五句，全部用英语说出；音乐：无 | 1990年代35毫米彩色负片浪漫喜剧画面风格 | 可见文字数量：0；画面中没有字幕、没有水印；最后一帧动作仍在继续，没有定格，没有淡出，没有黑屏",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "dialogue"
+    },
+    "preview": {
+      "path": "assets/examples/cms-c1b1dd66/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 染成粉色的衬衫与两顿晚餐 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《染成粉色的衬衫与两顿晚餐》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/b4dbb8a0-3c46-42b9-9f3e-d32522f1d6c0.mp4",
+    "source": {
+      "url": "https://x.com/Kiber_Alla/status/2127559539738415615",
+      "author": "@Kiber_Alla",
+      "author_url": "https://x.com/Kiber_Alla",
+      "platform": "X",
+      "published_at": "2026-12-01"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@Kiber_Alla",
+      "license_url": null
+    },
+    "added_at": "2026-12-02",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者在 X 的自述，未经独立核实。完整提示词来自作者对原帖的回复：https://x.com/Kiber_Alla/status/2127559544771416079",
+      "zh-CN": "MAGI-2 为作者在 X 的自述，未经独立核实。完整提示词来自作者对原帖的回复：https://x.com/Kiber_Alla/status/2127559544771416079"
+    }
+  },
+  {
+    "id": "cms-cf85eeb8",
+    "status": "published",
+    "title": {
+      "en": "小狗第一次见到雪",
+      "zh-CN": "小狗第一次见到雪"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@Kiber_Alla): 小狗第一次见到雪.",
+      "zh-CN": "社区 MAGI-2 视频案例（@Kiber_Alla）：小狗第一次见到雪。"
+    },
+    "category": "dialogue-lip-sync",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "# global_caption\n\ncore_caption:一段18秒的冬季萌宠喜剧短片，共五个镜头：在阳光明媚的雪后后院，戴红色项圈的黑色拉布拉多幼犬第一次见到雪，它小心翼翼地闻雪，打了个喷嚏，试探着用爪子拍雪，然后全速冲刺，一头扎进一个大雪堆，最后从雪堆里钻出来，全身沾满白雪，开心地喘着气，情绪从好奇的犹豫转为纯粹的狂喜。\nformat_and_structure:18秒，9:16，实时运动。五个镜头以硬切连接，切点在3.5秒、7.5秒、11.0秒和15.0秒。\nnarrative_and_emotional_design:门打开，小狗站在门槛上愣住，看着满院的白雪；它低头闻雪，雪粘在鼻子上，它打了个喷嚏；它用一只爪子试探地拍了拍雪，然后跳起来扑雪；它突然全速冲向雪堆，一头扎进去消失不见，只有尾巴露在外面摇；它从雪堆里钻出来，全身雪白，只有黑鼻子和眼睛露在外面，张嘴喘气，一副快乐的样子；情绪由小狗的身体语言和越来越大的动作传达。\nvisual_design:电影级真人实拍质感，带有细腻的胶片颗粒；明亮的冬日色调，白雪在阳光下闪着细小的光点，蓝天，饱和度自然；主光是低角度的冬日早晨阳光，从侧后方照来，给小狗的黑毛勾出一道亮边；低机位贴近地面，中景使用35mm焦距效果，特写使用85mm焦距效果，浅景深；雪粉在阳光中飞扬。\naudio_design:后门打开的吱呀声；小狗踩雪的轻轻嘎吱声；一声响亮又滑稽的小喷嚏；小狗兴奋的小叫声；扎进雪堆的噗的一声闷响；每一刻不超过三层声音；无音乐；无对白。\n\ncontinuity_requirements:戴红色项圈的黑色拉布拉多幼犬在每个镜头中保持相同的体型、毛色和红色项圈；从shot_04_dive起它身上沾满白雪 | 雪后后院保持相同的布局：后门和台阶在一侧，大雪堆在木栅栏旁 | 小狗的四条腿、耳朵、尾巴和身体在每个动作和剪切中保持形状，始终只有四条腿\n\n# reference_bank\n\n## reference_bank1\n\nreference_identifier:ref_puppy\nreference_type:character\nlabel:小狗\nrole:第一次见到雪的小狗，故事的主角。\ndescription:戴红色项圈的黑色拉布拉多幼犬\nappearance_or_design:一只约四个月大的黑色拉布拉多幼犬，短短的乌黑发亮的毛，软软的耷拉耳朵，大大的爪子，粗粗的尾巴，深棕色的眼睛，脖子上戴着一个红色项圈。\n\n## reference_bank2\n\nreference_identifier:ref_yard\nreference_type:setting\nlabel:后院\nrole:整个场景发生的地方。\ndescription:阳光明媚的雪后后院\nappearance_or_design:一栋房子的后院，白色木门和三级木台阶通向院子，院子里覆盖着厚厚的、平整的新雪，木栅栏旁堆着一个半人高的大雪堆，几棵积雪的松树，晴朗的蓝天。\n\n# shot_timeline\n\n## shot_timeline1\n\nshot_identifier:shot_01_threshold\n\ntime_range_seconds:0.0 | 3.5\nscene_reference_identifier:ref_yard\nshot_caption:阳光明媚的雪后后院的白色木门被一只手推开，戴红色项圈的黑色拉布拉多幼犬走到门槛上，突然停住，歪着头看着满院的白雪，耳朵竖起来一点。\ncamera_lighting_and_composition:中景，从院子里正对着门，低角度，35mm焦距效果；固定机位；小狗在画面中央的门槛上，门框围住它；早晨的阳光照亮门前的雪，门内略暗。\nmotion_and_physical_logic:0.3秒时一只手从门内推开门。1.0秒时小狗小跑到门槛上。1.6秒时它突然停下，前爪停在门槛边缘。2.4秒时它的头歪向一边，耳朵微微抬起。\n\nreference_identifiers:ref_puppy | ref_yard\n\naudio_event_identifiers:audio_door | audio_puppy\n\n## shot_timeline2\n\nshot_identifier:shot_02_sniff_sneeze\n\ntime_range_seconds:3.5 | 7.5\nscene_reference_identifier:ref_yard\nshot_caption:切到戴红色项圈的黑色拉布拉多幼犬的特写：它站在最下面一级台阶上，伸长脖子低头闻雪，鼻子碰到雪，鼻尖粘上了一小撮雪；它愣了一下，然后打了一个大大的喷嚏，用力甩头。\ncamera_lighting_and_composition:特写，侧面，贴近雪面的低角度，85mm焦距效果，浅景深；固定机位；小狗的头和雪面在画面中，背景的院子虚化；阳光从侧后方照来，雪粒闪着细小的光。\nmotion_and_physical_logic:3.8秒时它伸长脖子，鼻子慢慢靠近雪面。4.6秒时鼻尖碰到雪，粘上一小撮雪。5.4秒时它愣住，眼睛眨了眨。6.0秒时它打了一个喷嚏，头猛地一缩，雪从鼻子上飞掉。6.6秒时它用力甩头，耳朵甩动。\n\nreference_identifiers:ref_puppy | ref_yard\n\naudio_event_identifiers:audio_puppy | audio_snow_steps\n\n## shot_timeline3\n\nshot_identifier:shot_03_paw_pounce\n\ntime_range_seconds:7.5 | 11.0\nscene_reference_identifier:ref_yard\nshot_caption:切到中景：戴红色项圈的黑色拉布拉多幼犬站在院子的雪地上，用一只前爪试探地拍了拍雪，又拍了一下，然后屁股翘起，尾巴狂摇，猛地扑向雪，雪粉飞起。\ncamera_lighting_and_composition:中景，正面，贴近雪面的低角度，35mm焦距效果；固定机位；小狗在画面中央，身后是平整的雪地和松树；阳光照亮飞起的雪粉。\nmotion_and_physical_logic:7.8秒时它用右前爪轻轻拍雪。8.4秒时再拍一下，留下小小的爪印。9.0秒时它压低前身，屁股翘起，尾巴快速摇动。9.8秒时它向前一扑，前爪砸进雪里，雪粉飞起。\n\nreference_identifiers:ref_puppy | ref_yard\n\naudio_event_identifiers:audio_puppy | audio_snow_steps\n\n## shot_timeline4\n\nshot_identifier:shot_04_dive\n\ntime_range_seconds:11.0 | 15.0\nscene_reference_identifier:ref_yard\nshot_caption:切到全景：戴红色项圈的黑色拉布拉多幼犬全速冲过雪地，耳朵向后飞，一头扎进木栅栏旁的大雪堆，整个身体消失在雪堆里，只剩下尾巴露在外面疯狂地摇。\ncamera_lighting_and_composition:全景，侧面，低角度，24mm焦距效果；镜头随小狗快速横移，最后停在雪堆前；阳光下雪堆闪闪发光，扎进去时雪粉在空中爆开。\nmotion_and_physical_logic:11.2秒时小狗开始冲刺，雪从爪下飞溅。12.4秒时它跃起，头朝前扎进雪堆。12.8秒时雪粉在雪堆上方炸开。13.4秒时它的身体完全消失，只有尾巴露在雪堆外面快速摇动。\n\nreference_identifiers:ref_puppy | ref_yard\n\naudio_event_identifiers:audio_snow_steps | audio_plop\n\n## shot_timeline5\n\nshot_identifier:shot_05_snow_puppy\n\ntime_range_seconds:15.0 | 18.0\nscene_reference_identifier:ref_yard\nshot_caption:切到雪堆的特写：戴红色项圈的黑色拉布拉多幼犬从雪堆里钻出来，从头到脚沾满白雪，只有黑鼻子、眼睛和红色项圈露在外面，它张着嘴开心地喘气，舌头伸出来，然后用力抖动全身，雪粉四溅，动作一直持续到最后一帧。\ncamera_lighting_and_composition:特写，正面，贴近雪面的低角度，85mm焦距效果，浅景深；固定机位；小狗的脸在画面中央，阳光从侧后方照来，抖落的雪粉在逆光中闪闪发光。\nmotion_and_physical_logic:15.2秒时小狗的头从雪堆里钻出来。15.8秒时它的整个身体爬出来，全身雪白。16.4秒时它张嘴喘气，舌头伸出来。17.0秒时它用力抖动全身，雪粉向四周飞散，动作延续到最后一帧。\n\nreference_identifiers:ref_puppy | ref_yard\n\naudio_event_identifiers:audio_puppy | audio_plop\n\n# audio_event_timeline\n\n## audio_event_timeline1\n\naudio_event_identifier:audio_door\nevent_type:foley\n\ntime_range_seconds:0.3 | 1.2\nsource_reference_identifier:ref_yard\naudio_caption:白色木门被推开时的吱呀声。\nsynchronization_note:落在0.3秒门被推开时。\n\n## audio_event_timeline2\n\naudio_event_identifier:audio_puppy\nevent_type:foley\n\ntime_range_seconds:0.0 | 18.0\nsource_reference_identifier:ref_puppy\naudio_caption:小狗好奇的呜呜声，一声响亮滑稽的小喷嚏，兴奋的小叫声，最后开心的喘气声。\nsynchronization_note:喷嚏落在6.0秒，喘气声跟随shot_05_snow_puppy。\n\n## audio_event_timeline3\n\naudio_event_identifier:audio_snow_steps\nevent_type:foley\n\ntime_range_seconds:3.5 | 15.0\nsource_reference_identifier:ref_yard\naudio_caption:小爪子踩在新雪上的轻轻嘎吱声，冲刺时变得又快又密。\nsynchronization_note:跟随小狗的每一步和每一次扑雪。\n\n## audio_event_timeline4\n\naudio_event_identifier:audio_plop\nevent_type:sound effect\n\ntime_range_seconds:12.4 | 18.0\nsource_reference_identifier:ref_yard\naudio_caption:扎进雪堆时噗的一声闷响，钻出来时雪块散落的沙沙声，抖动时雪粉四溅的声音。\nsynchronization_note:闷响落在12.4秒扎进雪堆时，沙沙声跟随15.2秒钻出和17.0秒抖动。\n\ngeneration_requirements:纯文本生成，无输入图像 | 剪切：四次，在3.5秒、7.5秒、11.0秒和15.0秒 | 台词：无；音乐：无 | 明亮的冬日萌宠喜剧电影级真人实拍风格，胶片颗粒 | 可见文字数量：0；画面中没有字幕、没有水印；小狗始终只有四条腿；最后一帧动作仍在继续，没有定格，没有淡出，没有黑屏",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 18.1,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "dialogue"
+    },
+    "preview": {
+      "path": "assets/examples/cms-cf85eeb8/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 小狗第一次见到雪 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《小狗第一次见到雪》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/90f86e27-9a1a-4e05-af57-8e06ab1c7d93.mp4",
+    "source": {
+      "url": "https://x.com/Kiber_Alla/status/2127589292276895886",
+      "author": "@Kiber_Alla",
+      "author_url": "https://x.com/Kiber_Alla",
+      "platform": "X",
+      "published_at": "2026-12-01"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@Kiber_Alla",
+      "license_url": null
+    },
+    "added_at": "2026-12-02",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者在 X 的自述，未经独立核实。完整提示词来自作者对原帖的回复：https://x.com/Kiber_Alla/status/2127589295296807111",
+      "zh-CN": "MAGI-2 为作者在 X 的自述，未经独立核实。完整提示词来自作者对原帖的回复：https://x.com/Kiber_Alla/status/2127589295296807111"
+    }
+  },
+  {
+    "id": "cms-fb91acf1",
+    "status": "published",
+    "title": {
+      "en": "桌面女孩把光标扔进回收站",
+      "zh-CN": "桌面女孩把光标扔进回收站"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@zhouluobo): 桌面女孩把光标扔进回收站.",
+      "zh-CN": "社区 MAGI-2 视频案例（@zhouluobo）：桌面女孩把光标扔进回收站。"
+    },
+    "category": "dialogue-lip-sync",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "生成一段约15秒的横屏真人质感趣味视频，16:9，融合真人实拍、电脑桌面交互、轻喜剧表演与打破第四面墙的视觉效果。\n\n【核心剧情】\n\n电脑桌面壁纸里的女孩 {{Mixed 1}} 正在悠闲地整理头发，突然发现屏幕外的人不断用鼠标指针点击她。她起初耐心躲闪，随后忍无可忍，一把抓住鼠标指针，将它扔进电脑回收站。面对屏幕外主人的抗议，她露出得意的笑容，甚至伸手准备关闭电脑。\n\n【画面】\n\n固定正面机位，中景偏半身构图，全程单镜头，不推拉、不摇移、不切镜。\n\n背景为蓝色折叠波纹电脑桌面，左侧整齐排列多列应用图标，底部保留完整任务栏，左下方放置清晰可辨的回收站图标。\n\n女孩位于画面中央偏右，仿佛真实生活在电脑桌面的内部空间。\n\n白色鼠标指针具有清晰的黑色描边，可以在二维桌面与女孩所在的三维空间之间产生趣味互动。\n\n【人物】\n\n一位明确成年的26岁东亚女性，黑色高马尾，额前自然碎发，精致自然的五官，真实皮肤纹理。\n\n身穿酒红色修身连衣裙，搭配黑色蕾丝领口与肩部装饰，胸前佩戴精致小吊坠。\n\n气质甜美活泼，表情灵动，具有自然的喜剧表演能力。\n\n【动作与对白顺序】\n\n**0到3秒：鼠标骚扰**\n\n女孩安静地站在桌面里，一边整理头发，一边轻轻哼歌。\n\n一个白色鼠标指针从画面左侧滑过来，轻轻点击她的鼻尖，发出清脆的鼠标点击声。\n\n女孩下意识缩了一下脖子，疑惑地看着鼠标指针。\n\n鼠标又移动到她的脸颊，连续点击两次。\n\n女孩皱起鼻子，略带不满地说道：\n\n“别乱点！”\n\n**3到6秒：故意挑逗**\n\n鼠标指针假装离开，绕着几个桌面图标转了一圈，随后突然返回，再次点击女孩的额头。\n\n屏幕外传来年轻男性憋着笑的声音：\n\n“我就试试看。”\n\n女孩眯起眼睛，露出一个意味深长的微笑。\n\n她缓缓抬起右手，眼神紧紧跟随鼠标指针。\n\n女孩轻声说道：\n\n“好玩吗？”\n\n**6到9秒：抓捕鼠标**\n\n鼠标指针察觉不妙，迅速向画面左侧逃跑。\n\n女孩突然伸手，用拇指和食指准确捏住鼠标指针的尾部。\n\n鼠标指针瞬间从平面的电脑光标变成具有少量厚度的白色实体小道具。\n\n指针在她手中轻微挣扎，却无法逃脱。\n\n女孩露出得意的笑容，说道：\n\n“抓到你了！”\n\n**9到12秒：扔进回收站**\n\n女孩拎着鼠标指针，将它移动到左下方的回收站图标上方。\n\n回收站图标像一个真实的小垃圾桶，盖子自动弹开。\n\n女孩松开手指，鼠标指针准确掉进回收站。\n\n回收站盖子立即关闭，伴随清脆的系统提示音。\n\n屏幕外的男性惊讶地说道：\n\n“哎！我的鼠标！”\n\n女孩拍拍双手，露出心满意足的表情。\n\n**12到15秒：反转结尾**\n\n女孩慢慢转头看向镜头，露出甜美却略带狡黠的微笑。\n\n她伸出食指，缓缓移向电脑任务栏的电源按钮。\n\n女孩一本正经地说道：\n\n“再乱点，连你一起关了。”\n\n她轻轻按下电源按钮。\n\n整个画面瞬间变黑，模拟电脑关机。\n\n黑屏后传来女孩一声得意的轻笑，视频结束。\n\n【声音设计】\n\n保留自然的人物对白、鼠标点击声、鼠标快速移动的轻微滑动声、回收站盖子开启和关闭的声音，以及电脑系统提示音。\n\n对白使用自然普通话，女孩的声音活泼灵动，画外男性声音轻松随意。\n\n不使用背景音乐，让人物互动和音效成为喜剧节奏的核心。\n\n【关键视觉逻辑】\n\n鼠标指针最初保持正常的二维电脑光标形态，被女孩抓住后才变成具有轻微厚度的实体道具。\n\n女孩的眼神必须准确跟随鼠标移动，伸手位置与鼠标位置完全对应。\n\n鼠标指针被抓住之后，必须跟随女孩的手指同步运动，直到被投入回收站。\n\n回收站开启、鼠标掉入、盖子关闭三个动作必须具有明确的先后顺序。\n\n桌面图标和任务栏除指定交互区域外，始终保持固定。\n\n【约束】\n\n全程保持同一人物、相同服装、发型和身体比例。真人皮肤质感，真实的头发运动与身体惯性。\n\n避免手指异常、鼠标复制、物体穿手、图标融化、背景波动、人物换脸、镜头漂移以及对白与嘴型不同步。\n\n整体呈现真实电脑桌面突然拥有生命的错觉，具有俏皮、荒诞、沉浸式互动和出人意料的喜剧效果。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-fb91acf1/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 桌面女孩把光标扔进回收站 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《桌面女孩把光标扔进回收站》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/75124f2b-5684-4af1-b4ec-279943049ceb.mp4",
+    "source": {
+      "url": "https://x.com/zhouluobo/status/2126886188158271932",
+      "author": "@zhouluobo",
+      "author_url": "https://x.com/zhouluobo",
+      "platform": "X",
+      "published_at": "2026-11-29"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@zhouluobo",
+      "license_url": null
+    },
+    "added_at": "2026-12-02",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2，未经独立核实。完整提示词来自作者在原帖下的回复：https://x.com/zhouluobo/status/2126886191899279580",
+      "zh-CN": "作者自述使用 MAGI-2，未经独立核实。完整提示词来自作者在原帖下的回复：https://x.com/zhouluobo/status/2126886191899279580"
+    }
   }
 ]

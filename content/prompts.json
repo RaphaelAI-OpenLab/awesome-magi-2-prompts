@@ -10812,5 +10812,479 @@
       "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者回复 https://x.com/johnAGI168/status/2128129329750036956",
       "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者回复 https://x.com/johnAGI168/status/2128129329750036956"
     }
+  },
+  {
+    "id": "cms-ef2b5739",
+    "status": "published",
+    "title": {
+      "en": "彩绘玻璃蜂鸟复活（模型对照）",
+      "zh-CN": "彩绘玻璃蜂鸟复活（模型对照）"
+    },
+    "summary": {
+      "en": "A stained-glass hummingbird in a gothic cathedral window comes to life: the colored glass panes glow as sunlight streams through,…",
+      "zh-CN": "社区 MAGI-2 视频案例（@nicravesh）：彩绘玻璃蜂鸟复活（模型对照）。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "A stained-glass hummingbird in a gothic cathedral window comes to life: the colored glass panes glow as sunlight streams through, the hummingbird lifts out of the lead-lined frame and hovers in the air, wings blurring, scattering shards of red, blue and gold light that settle back into the window. Slow dolly-in, rich jewel tones, volumetric light rays, dust motes floating.",
+    "structured_prompt": null,
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 6.1,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "3:4",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-ef2b5739/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 彩绘玻璃蜂鸟复活（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《彩绘玻璃蜂鸟复活（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/39fd876c-de76-428a-916b-f6abcc45d87e.mp4",
+    "source": {
+      "url": "https://x.com/nicravesh/status/2125299456316715315",
+      "author": "@nicravesh",
+      "author_url": "https://x.com/nicravesh",
+      "platform": "X",
+      "published_at": "2026-11-24"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@nicravesh",
+      "license_url": null
+    },
+    "added_at": "2026-12-04",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。X 原视频为上下对照，上方标注 MAGI-2，下方标注 Wan 3.0。完整提示词来自作者在原帖下的回复 https://x.com/nicravesh/status/2125299550311342292",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。X 原视频为上下对照，上方标注 MAGI-2，下方标注 Wan 3.0。完整提示词来自作者在原帖下的回复 https://x.com/nicravesh/status/2125299550311342292"
+    }
+  },
+  {
+    "id": "cms-c45641d5",
+    "status": "published",
+    "title": {
+      "en": "心理咨询室里的圣诞老人独白",
+      "zh-CN": "心理咨询室里的圣诞老人独白"
+    },
+    "summary": {
+      "en": "Static close-up, locked-off camera, shallow depth of field. Quiet therapist's office, soft window light. One continuous take, no c…",
+      "zh-CN": "社区 MAGI-2 视频案例（@gillesguerraz）：心理咨询室里的圣诞老人独白。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Static close-up, locked-off camera, shallow depth of field. Quiet therapist's office, soft window light. One continuous take, no cuts.\n\n0–4s: He stares at the floor, exhausted, long breath out. Quiet, flat, worn out: \"I can't do this anymore.\"\n4–7s: Silence. He swallows, eyes slowly drift up toward someone off-screen.\n7–12s: Faint nostalgic half-smile, soft and slow: \"Back then... one gift. One child. That was it.\"\n12–14s: The smile fades. Pause.\n14–19s: Jaw tightens, bitter, voice rising slightly: \"Now? Fifty. Sixty. For one kid. They don't even have time to open them all.\"\n19–22s: He looks away, eyes glistening, lips trembling, trying to hold it together.\n22–26s: Voice cracking, barely a whisper: \"Some go straight in the bin. Unopened.\"\n26–30s: Long pause. Then, breaking: \"My gifts... in the bin.\" He presses his lips together, holding back tears, eyes closed.\n\nAudio: only his voice, intimate and close-miked, shaky breathing, a sniff near the end, room tone, distant clock ticking. No music.\nPerformance: understated and restrained, tiredness turning into bitterness, then quietly breaking. Subtle micro-expressions, tears welling but not falling, no exaggerated gestures.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 60.3,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-c45641d5/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 心理咨询室里的圣诞老人独白 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《心理咨询室里的圣诞老人独白》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/908ddd79-91b7-48a6-a5de-a82747d47f2b.mp4",
+    "source": {
+      "url": "https://x.com/gillesguerraz/status/2126620061158834414",
+      "author": "@gillesguerraz",
+      "author_url": "https://x.com/gillesguerraz",
+      "platform": "X",
+      "published_at": "2026-11-28"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@gillesguerraz",
+      "license_url": null
+    },
+    "added_at": "2026-12-04",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。原帖讨论了与 Seedance 2.5 的比较，所收录视频的封面标注为 MAGI-2。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。原帖讨论了与 Seedance 2.5 的比较，所收录视频的封面标注为 MAGI-2。"
+    }
+  },
+  {
+    "id": "cms-3f00a0b0",
+    "status": "published",
+    "title": {
+      "en": "粉衣女英雄大战巨兽",
+      "zh-CN": "粉衣女英雄大战巨兽"
+    },
+    "summary": {
+      "en": "16:9 HORIZONTAL, 30 SECONDS, A SEQUENCE OF TWENTY-FOUR SHOTS WITH HARD CUTS AT 2.0s, 2.7s, 3.7s, 4.7s, 5.4s, 6.1s, 8.6s, 10.0s, 10…",
+      "zh-CN": "社区 MAGI-2 视频案例（@anditiarizki）：粉衣女英雄大战巨兽。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "16:9 HORIZONTAL, 30 SECONDS, A SEQUENCE OF TWENTY-FOUR SHOTS WITH HARD CUTS AT 2.0s, 2.7s, 3.7s, 4.7s, 5.4s, 6.1s, 8.6s, 10.0s, 10.8s, 12.4s, 13.0s, 14.6s, 15.4s, 16.4s, 18.5s, 20.0s, 21.0s, 21.6s, 22.8s, 24.6s, 25.4s, 27.0s AND 28.0s. A live-action superhero feature film in the style of a big-budget action blockbuster: an adult superheroine fights a giant creature in an evacuated big-city avenue, from its arrival to the final blow. Fast, energetic editing, every shot clearly following from the one before it, ending on a long final hold. No speech, no music.\n\nREAD THIS FIRST — TWENTY-FOUR SHOTS, NOT ONE TAKE AND NOT MORE. Straight hard cuts only, exactly at the times above. THE LAST SHOT IS THE LONG ONE: two full seconds.\n\n=== 9 HARD REQUIREMENTS ===\n1. CONTINUITY — ONE PLACE, ONE CHAIN OF EVENTS: everything happens in and above the SAME avenue of KOTA_JALAN, and the ending on the intersection of KOTA_ATAS further down that same avenue. Each shot picks up exactly where the previous one ended. No rooftops as a fighting ground, no city panorama, no other location.\n2. DARK, HIGH-CONTRAST CINEMATIC LIGHT IN EVERY SHOT: a low late-afternoon sun HIDDEN behind the towers at the far end of the avenue is the main light. The disc of the sun is NEVER visible and the sky is never burnt out to white. The street sits in deep shade; dust in the air glows in the sun; every figure has a bright rim on its edges and a dark front. At least a third of every frame is in deep shadow.\n3. SHE BELONGS IN THE SHOT: outside the beam shots her face and suit are NOT brighter than the street beside her; same colour grade, same dust haze, same motion blur as everything around her. Nothing on her glows except her eyes in shots 19 to 22.\n4. SCALE: the creature is about three metres tall, TWICE HER HEIGHT; standing, its head reaches the top of the ground-floor shopfronts. It weighs as much as a small truck.\n5. ALL CONTACT HAPPENS AT CHEST AND HEAD HEIGHT OF THE CREATURE: whenever she touches it she is in the air, level with its chest or head. She never touches its waist, hips or legs.\n6. EVERY ACTION IS FULL-SIZED AND PHYSICAL: the leap leaves the ground, the landings shatter the road, the spin is a full circle, the wall really breaks.\n7. THE EYE BEAMS: from both her eyes, TWO THIN, PERFECTLY STRAIGHT, SOLID BEAMS OF RED-HOT LIGHT, as straight as rods, from 22.8s to 26.0s ONLY. Her eyes start to glow red at 21.6s.\n8. THE FINAL IMPACT IS HUGE AND REAL: seen from far above, a ring of grey dust and asphalt blasts out across the whole intersection.\n9. NOTHING IN FRONT OF THE LENS: no window frame, no glass, no wall edge between the camera and the action in any shot.\n\nREFERENCES:\nHEROINE_INTI — the only source of the heroine, AN ADULT WOMAN IN HER LATE TWENTIES: her exact face, her long straight ginger hair with blunt bangs, the small matte pink bandage with tiny hearts across the bridge of her nose, small black flower earrings, and her superhero costume: a hot-pink armoured suit with a high collar and dark maroon side panels, a gold-edged maroon shield-shaped chest emblem holding a pink heart and a star, two gold buttons at the shoulders, a maroon belt with a small gold buckle, maroon gauntlets, tall maroon boots with a pink V at the top, and a long dark maroon cape lined with pink. Take nothing else from it: not the panel layout, not the grey backdrop, not its flat light.\nBRUTE_INTI — the only source of the creature: a giant humanoid creature with a rough pale grey-beige stone-like hide, a small head set low between huge shoulders, long heavy arms, fists like car tyres, a heavy brow over small dark eyes, torn charcoal canvas work trousers ripped off at mid-shin. No spikes, no horns.\nKOTA_JALAN — the only source of the street-level place: this exact avenue of brick and limestone office buildings and glass towers, the cracked asphalt and crosswalk, the yellow taxis, the black sedan, the tipped black dumpster, the rubble and grey dust. Take the place, NOT its flat light.\nKOTA_ATAS — the intersection further down the same avenue, seen straight down from fifteen storeys up, for shot 24 only: its four zebra crosswalks, its yellow taxis at odd angles, the black sedan, the rooftops at the corners.\nThe camera positions are our own.\n\nLIGHTING — CINEMATIC SUPERHERO FILM LOOK: shot on large-format cinema cameras with anamorphic lenses. THE MAIN LIGHT IS A LOW LATE-AFTERNOON SUN, hidden behind the towers at the far end of the avenue, shining back down the street through heavy dust. Its beams break between the buildings as long visible shafts of warm silver light through the haze. The road, the facades and the near side of every figure sit in cool, deep shade; the sun only catches the edges: a hot bright rim along her hair, her shoulders and the edge of her cape, and along the outline of the creature's head, shoulders and arms. Faces are modelled by soft light bounced off the street and the facades: one side brighter, the other falling into shadow, eyes keeping a small catchlight. Deep, rich, dense blacks with detail; highlights rolling off softly like film; the sky stays a pale hazy gold-grey with detail, never pure white. Colour grade: desaturated steel-teal shadows, cool blue-grey midtones, warm amber in the sunlit dust and rims. Her suit is a deep, rich magenta-pink and her cape a dark wine-maroon, never neon. Fine 35mm film grain, slight halation around the brightest sunlit edges, a natural vignette. Faces look photographic, with real texture and a little city dust.\nTHE BEAMS AS LIGHT, 22.8s TO 26.0s ONLY: the beams have a blinding white core and a red outer glow. They throw hard red light onto her brow, cheekbones, lashes and hair, onto the asphalt under their path and onto the creature where they strike; the dust around them glows red; a thin horizontal anamorphic streak flares off the beam cores. When the beams cut off at 26.0s the light returns at once to the cool shade and the low sun.\n\nCAMERA: real camera operators, handheld or on a tracking vehicle, with a small constant shake, late imperfect reframes and strong motion blur on fast action. No zoom ever.\n\n——— PART ONE: THE ARRIVAL ———\n\nSHOT 1 — 0.0 to 2.0s — LOW TRACKING SHOT: the camera races along just above the asphalt in the shade. The heroine flies horizontally, body straight and flat like a diver, arms stretched forward, a metre above the road, very fast, hair and cape streaming flat behind her, their edges lit by the sun; her face is in shade. She passes the camera, then flashes past a parked yellow taxi while the facades smear past in motion blur.\nSHOT 2 — 2.0 to 2.7s — MEDIUM-WIDE, EYE LEVEL: the creature stands hunched in the dusty avenue beside a wrecked car and rubble, a dark mass against the glowing haze, and turns its head towards her.\nSHOT 3 — 2.7 to 3.7s — THE LEAP: it drops into a deep crouch, then JUMPS: both feet leave the road and it flies through the air straight at the camera, arms swinging forward, dust trailing off it, smeared with motion blur. It is airborne for most of the shot.\nSHOT 4 — 3.7 to 4.7s — THE LANDING, wide, straight down the avenue: it slams into the middle of the road, crouched on fists and feet. The asphalt SHATTERS: slabs tip up, long black cracks race outward, a dome of dust blasts out and glows in the sun shafts.\nSHOT 5 — 4.7 to 5.4s — BEHIND THE CREATURE, its huge back filling the right half of the frame: far behind it she sweeps in from the left and touches down on the road, cape settling.\nSHOT 6 — 5.4 to 6.1s — THE STANDOFF, wide, level, side-on: she on the left, the creature standing upright on the right, several metres apart in drifting dust, both rimmed by the sun. Her head barely reaches its waist height. Her cape stirs in the wind.\nSHOT 7 — 6.1 to 8.6s — THE CLASH, close and fast, handheld, AT THE HEIGHT OF ITS HEAD: she lifts off and hovers with her face level with its face. It swings a huge fist; she blocks it with both forearms crossed, and the impact sends a ring of dust off its shoulders. Its other fist comes over the top; she drops back half a metre in the air, lets it pass, then darts in and drives one fist into its jaw. Its head snaps sideways and it stumbles two heavy steps back, the road cracking under its feet.\nSHOT 8 — 8.6 to 10.0s — THE SPIN, high wide angle, the camera in the open air about six metres above the street: she flies at its head again; its hand closes around her boot and it swings her round itself in one wide horizontal circle like a hammer throw, its arm stretched straight out, her body horizontal at the end of it, cape whipping, its feet planted in the cracked asphalt.\n\n——— PART TWO: THE BUILDING ———\n\nSHOT 9 — 10.0 to 10.8s — THE RELEASE, same high angle: at the end of the circle it opens its hand and lets go of her boot. She is flung away down the avenue, out of frame to the left; its arm stays extended and it staggers half a step from its own momentum.\nSHOT 10 — 10.8 to 12.4s — ONE SHOT, SHE HITS THE WALL: low on the road, the camera pans with her as she flies backwards down the avenue, tumbling once, a dark silhouette against the sunlit haze, and slams back-first into the brick facade of a building on the left, four floors up. AT THE MOMENT SHE HITS, the wall bursts: bricks, a window frame and dust explode outward around her and rain down, every chunk with a bright sunlit edge. She disappears into the wall.\nSHOT 11 — 12.4 to 13.0s — IT ROARS, low angle, the dented black dumpster dark in the foreground: the creature stands upright in the avenue, throws its long arms wide and roars up at the hole, a hot rim of sun along its head, shoulders and raised arms, its front in deep shade.\nSHOT 12 — 13.0 to 14.6s — ONE SHOT, SHE BURSTS BACK OUT: across the street, looking up at the same facade, a jagged black hole the size of a car four floors up, dust pouring out into a sun shaft. A beat later she bursts out of that hole in a fresh spray of bricks and dives down at the creature, fast and low; the camera tilts down and swings to follow her across the avenue.\nSHOT 13 — 14.6 to 15.4s — FACE TO FACE, close, side-on: she stops dead in the air right in front of its face, her eyes level with its eyes a metre away, fists ready, cape swinging forward with the sudden stop. Its huge head fills the right of the frame; it breathes hard through its nose.\nSHOT 14 — 15.4 to 16.4s — STRAIGHT UP, worm's-eye view from the middle of the avenue into the hazy gold sky: she grabs the creature by both shoulders from the front and flies it straight upward between the towers; both shrink fast into dark silhouettes, its legs kicking below.\nSHOT 15 — 16.4 to 18.5s — BACK DOWN IN THE SAME AVENUE, medium-wide, handheld at street level, the brick facades and yellow taxis behind them: the creature drops back out of the sky and lands heavily on its feet, cracking the asphalt. She swoops past its head; it snatches the end of her cape and swings her round above its head by it in a wide arc, the maroon cloth taut and lit by the sun. She spins in the air, rips the cape free, turns and grabs both its wrists head-on, hovering in front of its face, both straining.\nSHOT 16 — 18.5 to 20.0s — STRAIGHT DOWN ONTO THE AVENUE, from very high, a straight stretch of the four lanes with no crossing in frame, long dark building shadows across the road with narrow bright strips between them: the two figures plunge into the asphalt in a bright strip; it caves in and cracks outward in a ring. She lies sprawled at the centre of the crater, cape spread out; the creature lies a few metres away and begins to stir.\n\n——— PART THREE: THE BEAMS AND THE FALL ———\n\nSHOT 17 — 20.0 to 21.0s — IT CLIMBS OUT, low at street level, broken slabs dark in the foreground: in that crater the creature heaves itself up, shoving slabs aside, and rises to its feet; dust pours off its shoulders and lights up gold in a sun shaft.\nSHOT 18 — 21.0 to 21.6s — SHE STANDS ALONE, wide, straight down the avenue towards the haze: she stands on her feet in the middle of the empty road about thirty metres from the creature, small, rimmed by the sun, cape hanging still.\nSHOT 19 — 21.6 to 22.8s — HER EYES IGNITE, extreme close-up of her face from forehead to chin: half in deep shade, a rim of sun along one cheek, dust on her face, the matte pink heart bandage on her nose. She lowers her chin and glares; her irises fill with a deep red glow that brightens steadily, red light spilling onto her lashes and cheekbones. No beams yet.\nSHOT 20 — 22.8 to 24.6s — THE BEAMS HIT, over her shoulder, her hair and cape dark in the left foreground: two red beams shoot from her eyes straight down the avenue and hit the creature full in the chest. It staggers back through the rubble, forearms raised against them, its chest glowing red-hot where they strike, sparks and glowing grit spraying off it, red light washing over the asphalt.\nSHOT 21 — 24.6 to 25.4s — FULL POWER, close-up of her face and chest emblem: the beams blaze out of her eyes at full strength, a blinding red-white core, hard red light flooding her face, hair and the gold edges of her emblem, the frame washed red.\nSHOT 22 — 25.4 to 27.0s — ONE SHOT, BEAM THEN TACKLE, wide, side-on from the pavement: the twin beams are a straight red line across the whole street, the creature braced and sliding back on its heels. At 26.0s the beams cut off and the cool shade returns; in the same instant she launches off the ground, rises to the height of its chest and slams into it shoulder-first. Both skid away down the avenue, its heels ploughing two furrows in the asphalt, a backlit spray of grit behind them.\nSHOT 23 — 27.0 to 28.0s — STRAIGHT UP, worm's-eye view between two towers into the hazy gold sky: she holds the creature by both shoulders from the front and carries it straight up; both shrink fast into dark silhouettes, a chunk of debris tumbling beside them.\nSHOT 24 — 28.0 to 30.0s — ONE SHOT, THE PLUNGE AND THE IMPACT, LONG HOLD: straight-down overhead view of the KOTA_ATAS intersection, long dark building shadows across it with bright strips between them. At 28.0s she plunges down from above into the centre of the crossing, the creature held below her by its shoulders, a pink-and-maroon blur. At 28.4s they smash into the asphalt: a huge ring of grey dust and shattered asphalt blasts outward across all four crosswalks, lighting up gold in the sunlit strips and staying dark grey in the shadows. Yellow taxis are shoved sideways and one flips onto its roof; the black sedan slides away. The dust slowly thins, and in its centre a deep crater appears with two small figures at its bottom. Dust still drifting on the last frame.\n\nPERFORMANCE: she is focused and determined: steady eyes, a set jaw, a sharp exhale on impact; in the close-ups, stillness, a lowered chin, narrowed eyes. No screaming, no snarling, no posing. The creature moves like a heavy animal: its weight shifts first, then the swing comes.\n\nAUDIO: cinematic sound design, no music: wind rushing past in flight, the creature's low growl, a deep sub-bass boom and crack of asphalt on each landing, debris pattering, the thud of blocked blows and the crack of her punch, the whoosh of the spin and the release, a thunderous crash of brick and glass, its roar echoing between the buildings, a second burst of bricks, fabric snapping taut, a rising electric hum as her eyes glow, the searing crackle of the beams and hissing sparks, a heavy body slam and a long skid, wind rushing upward, a colossal ground-shaking boom, car alarms, metal crumpling, debris settling.\n\nAVOID: a window frame, glass or wall in front of the lens; a visible sun disc, a pure-white burnt-out sky, a bright flat evenly lit day, low contrast, a CGI-render look; rooftops or a city panorama as the fighting ground, any location other than the avenue and its intersection; a building that bursts before she hits it, a hole she does not come out of; a long static shot of objects; a crossing in shot 16; beams from her hands, wavy or wide beams, beams before 22.8s or after 26.0s; flames or an orange fireball; a face or suit brighter than the street outside the beam shots, a glowing nose bandage, a pasted-in look; her body near the creature's waist, hips or legs; a creature the same size as her; a creature walking instead of jumping, a soft landing; a torn-off cape; text, watermarks, logos, subtitles; a different costume or chest emblem; horns or spikes on the creature; zooms, tripod-locked frames, extra cuts, dissolves, a short final shot; neon pink, oversaturation; a cartoon, animated or video-game look; extra limbs, a morphing face; bystanders.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": null,
+      "fps": null,
+      "resolution": null,
+      "aspect_ratio": null,
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "",
+      "alt": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "video_url": null,
+    "source": {
+      "url": "https://x.com/anditiarizki/status/2127711810220601643",
+      "author": "@anditiarizki",
+      "author_url": "https://x.com/anditiarizki",
+      "platform": "X",
+      "published_at": "2026-12-01"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "link-only",
+      "video": "link-only",
+      "credit": "@anditiarizki",
+      "license_url": null
+    },
+    "added_at": "2026-12-04",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-b7add406",
+    "status": "published",
+    "title": {
+      "en": "金晶巫师与红烛幽灵",
+      "zh-CN": "金晶巫师与红烛幽灵"
+    },
+    "summary": {
+      "en": "Cinematic dark-fantasy battle, 16:9, ~15s, built in 2 hyper-dynamic shots (7.5s each). Same characters, location, and color grade…",
+      "zh-CN": "社区 MAGI-2 视频案例（@0xKiriKev）：金晶巫师与红烛幽灵。"
+    },
+    "category": "omni-reference",
+    "tags": [
+      "cms-synced",
+      "omni-ref"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Cinematic dark-fantasy battle, 16:9, ~15s, built in 2 hyper-dynamic shots (7.5s each). Same characters, location, and color grade in every shot.\nCHARACTERS (lock with reference images):\n- WIZARD: wizard from the @ima@[Image 1](image_1). Wields a gnarled wooden staff topped with a glowing, faceted yellow crystal. Moves fast and low through the grass, darting, rolling, and snapping his staff to cast rapid nature magic on the move.\n- RED WRAITH: floating skeletal spirit, bone-white skull, swirling crimson smoke and tattered blood-red rags for a body (no legs). Ribcage glows molten red-orange like burning embers inside. Rusted chains hang from bony wrists, long clawed fingers. Leaves a trail of red ash and embers. Eyes flare bright crimson when enraged.\nLOCATION: vast, overgrown grassy meadow surrounded by crumbling, mossy stone cottages with collapsed thatched roofs and shattered wooden fences. Tall wild grass whips violently in the wind. Overcast twilight sky with bruised purple clouds and low, moody golden light breaking through the horizon.\nLOOK: photoreal, AAA game-cinematic. Rich moody emerald-greens and deep earthy shadows, contrasting sharply against the vivid yellow crystal glow and the burning crimson light of the wraith. Anamorphic lens, shallow depth of field, heavy motion blur, dynamic handheld chase camera that whips, dives, and orbits rapidly with the action. Flying blades of grass, pollen, dirt clods, and glowing red embers in every shot.\nSHOT 1 (0–7.5s): Wide low-angle whip-pan through tall grass. The Red Wraith dives at breakneck speed out of crimson smoke, swinging its rusted chains. The wizard ducks low and rolls sideways as the chains shred the grass and smash a stone cottage wall behind him—stones explode. Mid-roll, he slams his wooden staff into the dirt; the yellow crystal flashes, and thick roots snap upward in a split second, snagging the wraith's arm. Fast push-in as the wizard springs to his feet, swinging his staff in a blur to smack the trapped skull; red embers burst out on impact before the wraith tears free in a shriek of crimson smoke.\nSHOT 2 (7.5–15s): The wraith blasts backward, hurling a volley of jagged red smoke spikes. The wizard sprints low across the meadow, camera racing right behind his shoulder as he weaves between exploding dirt clods, flicking his staff to raise quick shields of woven grass and thorny vines that deflect the hits. He vaults off a mossy cottage wall into a high mid-air dive, yellow crystal blazing blindingly bright. The wraith swells into a towering crimson-draped skeletal demon, eyes flaring red, lunging straight up to meet him. Mid-air collision: blazing yellow nature energy slams directly into the molten red ribcage, triggering a shockwave of grass, ash, and sparks straight toward the lens. Hard cut to black.\nSOUND (premium, loud, crisp, full-range, never muffled): high-tempo epic orchestral score with thunderous taiko drums and low brass, hitting hard on every dodge, snap, and clash. Whipping wind and grass, sharp metallic chain clatter, rapid earthy thuds and snapping wood as roots erupt instantly. Explosive stone impacts, blazing crystal energy hum, and a distorted demonic wraith scream with a reverb tail. Wide stereo field, punchy transients, cinema-trailer mix. No dialogue.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "omni-ref",
+      "duration_sec": 18.9,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-b7add406/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 金晶巫师与红烛幽灵 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《金晶巫师与红烛幽灵》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/c79a4a0b-10da-4593-b6da-2f857a008b4c.mp4",
+    "source": {
+      "url": "https://x.com/0xKiriKev/status/2127854969743352141",
+      "author": "@0xKiriKev",
+      "author_url": "https://x.com/0xKiriKev",
+      "platform": "X",
+      "published_at": "2026-12-01"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@0xKiriKev",
+      "license_url": null
+    },
+    "added_at": "2026-12-04",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。原帖两段视频中，仅收录画面标注 MAGI-2 的第一段。完整提示词来自同一作者在原帖下的回复：https://x.com/0xKiriKev/status/2127854974571081738",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。原帖两段视频中，仅收录画面标注 MAGI-2 的第一段。完整提示词来自同一作者在原帖下的回复：https://x.com/0xKiriKev/status/2127854974571081738"
+    }
+  },
+  {
+    "id": "cms-21727c6a",
+    "status": "published",
+    "title": {
+      "en": "从眼部微距拉到完整人像",
+      "zh-CN": "从眼部微距拉到完整人像"
+    },
+    "summary": {
+      "en": "- Style & Lighting: Nighttime, direct on-camera flash close to the face, macro beauty-ad texture with real skin pores, peach fuzz,…",
+      "zh-CN": "社区 MAGI-2 视频案例（@anbulang）：从眼部微距拉到完整人像。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "- Style & Lighting: Nighttime, direct on-camera flash close to the face, macro beauty-ad texture with real skin pores, peach fuzz, and wet highlights moving steadily with the camera. Pitch-black background, shallow DOF.\n- Subject lock: Pale blonde hair with wispy bangs, ice-blue irises, fine shimmer on eyelids, rosy blush, small moles, glossy rose lips, white chunky-knit off-shoulder sweater. Keep face structure, moles, and proportions identical from first to last frame.\n- Camera (one continuous, steady, zero-cut shot):\n  - 0–2s: Macro on left eye, slow arc right; catchlight slides across iris.\n  - 2–3s: Smooth blink, eyelid glitter catches the flash.\n  - 3–5s: Glide down across cheekbone, blush, moles, peach fuzz; stray blonde strands pass foreground.\n  - 5–7s: Slide down-left past nose tip to lips; focus racks to lips.\n  - 7–11s: Tight on lips, slow 15° orbit; slight exhale, fingertip traces half an inch along lower lip and returns.\n  - 11–13s: Rise along nose bridge while orbiting ~30° right; gaze slightly lowered.\n  - 13–16s: Orbit back to front while pulling out; other eye emerges behind nose bridge, gaze lifts into lens.\n  - 16–19s: Pull back to full face, hair, and shoulders; brief playful pout at 17s, then relax.\n  - 19–20s: Settle to match final frame exactly; only hair and breath move.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 10.1,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-21727c6a/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 从眼部微距拉到完整人像 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《从眼部微距拉到完整人像》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/a7a09773-f475-47e0-b6c6-16d483463adf.mp4",
+    "source": {
+      "url": "https://x.com/anbulang/status/2127762473226776620",
+      "author": "@anbulang",
+      "author_url": "https://x.com/anbulang",
+      "platform": "X",
+      "published_at": "2026-12-01"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@anbulang",
+      "license_url": null
+    },
+    "added_at": "2026-12-04",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/anbulang/status/2127762686427439232。原视频约 10 秒，提示词时间轴至 20 秒，按作者原文保存。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/anbulang/status/2127762686427439232。原视频约 10 秒，提示词时间轴至 20 秒，按作者原文保存。"
+    }
+  },
+  {
+    "id": "cms-3e8586ed",
+    "status": "published",
+    "title": {
+      "en": "夜行少女的长镜头",
+      "zh-CN": "夜行少女的长镜头"
+    },
+    "summary": {
+      "en": "16:9 HORIZONTAL. 30 SECONDS. ONE SINGLE CONTINUOUS TAKE - ZERO CUTS. No dialogue. NO MUSIC - real recorded sound only. READ THIS F…",
+      "zh-CN": "社区 MAGI-2 视频案例（@anditiarizki）：夜行少女的长镜头。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "i2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "16:9 HORIZONTAL. 30 SECONDS. ONE SINGLE CONTINUOUS TAKE - ZERO CUTS. No dialogue. NO MUSIC - real recorded sound only.\n\nREAD THIS FIRST - ONE UNBROKEN SHOT FROM THE FIRST FRAME TO THE LAST: one camera, one continuous move, no cuts, no dissolves, no jumps in time.\n\n=== 8 HARD REQUIREMENTS ===\n1. ONE TAKE, ZERO CUTS: the camera never jumps to a new position.\n2. EVERY VEHICLE TRAVELS THE SAME WAY: the coupe and all five motorcycles drive in THE SAME DIRECTION, in the same carriageway, on the same side of the double yellow centre line. The motorcycles START BEHIND THE CAR, CHASING IT. They never ride towards the car, never come from the opposite direction, never cross the yellow line.\n3. THE BLOCK HAPPENS BY OVERTAKING: the motorcycles catch up from behind, pass the car on both sides, and only once they are AHEAD of its front bumper do they swerve in and stop across the road in front of it.\n4. EXACTLY FIVE BIKERS - THE FIVE MEN OF @Image2 AND NO ONE ELSE, each keeping his own face, build and outfit for the whole film, each on his own motorcycle.\n5. SHE WINS, AND EVERY MAN WHO GOES DOWN STAYS DOWN: one down at 13.3s, two at 16.1s, three at 18.4s, four at 20.5s, five at 23.0s. From 23s to the end all five lie on the asphalt.\n6. THE FIGHT IS VERY FAST - DOUBLE TIME ON A 130 BPM GRID: from 11.0s to 23.0s there is ONE ACTION EVERY 0.23 SECONDS, on every beat and every half-beat - 52 actions in 12 seconds. Strikes are short and snapping, about 0.2 seconds from start to impact, no wind-up, hands back in guard instantly. Real full speed, like an elite stunt fight - never slowed, never a pause.\n7. THE DRIVER'S DOOR IS ON THE RIGHT OF THE FRAME: the coupe is left-hand drive, so while it faces the camera its steering wheel and driver's door are on the RIGHT of the frame. She gets out through that door and back in through THAT SAME DOOR, ending behind the steering wheel. The door on the LEFT of the frame is the passenger door: never opened.\n8. AVAILABLE LIGHT ONLY: bridge streetlamps, the vehicles' own headlights and tail-lights, the city glow and the last blue of the sky. She is NEVER lit by anything else.\n\nINPUTS.\n@Image1 - THE WOMAN, THE ONLY SOURCE OF HER FACE, HAIR, BUILD AND OUTFIT: her exact face, her long hair with blunt bangs, her build, and her outfit - a chunky knit cardigan in a big lilac and sage-green checkerboard with lilac collar, cuffs and hem, buttoned; a white turtleneck; a mid-calf faded blue denim skirt; white socks; purple canvas high-top sneakers; and A SMALL PINK BANDAGE WITH TINY HEARTS ACROSS THE BRIDGE OF HER NOSE, on her nose for the whole film. TAKE NOTHING ELSE FROM @Image1 - not the three-panel layout, not the grey backdrop, not the pose, not its daylight.\n@Image2 - THE FIVE BIKERS, THE ONLY SOURCE OF THEIR FACES, BODIES AND CLOTHES: column 1 is MAN 1 (the giant: bald, black beard, sleeveless black leather vest); column 2 is MAN 2 (short powerlifter: hair knot, oxblood-red bomber); column 3 is MAN 3 (tall boxer: twists, olive-green hoodie, fingerless gloves); column 4 is MAN 4 (wide brawler: long ginger beard, brown leather jacket); column 5 is MAN 5 (slicked-back hair, moustache, open plaid flannel, navy bandana). Heights and builds exactly as in @Image2. TAKE NOTHING ELSE FROM @Image2 - not the grid, not the backdrop, not the poses, not its daylight.\n@Image3 - THE PLACE AND THE CAR, THE ONLY SOURCE OF THE LOCATION, THE CAR AND THE LIGHT: this exact long city bridge - double yellow centre line, white dashed lanes, steel railings, two lines of warm streetlamps, the river, the city skyline, the deep blue dusk sky - and this exact soft-lilac coupe with gloss black wheels and cream interior, LEFT-HAND DRIVE. THE REFERENCE DEFINES THE WORLD, NOT THE MOMENT AND NOT THE FRAMING: here the coupe arrives at speed and stops mid-bridge, and the camera positions are our own.\n\nTHE MOTORCYCLES: five naked street motorcycles, one per man, each a different colour - MAN 1 matte black, MAN 2 dark red, MAN 3 olive green, MAN 4 gunmetal grey, MAN 5 white. White headlights at the front, red tail-lights at the back. The men ride bare-headed.\n\nTHE CAMERA - ONE REAL CAMERA, ONE CONTINUOUS PATH: it begins as an aerial camera flown by a skilled pilot, with a gentle real float and small wind bumps; it comes down to the road and from then on moves like an operator on foot at chest height, with a small constant handheld shake. THE LENS NEVER ZOOMS: closer means the camera physically travels closer. No perfectly smooth computer move.\n\n=== 0.0 to 3.5s - HIGH ABOVE AND BEHIND: THE CHASE ===\nThe camera is about forty metres up and thirty metres BEHIND the car, looking down and forward along the bridge: the road runs from the bottom of the frame to its vanishing point near the top. ALL SIX VEHICLES MOVE AWAY FROM THE CAMERA, UP THE FRAME, to the right of the double yellow line, and the camera flies after them at their speed. THE LILAC COUPE is in front, mid-frame: we see its roof, its back and its two red tail-lights. THE FIVE MOTORCYCLES ARE BEHIND THE CAR, lower in the frame and closer to us, in a loose arrowhead: we see the riders' backs and five red tail-lights facing the camera, their headlights shining forward onto the back of the car. They are gaining on it.\n\n=== 3.5 to 6.0s - THE CAMERA OVERTAKES THE CAR AND COMES DOWN IN FRONT OF IT ===\nThe camera speeds up, flies forward over the motorcycles and over the car's roof, keeps descending, and swings round in front of the car to face back at it, until it skims about half a metre above the asphalt, flying backward ahead of the car at its speed: a LOW ANGLE up at the lilac bonnet and the two headlights racing towards the lens, lamp lines flying past overhead. THE MOTORCYCLES ARE STILL BEHIND THE CAR: we see only their headlights flickering out from behind its two rear corners and the riders' heads above its roof line.\n\n=== 6.0 to 7.5s - THE OVERTAKE, ON BOTH SIDES ===\nThe five motorcycles accelerate up both sides of the car, in the same direction as the car, towards the camera: two on the right of the frame, three on the left. They come level with its rear wheels, then its doors, then its front wheels, and then PASS ITS FRONT BUMPER - now AHEAD of the car, between the car and the lens, still heading the same way, engines screaming, headlights blazing into the lens.\n\n=== 7.5 to 9.0s - CUT IN, BLOCK, HARD STOP ===\nAhead of the car, the five riders swerve INWARD together across its path, turn their bikes sideways across the lanes and brake hard, rear tyres sliding, stopping side by side in ONE LINE ACROSS THE ROAD in front of the bonnet - a wall of bikes between the car and the camera. The camera stops with them, low, just beyond their line. THE CAR BRAKES SUDDENLY: nose dives, tyres shriek with thin wisps of tyre smoke, it stops about four metres short of the bikes, facing the camera, headlights into the lens. Through the windscreen the steering wheel is on the RIGHT of the frame, with her behind it.\n\n=== 9.0 to 11.0s - SHE GETS OUT OF THE DRIVER'S DOOR ===\nThe five men swing off their bikes, kickstands down, engines idling. THE DRIVER'S DOOR - on the RIGHT of the frame, beside the steering wheel - opens; SHE STEPS OUT from behind the wheel, pushes the door shut without looking and walks straight at them, fast. The passenger door stays shut. The camera rises to her chest height and moves in close to her.\n\n=== 11.0 to 23.0s - THE FIGHT, DOUBLE TIME ON A 130 BPM GRID ===\nONE ACTION EVERY 0.23 SECONDS. Each line is one beat: the first action lands ON the beat, the second on the half-beat after it. Fists and feet blur with real motion blur, heads snap, bodies jolt, hair whips, clothes flick with every hit. THE CAMERA FIGHTS WITH HER: two to three metres from her, circling her quickly and continuously, whipping a short fast pan to each new attacker, jolting with every heavy impact. Men not on a beat keep pressing in - nobody stands frozen.\n\nMAN 1 - ONE DOWN:\n11.00 / 11.23 - MAN 1, the giant, throws a huge right hook / she ducks under it.\n11.46 / 11.69 - her right fist into his ribs / and again.\n11.92 / 12.15 - her left hook to his jaw / her right uppercut under his chin.\n12.38 / 12.62 - he swings back wildly with his left / she blocks it on her forearm.\n12.85 / 13.08 - her knee drives into his stomach / he folds in half.\n13.31 / 13.54 - he hits the asphalt face-down, ONE DOWN / she is already turning.\n\nMAN 2 AND MAN 3 - TWO DOWN:\n13.77 / 14.00 - MAN 3 grabs her cardigan collar from behind / her elbow slams back into his chest.\n14.23 / 14.46 - her second elbow hits his face / he lets go and stumbles away.\n14.69 / 14.92 - MAN 2 throws a fast jab / she slips it.\n15.15 / 15.38 - MAN 2 throws a right cross / she parries and cracks a left hook into his jaw.\n15.62 / 15.85 - her front kick slams into his chest / he flies back into his dark-red motorcycle.\n16.08 / 16.31 - he and the bike crash over with a scrape of metal, TWO DOWN / MAN 3 rushes back in.\n\nMAN 3 - THREE DOWN:\n16.54 / 16.77 - his punch lands hard on her shoulder / she staggers one step back.\n17.00 / 17.23 - she blocks his next punch on her forearm / her left jab snaps his head back.\n17.46 / 17.69 - her right cross into his jaw / her left hook to his temple.\n17.92 / 18.15 - her low kick chops the back of his knee / his leg buckles.\n18.38 / 18.62 - he drops sideways onto the asphalt, THREE DOWN / MAN 4's arms clamp around her from behind.\n\nMAN 4 - FOUR DOWN:\n18.85 / 19.08 - MAN 4 lifts her feet off the road in a bear hug / her heel kicks back into his shin.\n19.31 / 19.54 - her head snaps back into his face / and again.\n19.77 / 20.00 - his grip loosens and her sneakers land / she grips his arm and drops her hips.\n20.23 / 20.46 - she throws him over her hip / he lands flat on his back with a heavy thud, FOUR DOWN.\n20.69 / 20.92 - she straightens up / MAN 5 is already charging.\n\nMAN 5 - FIVE DOWN:\n21.15 / 21.38 - MAN 5 throws a wide swinging punch / she ducks under it.\n21.62 / 21.85 - her left fist into his body / her right fist into his body.\n22.08 / 22.31 - he grabs at her and she knocks his hands down / she whips round into a spin.\n22.54 / 22.77 - her spinning back kick buries into his stomach / he doubles over.\n23.00 - he collapses and rolls onto his side. FIVE DOWN.\n\n=== 23.0 to 24.5s - IT'S OVER ===\nAll five men lie on the asphalt around her between the motorcycles - groaning, one hand lifting weakly and falling back; nobody stands. She stands in the middle breathing hard, hair settling, cardigan pulled a little out of place. The camera swings round and stops RIGHT IN FRONT OF HER at chest height, the lilac coupe behind her facing the camera, headlights on.\n\n=== 24.5 to 26.5s - HER FACE ===\nThe camera glides straight in until her face fills the frame from forehead to chin; the heart bandage sits on her nose. Her face is flat, no expression; one breath. Then one corner of her mouth lifts into a THIN, QUIET SMILE OF VICTORY, eyes steady.\n\n=== 26.5 to 30.0s - THE EXIT, BACK THROUGH THE DRIVER'S DOOR ===\n26.5-28.0s - The camera glides back out to a full shot of her. She sweeps her hair back over her shoulder with one hand in a single flick.\n28.0-30.0s - She turns her back to the camera and walks to THE RIGHT SIDE OF THE CAR as we see it - the driver's side - to THE SAME DOOR she got out of, opens it, slides in behind the steering wheel and pulls it shut at about 29.5s. The passenger door on the left stays shut. Last frame: the coupe facing the camera, headlights on; through the windscreen she sits BEHIND THE STEERING WHEEL on the right of the frame, one hand on the wheel; the passenger seat is empty; the five men still lie on the road in front of the lens.\n\nNATURAL PERFORMANCE - NO ACTING: she fights with calm, ruthless focus - no shouting, no posing between hits, no hero stance. The men are angry and aggressive, with real grunts and effort. Bodies react with real weight; men who are down groan and move a little but never rise again. Her final smile is only the corner of her mouth.\n\nLIGHT - AVAILABLE LIGHT ONLY, NO LIGHTING CREW: no lamps added, no softboxes, no reflectors, no fill, no flash. Only the warm white of the bridge streetlamps from above, the vehicles' headlights and tail-lights, the far city glow and the deep blue dusk sky. She moves in and out of the lamp pools exactly like the men and the asphalt beside her; her face is NOT brighter than her surroundings. In the close-up her face is lit only by the nearest streetlamp above and the car headlights behind her spilling around her hair. Matte skin with real texture, no sheen.\n\nTHE LOOK: maximum realism - real footage from a real camera on a real night. Soft natural picture, deep but open shadows, natural colour, real motion blur on fast movement, fine grain.\n\nAUDIO - NO MUSIC AT ALL: wind past the aerial camera, the coupe's engine roaring, five motorcycle engines rising as they chase and overtake, tyres screeching and sliding, brakes shrieking, engines idling, kickstands clicking, the driver's door, her sneakers on the asphalt. FROM 11.0s TO 23.0s THE FIGHT SOUNDS LAND ON THE DOUBLE-TIME 130 BPM GRID: a hard thud, crack, slap, grunt or slam every 0.23 seconds - punches, kicks, blocks, a motorcycle crashing over with scraping metal, heavy bodies hitting the road. Then groans, her breathing, idling and the final thud of the driver's door. No music, no score, no drone, no sound cue.\n\nNEGATIVE: no cuts, no dissolves, no fades, no second angle; no zoom, no smooth computer camera, no tripod frame; NO MOTORCYCLE RIDING TOWARDS THE CAR, no oncoming motorcycles, no head-on approach, no motorcycles in the opposite lanes, no vehicle crossing the double yellow line, no motorcycles in front of the car before 6.0s, no block without overtaking first; no slow motion, no speed ramp, no freeze frame, no slow fighting, no slow wind-ups, no floaty movement, no pauses between hits, no circling and staring instead of fighting; no sixth man, no bystanders, no traffic, no police; no man getting up after he is down, no fewer than five men down at the end; no weapons, no blood, no gore; no punches that miss by a mile, no dance-like fight, no men frozen waiting their turn; no helmets; no passenger door opening, no getting in on the left of the frame, no sitting in the passenger seat, no right-hand-drive car, no steering wheel on the left of the frame; no change to her outfit, no missing nose bandage, no face changes, no face swap between the five men, no two men alike; NO LIGHTING ON HER - no key light, no rim light, no beauty light, no glowing skin, no face brighter than its surroundings; no rain, no fog, no neon, no pink or purple cast, no lens flare stars; no badges, no logos, no readable text, no subtitles; no extra limbs or fingers, no morphing bodies, no plastic skin; no cartoon, no CGI look.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "i2v",
+      "duration_sec": 26.6,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-3e8586ed/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 夜行少女的长镜头 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《夜行少女的长镜头》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/658abca9-b2dd-450c-9760-b9fc76ae8ab0.mp4",
+    "source": {
+      "url": "https://x.com/anditiarizki/status/2128074198404997574",
+      "author": "@anditiarizki",
+      "author_url": "https://x.com/anditiarizki",
+      "platform": "X",
+      "published_at": "2026-12-02"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@anditiarizki",
+      "license_url": null
+    },
+    "added_at": "2026-12-04",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。"
+    }
   }
 ]

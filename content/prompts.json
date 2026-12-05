@@ -11286,5 +11286,321 @@
       "en": "MAGI-2 为作者自述，未经独立核实。",
       "zh-CN": "MAGI-2 为作者自述，未经独立核实。"
     }
+  },
+  {
+    "id": "cms-8af09ca5",
+    "status": "published",
+    "title": {
+      "en": "驶向灯塔的手绘海上冒险",
+      "zh-CN": "驶向灯塔的手绘海上冒险"
+    },
+    "summary": {
+      "en": "Create an exactly 30-second beautiful hand-painted 2D animated romantic ocean adventure, inspired by the provided reference images…",
+      "zh-CN": "社区 MAGI-2 视频案例（@saniaspeaks_）：驶向灯塔的手绘海上冒险。"
+    },
+    "category": "omni-reference",
+    "tags": [
+      "cms-synced",
+      "omni-ref"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Create an exactly 30-second beautiful hand-painted 2D animated romantic ocean adventure, inspired by the provided reference images.\n\nCHARACTER DESIGN AND OUTFIT CONSISTENCY:\n\nThe young man has messy black hair, round glasses, and wears a navy blue knitted sweater, cream-colored trousers, and brown leather shoes.\n\nThe young woman has a short black bob haircut and wears a soft lavender dress, a white cardigan, and white ballet flats.\n\nKeep both characters' faces, hairstyles, clothing colors, body proportions and accessories exactly consistent throughout every scene. Their outfits must never change.\n\nSCENE 1 (0–4s): The couple stands beside a small wooden boat in a peaceful seaside village. The girl carefully steps into the boat while the boy holds it steady. Her lavender dress and white cardigan move gently in the ocean breeze.\n\nSCENE 2 (4–7s): The boy rows the boat into the sparkling blue ocean. The girl sits opposite him, smiling. White seagulls fly above them as sunlight reflects beautifully on the water.\n\nSCENE 3 (7–11s): A gentle ocean wave rocks the boat. The girl laughs and holds the side for balance. The boy smiles and steadies the boat. A curious seagull circles above them.\n\nSCENE 4 (11–15s): A beautiful white lighthouse appears on a small rocky island. The couple looks excited as they approach. Colorful wildflowers grow between the rocks, and waves gently splash against the island.\n\nSCENE 5 (15–19s): The boy securely ties the boat to a small wooden dock and helps the girl step out. Together they walk up a winding stone pathway toward the lighthouse.\n\nSCENE 6 (19–23s): The couple climbs the lighthouse's spiral staircase and reaches the top balcony. They discover a breathtaking panoramic ocean view. The girl excitedly points toward distant sailing boats.\n\nSCENE 7 (23–27s): The couple stands together on the lighthouse balcony. The boy gently holds the girl's hand. Her lavender dress flows softly in the ocean breeze as they watch seagulls gliding over the sparkling sea.\n\nSCENE 8 (27–30s): A gorgeous orange and pink sunset spreads across the ocean. The couple sits together inside their little wooden boat near the island, watching the glowing lighthouse beam sweep across the water. Finish with a wide cinematic shot of the lighthouse, boat and sunset.\n\nVISUAL STYLE: Soft watercolor textures, beautiful hand-painted 2D animation, delicate pastel colors, detailed ocean backgrounds, expressive characters, natural flowing movements, gentle waves, graceful seagulls, warm cinematic lighting and smooth transitions.\n\nSTRICT RULES: Maintain identical character designs and outfits throughout the entire video. The boy always wears his navy blue sweater and cream trousers. The girl always wears her lavender dress and white cardigan. No outfit changes, no random color changes, no character redesigns, no disappearing objects, no distorted anatomy, no 3D or photorealistic rendering.\n\nThe final result should look like a beautiful, professionally hand-painted 2D animated romantic adventure with a dreamy ocean atmosphere.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "omni-ref",
+      "duration_sec": 30.1,
+      "fps": 30,
+      "resolution": "4K",
+      "aspect_ratio": "3:4",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-8af09ca5/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 驶向灯塔的手绘海上冒险 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《驶向灯塔的手绘海上冒险》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/fd1a8e26-daec-4a33-966f-2ddef8d220c1.mp4",
+    "source": {
+      "url": "https://x.com/saniaspeaks_/status/2126543884130148365",
+      "author": "@saniaspeaks_",
+      "author_url": "https://x.com/saniaspeaks_",
+      "platform": "X",
+      "published_at": "2026-11-28"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@saniaspeaks_",
+      "license_url": null
+    },
+    "added_at": "2026-12-05",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者将原帖标注为 MAGI-2 与 Seedance 2.5 的同提示词对照，模型为作者自述、未经独立核实。保留 X 原帖发布的完整对照视频和提示词原文。",
+      "zh-CN": "作者将原帖标注为 MAGI-2 与 Seedance 2.5 的同提示词对照，模型为作者自述、未经独立核实。保留 X 原帖发布的完整对照视频和提示词原文。"
+    }
+  },
+  {
+    "id": "cms-7261324e",
+    "status": "published",
+    "title": {
+      "en": "死神来敲门，奶奶另有打算",
+      "zh-CN": "死神来敲门，奶奶另有打算"
+    },
+    "summary": {
+      "en": "Aspect ratio 4:3. 20 SECONDS. ELEVEN SHOTS, HARD CUTS AT 1.7s, 3.4s, 5.0s, 6.4s, 7.9s, 9.4s, 11.1s, 12.3s, 14.9s AND 16.2s. SPOKEN…",
+      "zh-CN": "社区 MAGI-2 视频案例（@hubert_adjetey）：死神来敲门，奶奶另有打算。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Aspect ratio 4:3. 20 SECONDS. ELEVEN SHOTS, HARD CUTS AT 1.7s, 3.4s, 5.0s, 6.4s, 7.9s, 9.4s, 11.1s, 12.3s, 14.9s AND 16.2s. SPOKEN DIALOGUE: THREE SHORT LINES, ALL FROM THE OLD WOMAN; THE HOODED FIGURE NEVER SPEAKS. NO MUSIC ANYWHERE IN THIS FILM, real recorded sound only. Real footage from a real camera: a dry, deadpan comedy scene on the doorstep of an ordinary house at dusk. READ THIS FIRST: THIS IS A SEQUENCE OF ELEVEN SHOTS, NOT A SINGLE TAKE. Shot 1: 0.0 to 1.7s. Shot 2: 1.7 to 3.4s. Shot 3: 3.4 to 5.0s. Shot 4: 5.0 to 6.4s. Shot 5: 6.4 to 7.9s. Shot 6: 7.9 to 9.4s. Shot 7: 9.4 to 11.1s. Shot 8: 11.1 to 12.3s. Shot 9: 12.3 to 14.9s. Shot 10: 14.9 to 16.2s. Shot 11: 16.2 to 20.0s, the long final shot\n\n=== 6 HARD REQUIREMENTS ===\n1. ONLY THE ATTACHED PICTURES EXIST: every person, animal, costume and place comes from @image1 to @image6 and nothing is invented. EXACTLY FOUR BEINGS: the old woman (@image1), the old man (@image2), the hooded figure (@image3) and the kitten (@image4). No one else appears.\n2. THE OLD WOMAN WEARS NO GLASSES, exactly as in @image1.\n3. THE DIALOGUE IS SPOKEN WORD FOR WORD, ONLY BY THE OLD WOMAN, AT THESE TIMES: \"Me?\" at 2.7s; \"Him?\" at 5.9s; \"Go on then, take him.\" from 8.2s to 9.4s. Her lips move only on these words.\n4. THE FIGURE ALWAYS HOLDS THE SCYTHE IN ITS RIGHT HAND, as in @image3. In shot 8 it points with its LEFT hand at the KITTEN, not at the old man.\n5. THE OLD WOMAN IS ALWAYS INSIDE IN THE OPEN DOORWAY; THE FIGURE IS ALWAYS OUTSIDE ON THE PORCH at the top of the brick steps of @image5 until it is kicked. Neither crosses the threshold.\n6. THE KICK AND FALL HAVE REAL WEIGHT: the figure is a full-size, heavy body that tumbles down the brick steps and lies still on the lawn. It does not float, fly away or vanish\n\nINPUTS:\n@image1, THE OLD WOMAN, THE ONLY SOURCE OF HER FACE, HAIR AND OUTFIT: her exact face and dark skin, long grey-and-silver box braids piled in a high bun with a few loose braids framing her face, NO GLASSES, a small silver stud in her left nostril, a fine gold chain with a small round gold disc pendant, a mustard-olive fuzzy mohair cardigan with brown buttons worn open, a teal dress with a small white-and-cream floral print and a rounded collar, skin-tone tights, brown felt slippers. TAKE NOTHING ELSE FROM @image1, not the white backdrop, not the three-panel layout, not the blank face shape in the first panel, not the studio light, not the pose.\n@image2, THE OLD MAN, THE ONLY SOURCE OF HIS FACE, HAIR AND OUTFIT: his exact face and dark skin, short grey coiled hair, a full grey-and-white beard, thin dark rectangular glasses, a beige-and-brown check shirt, a dark brown knitted V-neck vest, a brown leather belt, brown corduroy trousers, grey felt slippers, a newspaper. TAKE NOTHING ELSE FROM @image2, not the white backdrop, not the three-panel layout, not the blank face shape in the first panel, not the light.\n@image3, THE HOODED FIGURE, THE ONLY SOURCE OF ITS LOOK: an aged ivory bone skull with a fine crack down the forehead and a full set of teeth inside a deep black hood; a long, heavy, black, coarse-woven wrap robe tied across the chest with a black cloth bow, wide frayed sleeves and a frayed hem pooling on the ground; bony skeletal hands; a long weathered wooden scythe with a curved dark iron blade in its RIGHT hand. TAKE NOTHING ELSE FROM @image3, not the backdrop, not the layout, not the light.\n@image4, THE KITTEN, THE ONLY SOURCE OF THE CAT: the exact small fluffy silver-grey tabby kitten with dark stripes, a round face, big round black eyes, a pale cream face and chest and a striped tail, in its purple cable-knit sweater with rainbow-striped trim at the neck, legs and edges, in every shot it appears in. TAKE NOTHING ELSE FROM @image4, not the white backdrop, not the three-panel layout, not the studio light.\n@image5, THE OUTSIDE OF THE HOUSE AT DUSK, THE ONLY SOURCE OF THE EXTERIOR AND ITS LIGHT: the white clapboard house, the gabled porch with two white square columns, two warm wall lanterns either side of the white front door with its glazed panels, the brick steps with black iron railings, the potted shrub, the bay window with net curtains, the lawn, the black iron lamp post with its lit lantern, the dark trees and the deep blue dusk sky.\n@image6, THE LIVING ROOM, THE ONLY SOURCE OF THE INTERIOR AND ITS LIGHT: the brown textured armchair with the patterned cushion, the cream-and-terracotta Persian rug, the exposed brick wall with the lit table lamp, the wooden bookshelves with books and framed photos, the stone fireplace with the copper bucket, and the lit hallway beyond.\nTHE REFERENCES DEFINE THE WORLD, NOT THE FRAMING: the camera positions are our own, except in shot 11.\nTHE DOORWAY GEOGRAPHY, THE SAME IN EVERY SHOT: the white front door of @image5 opens INWARD and is hinged on its right side as seen from outside; when it is open, its edge shows as a tall white strip at the right of the doorway. Behind the old woman, the warm cream hallway leads straight into the living room of @image6, where the old man sits in the brown armchair with the kitten on the rug at his feet.\nTHE CAMERA, ALL SHOTS: HANDHELD, WITH A SMALL CONSTANT SHAKE: held in a real person's hands, with a fine, irregular tremble, breathing drift and small late corrections. THE ZOOM IS NEVER USED: closer means the operator stepped closer\n\n=== SHOT 1, 0.0 to 1.7s, OVER HER SHOULDER FROM INSIDE, LOOKING OUT ===\nThe camera is in the hallway just behind the old woman at her shoulder height. The back of her grey braided bun and her mustard mohair shoulders fill the left half of the frame, close and slightly soft. If her face can be seen, the shot is wrong.\n0.0 to 0.5s: Her right hand pulls the white front door open, swinging it inward towards the camera on the right; the blue dusk widens through the gap.\n0.5 to 1.7s: Framed in the doorway, the figure of @image3 stands completely still on the porch, seen from head to knee and facing her. Its skull looks at her from deep in the hood, and its right bony hand grips the upright scythe with the curved blade above its hood. Behind it are the dark lawn, the lit lamp post and the dark trees of @image5. She does not move.\n=== CUT AT 1.7s ===\n\n=== SHOT 2, 1.7 to 3.4s, MEDIUM SHOT OF HER FROM OUTSIDE, THE FIGURE'S POINT OF VIEW ===\nThe camera is outside on the porch at her eye height, looking straight at her. She is framed from head to waist, centred in the doorway, with the door edge as a tall white strip on the right and the warm hallway and the lamp-lit room of @image6 soft behind her.\n1.7 to 2.6s: She stares straight at the figure, eyes a little wide, lips closed, still. Her right hand rises slowly to her chest.\n2.6 to 3.4s: Her right index finger points at her own breastbone, and she asks quietly, with a small doubtful lift: \"Me?\" (2.7s). She holds the point and the look.\n=== CUT AT 3.4s ===\n\n=== SHOT 3, 3.4 to 5.0s, CLOSE-UP OF THE SKULL IN THE HOOD ===\nA tight close-up of the skull of @image3 framed by the black hood against near-black dusk, lit only by the warm spill from the open doorway. If its hands, the scythe blade or the porch can be seen, the shot is too wide and it is wrong.\n3.4 to 5.0s: The skull slowly turns a little to one side and back: a short, unhurried \"no\". Its jaw stays closed.\n=== CUT AT 5.0s ===\n\n=== SHOT 4, 5.0 to 6.4s, MEDIUM SHOT OF HER, SAME ANGLE AS SHOT 2 ===\n5.0 to 5.8s: Her hand drops from her chest. Her head tilts slightly as she thinks, and her right hand comes up beside her shoulder.\n5.8 to 6.4s: Her right thumb jerks back over her right shoulder towards the living room, and she half-turns her head that way: \"Him?\" (5.9s).\n=== CUT AT 6.4s ===\n\n=== SHOT 5, 6.4 to 7.9s, PAST HER INTO THE LIVING ROOM ===\nThe camera is in the doorway just to her left. Her mustard cardigan shoulder is a large, very soft, out-of-focus shape along the right edge of the frame. Sharp and deep in the frame is the room of @image6: the old man of @image2 sits in the brown armchair by the brick wall and the glowing lamp, holding his newspaper wide open in front of his chest and reading. The kitten of @image4 in its purple sweater lies curled on its belly on the rug in front of his slippers, its chin on its front paws.\n6.4 to 7.9s: He turns a page and keeps reading; he never looks up. The kitten's ears twitch once.\n=== CUT AT 7.9s ===\n\n=== SHOT 6, 7.9 to 9.4s, CLOSE-UP OF HER, LEANING IN ===\nA close-up from the figure's point of view, a little below her eye line: her face and the top of her cardigan fill the frame, with the gold disc necklace and the nose stud visible. If the door or the hallway can be seen clearly, the shot is too wide and it is wrong.\n7.9 to 8.2s: She leans her face in towards the camera, eyebrows up, conspiratorial.\n8.2 to 9.4s: With a cheeky, delighted grin and a small nod, she says in a low, matter-of-fact voice: \"Go on then, take him.\" Her eyes sparkle with mischief.\n=== CUT AT 9.4s ===\n\n=== SHOT 7, 9.4 to 11.1s, CLOSE-UP OF THE SKULL ===\nThe same framing as shot 3.\n9.4 to 11.1s: The skull slowly turns to one side and back again: a patient \"no\". Its jaw stays closed.\n=== CUT AT 11.1s ===\n\n=== SHOT 8, 11.1 to 12.3s, OVER THE FIGURE'S SHOULDER, LOOKING INTO THE HOUSE ===\nThe camera is outside, just behind the figure's left shoulder. The back of its black hood and robe fills the right third of the frame, dark and soft. Its right hand and the scythe shaft are at the far right edge, and the curved blade cuts across the top of the frame. Through the open doorway, sharp, she stands in the warm hallway, still grinning hopefully. Deep behind her, the old man reads in the armchair and the kitten lies on the rug at his feet.\n11.1 to 12.3s: The figure's LEFT skeletal arm slowly rises out of its wide black sleeve, and its bony index finger points past her, down at the kitten, and holds there. She is still smiling and has not understood yet.\n=== CUT AT 12.3s ===\n\n=== SHOT 9, 12.3 to 14.9s, LOW ON THE RUG: THE KITTEN ===\nThe camera is almost on the floor of @image6 at the kitten's height, with the Persian rug filling the bottom of the frame exactly like the low angle of @image6. The kitten in its purple sweater lies ON ITS BACK in the foreground, filling the middle of the frame. Behind it, slightly soft, are the old man's corduroy legs, slippers and open newspaper in the armchair, with the bookshelves beyond.\n12.3 to 14.9s: The kitten happily wriggles on its back, rolling from side to side on the rug, all four little paws batting loosely in the air, head upside down, big round eyes looking up and tail flicking. The old man keeps reading.\n=== CUT AT 14.9s ===\n\n=== SHOT 10, 14.9 to 16.2s, CLOSE-UP OF HER: THE PENNY DROPS ===\nThe same framing as shot 6.\n14.9 to 15.3s: She is still smiling; her eyes have just followed the finger to the kitten.\n15.3 to 15.7s: The smile drains off her face completely, leaving a flat, cold stare straight at the figure.\n15.7 to 16.2s: Her face screws up into a furious scowl: lips pressed tight and pushed forward, nose wrinkled, brows hard down. She is silent.\n=== CUT AT 16.2s ===\n\n=== SHOT 11, 16.2 to 20.0s, WIDE, LOW FROM THE LAWN, EXACTLY THE VIEW OF @image5 ===\nThe camera is low on the lawn looking up at the house exactly as in @image5: the black lamp post with its lit lantern on the left, the gabled porch with its two white columns and two lit lanterns in the centre, the brick steps with black railings, the potted shrub, the bay window with net curtains on the right, the lawn along the bottom and the deep blue dusk sky. The front door is wide open with warm light inside. The figure stands on the porch at the top of the steps, small in the frame, its back three-quarters to the camera, scythe upright in its right hand; she stands in the doorway facing it.\n16.2 to 16.6s: A beat of stillness.\n16.6 to 16.9s: She steps onto the threshold and drives her RIGHT slippered foot hard into the figure's middle with one sharp kick.\n16.9 to 17.7s: The figure folds around the kick, then staggers backward off the top step, both arms flailing wide, sleeves flapping and the scythe swinging high and wild.\n17.7 to 18.6s: It tumbles heavily down the brick steps, robe tangling, and lands sprawled on its front on the grass at the foot of the steps, a little to the right. The scythe clatters down beside it.\n18.0 to 19.0s: Without a glance at it, she turns inside and swings the white door shut. It closes firmly, its glazed panels and brass fittings facing us, with the lanterns glowing either side.\n19.0 to 20.0s: Stillness: the closed door, the lit lanterns, the lamp post, and the black heap lying motionless on the dark grass with the scythe beside it. The camera holds, with only its small tremble\n\nNATURAL PERFORMANCE, UNDERPLAYED DEADPAN COMEDY: small, real reactions. The comedy comes from how calm and practical she is, and her switch from grin to fury is fast but real. No mugging, no screaming, no dropped jaw. The figure is utterly still except for the skull turns, the point and the fall. The fall has real momentum and real gravity.\n\nLIGHT, ONLY THE LIGHTS THAT ARE PART OF THE PLACES: outside, the deep blue dusk sky of @image5, the two warm porch lanterns and the lamp post lantern; inside, the warm table lamp, sconce and ceiling lights of @image6 and the hallway. No one is ever lit by film lights. In the doorway, warm house light falls on her from behind and the side, and the porch lantern lights her face softly. Outdoors there is one exposure and one dusk colour for the house, the figure and the lawn, with nothing brighter or cleaner than its surroundings. Skin is matte with natural texture.\n\nTHE LOOK: maximum realism, a soft, gentle film picture with natural contrast, warm amber interiors against a cool blue dusk exterior, real mohair, real knit, real coarse black cloth, real aged bone, real brick, real grass, real motion blur on the fall, fine natural grain.\n\nAUDIO, NO MUSIC AT ALL: the click of the latch and the creak of the door; faint evening air and distant birds; the three lines, clear and close, in an elderly woman's dry, calm voice; the rustle of the newspaper; the kitten's soft scuffle and tiny happy mews on the rug; the thud of the kick, a whoosh of heavy cloth, bumps down the brick steps, a thump on the grass, the clank of the scythe, the firm slam of the door, then quiet. The figure makes no sound.\n\nNEGATIVE: no music, no score, no comedic sting, no sound cue; no extra or changed dialogue, no lines from the figure or the old man, no subtitles; no glasses on the old woman; no one other than the four beings, no extra people in the house or garden; no house or room other than @image5 and @image6, no daylight; no figure stepping inside before the kick, no woman stepping outside; no pointing at the old man, no finger pointing anywhere but at the kitten; no scythe in the figure's left hand; no glowing eyes, no flesh on the skull; no floating, flying away, vanishing, smoke or magic; no blood, no gore, no injury shown; no studio lighting, no key light, no rim light, no softbox, no reflector, no beauty lighting, no glossy skin, no face brighter than its surroundings; no white or grey backdrop, no three-panel layout, no blank face, no split screen; no zoom, no gimbal-smooth moves, no drone shot; no slow motion, no speed ramp; no extra cuts, no missing shots, no dissolves, no one continuous take; no cartoon, no animation look, no CGI look, no plastic or waxy skin, no morphing faces, no extra limbs, no extra fingers; no readable text or logos",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 20.1,
+      "fps": 24,
+      "resolution": "720p",
+      "aspect_ratio": "4:3",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-7261324e/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 死神来敲门，奶奶另有打算 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《死神来敲门，奶奶另有打算》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/d79ec144-180f-459f-ad3a-90266fc0c225.mp4",
+    "source": {
+      "url": "https://x.com/hubert_adjetey/status/2126018658845577546",
+      "author": "@hubert_adjetey",
+      "author_url": "https://x.com/hubert_adjetey",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@hubert_adjetey",
+      "license_url": null
+    },
+    "added_at": "2026-12-05",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述、未经独立核实。提示词按原文顺序取自同一作者的 6 条回复：https://x.com/hubert_adjetey/status/2126019157699494247 https://x.com/hubert_adjetey/status/2126019250381074511 https://x.com/hubert_adjetey/status/2126019359457923322 https://x.com/hubert_adjetey/status/2126019476000788959 https://x.com/hubert_adjetey/status/2126019588299055360 https://x.com/hubert_adjetey/status/2126019686446072192",
+      "zh-CN": "MAGI-2 为作者自述、未经独立核实。提示词按原文顺序取自同一作者的 6 条回复：https://x.com/hubert_adjetey/status/2126019157699494247 https://x.com/hubert_adjetey/status/2126019250381074511 https://x.com/hubert_adjetey/status/2126019359457923322 https://x.com/hubert_adjetey/status/2126019476000788959 https://x.com/hubert_adjetey/status/2126019588299055360 https://x.com/hubert_adjetey/status/2126019686446072192"
+    }
+  },
+  {
+    "id": "cms-01ab7bf0",
+    "status": "published",
+    "title": {
+      "en": "石厅红毯与花瓣一镜到底（模型对照）",
+      "zh-CN": "石厅红毯与花瓣一镜到底（模型对照）"
+    },
+    "summary": {
+      "en": "One continuous photorealistic shot, no cuts, inside a huge restored stone hall set up for a coronation rehearsal. Cool daylight co…",
+      "zh-CN": "社区 MAGI-2 视频案例（@Creatify_Labs）：石厅红毯与花瓣一镜到底（模型对照）。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "One continuous photorealistic shot, no cuts, inside a huge restored stone hall set up for a coronation rehearsal. Cool daylight comes through tall windows and mixes with warm chandelier light.\nThe camera starts high in a side gallery, looking down the full sixty-metre central aisle between rows of gilded chairs. Then the camera drops down and levels off at head height just inside the entrance doors.\nAt the doors, two stewards in grey uniforms kick a thick red carpet roll to start it moving. The roll shoots down the stone aisle at very high speed, unrolling as it goes.\nThe camera glides backward ahead of the unrolling roll, matching its speed. The long view down to the raised platform at the far end stays in sharp focus the whole way.\nAs the roll unrolls, it gets visibly smaller and smaller, while the laid-out carpet grows longer behind it in one continuous red strip.\nNear the raised platform, the roll is now small and light, and it slows down. It stops completely against the step of the platform. It does not climb the step and does not pass it.\nAt the exact moment the roll stops, petal cannons fire from both side galleries. White petals rise in arcs over the aisle, slow down at the tops of their arcs, and drift down over the chairs and the carpet.\nThe camera holds at the platform as petals hang in the air and fall through the mixed light. The shot ends with the carpet flat and still.\nThe carpet never rolls back up, and no second roll appears.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 10.2,
+      "fps": 25,
+      "resolution": "720p",
+      "aspect_ratio": "8:3",
+      "has_audio": false,
+      "audio_mode": "silent"
+    },
+    "preview": {
+      "path": "assets/examples/cms-01ab7bf0/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 石厅红毯与花瓣一镜到底（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《石厅红毯与花瓣一镜到底（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/7bb489b2-6db4-462f-9105-275cf0d106d5.mp4",
+    "source": {
+      "url": "https://x.com/Creatify_Labs/status/2126491029935423717",
+      "author": "@Creatify_Labs",
+      "author_url": "https://x.com/Creatify_Labs",
+      "platform": "X",
+      "published_at": "2026-11-28"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@Creatify_Labs",
+      "license_url": null
+    },
+    "added_at": "2026-12-05",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "原帖作者自述使用 MAGI-2，未经独立核实。X 原始视频为 MAGI-2 与 Boreal-H3 的对照，保留作者发布的完整视频。完整提示词来自同一作者的回复：https://x.com/Creatify_Labs/status/2126491042740646388",
+      "zh-CN": "原帖作者自述使用 MAGI-2，未经独立核实。X 原始视频为 MAGI-2 与 Boreal-H3 的对照，保留作者发布的完整视频。完整提示词来自同一作者的回复：https://x.com/Creatify_Labs/status/2126491042740646388"
+    }
+  },
+  {
+    "id": "cms-6e190503",
+    "status": "published",
+    "title": {
+      "en": "高尔夫沙坑双球测试（模型对照）",
+      "zh-CN": "高尔夫沙坑双球测试（模型对照）"
+    },
+    "summary": {
+      "en": "0-2s: Hyper-clean sporting-goods commercial look, hard noon sun, bright saturated green grass, pale sand in a sand bunker. The cam…",
+      "zh-CN": "社区 MAGI-2 视频案例（@Creatify_Labs）：高尔夫沙坑双球测试（模型对照）。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "0-2s: Hyper-clean sporting-goods commercial look, hard noon sun, bright saturated green grass, pale sand in a sand bunker. The camera sits low behind the edge of the bunker. In frame: a polished steel golf club rests behind a white golf ball in the sand. A second white ball sits on the green grass near the cup, the hole in the green.\n2-4s: The club swings through and knocks the first ball up out of the bunker in a wide spray of sand.\n4-6s: The first ball lands on the green and rolls toward the cup. The camera follows the rolling ball.\n6-8s: The rolling first ball bumps into the second ball that is waiting near the cup. The second ball tips over the edge and drops down into the cup.\n8-10s: The first ball stops just short of the rim of the cup. The shot ends tight on the cup: the second ball is inside the cup, and the first ball rests at the lip. One continuous follow with no cuts, and no third ball anywhere.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 10.2,
+      "fps": 25,
+      "resolution": "720p",
+      "aspect_ratio": "8:3",
+      "has_audio": false,
+      "audio_mode": "silent"
+    },
+    "preview": {
+      "path": "assets/examples/cms-6e190503/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 高尔夫沙坑双球测试（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《高尔夫沙坑双球测试（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/c1df60de-ed61-4d34-a603-3d74c59f21f1.mp4",
+    "source": {
+      "url": "https://x.com/Creatify_Labs/status/2126485247684682220",
+      "author": "@Creatify_Labs",
+      "author_url": "https://x.com/Creatify_Labs",
+      "platform": "X",
+      "published_at": "2026-11-28"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@Creatify_Labs",
+      "license_url": null
+    },
+    "added_at": "2026-12-05",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "原帖作者自述使用 MAGI-2，未经独立核实。X 原始视频为 MAGI-2 与 Boreal-H3 的对照，保留作者发布的完整视频。完整提示词来自同一作者的回复：https://x.com/Creatify_Labs/status/2126485259776864532",
+      "zh-CN": "原帖作者自述使用 MAGI-2，未经独立核实。X 原始视频为 MAGI-2 与 Boreal-H3 的对照，保留作者发布的完整视频。完整提示词来自同一作者的回复：https://x.com/Creatify_Labs/status/2126485259776864532"
+    }
   }
 ]

@@ -2,8 +2,8 @@
   "collection": "magi2_materials",
   "cms_base_url": "https://raphael-cms.colorepistle.com",
   "media_base_url": "https://awesome.raphael.app/materials/",
-  "synced_at": "2026-12-06T01:49:23Z",
-  "total_cms_records": 160,
+  "synced_at": "2026-12-06T13:46:35Z",
+  "total_cms_records": 162,
   "id_map": {
     "014fb4e5-3d96-4838-b822-02dd9a0c5c5b": "cms-014fb4e5",
     "01ab7bf0-2858-48db-8bf9-e59a54e84bac": "cms-01ab7bf0",
@@ -34,6 +34,7 @@
     "2cb277a1-8ae2-4df0-809c-dbccd37040fa": "cms-2cb277a1",
     "2f62ca8c-b862-4d1e-9293-5cc16ac825cc": "cms-2f62ca8c",
     "31031581-ef08-4fd1-8e00-039f02f88f31": "cms-31031581",
+    "32a67930-b785-4315-9dad-ac152532e3cd": "cms-32a67930",
     "3662107a-af9b-45e5-a21d-f978f1ae539b": "cms-3662107a",
     "3a8e19c6-d3f6-47a2-979c-e25271f77181": "cms-3a8e19c6",
     "3e3de801-61ed-4a82-a2a7-98ec468a6660": "cms-3e3de801",
@@ -164,6 +165,7 @@
     "fb4c34de-1b17-45d7-ba1b-1045b5b66553": "cms-fb4c34de",
     "fb91acf1-a0e3-4884-97a5-19d4ae3bdfb8": "cms-fb91acf1",
     "fbd168f7-df00-4f7a-a434-5fcb40dd1fee": "cms-fbd168f7",
-    "fdda6fe4-d6a7-4d2e-88c5-19883ab92cf5": "cms-fdda6fe4"
+    "fdda6fe4-d6a7-4d2e-88c5-19883ab92cf5": "cms-fdda6fe4",
+    "fe4cc918-5dd3-477d-9fed-ab586bad5fcd": "cms-fe4cc918"
   }
 }

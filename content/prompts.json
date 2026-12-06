@@ -11928,5 +11928,327 @@
       "en": "原帖为 Seedance 2.0 与 MAGI-2 的并排对照。模型为作者自述，未经独立核实。完整提示词来自同一作者的回复 https://x.com/EvoLinkAi/status/2126354111566155990",
       "zh-CN": "原帖为 Seedance 2.0 与 MAGI-2 的并排对照。模型为作者自述，未经独立核实。完整提示词来自同一作者的回复 https://x.com/EvoLinkAi/status/2126354111566155990"
     }
+  },
+  {
+    "id": "cms-df19b89f",
+    "status": "published",
+    "title": {
+      "en": "闭上眼，听这只瓶子",
+      "zh-CN": "闭上眼，听这只瓶子"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@Khazix0918): 闭上眼，听这只瓶子.",
+      "zh-CN": "社区 MAGI-2 视频案例（@Khazix0918）：闭上眼，听这只瓶子。"
+    },
+    "category": "sfx-ambience",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "原生音频",
+      "科普"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "《闭上眼，听这只瓶子》｜科学老师的桌边小实验，无配乐。\n\n安静的教室里，桌上放着一只装了少量水的玻璃瓶。老师拿起小木槌，用邀请观众一起玩的口吻说：“闭上眼，记住这个音。”她轻敲瓶身，留出一拍，让清亮的余音自然消散。随后往同一只瓶里添水到半满，等水流声停下，再用相同力道轻敲原处。这次仍是同一种玻璃音色，音调明显低了一截。\n\n老师等第二声响完才问：“听出来了吗？这一下，高了还是低了？”她看着镜头，给观众一拍思考时间，再笑着揭晓：“低了。敲瓶身的时候，里面的水也跟着一起振动。”两次敲击都要与木槌碰到玻璃的瞬间同步。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 18.1,
+      "fps": 30,
+      "resolution": "720p",
+      "aspect_ratio": "2.35:1",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-df19b89f/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 闭上眼，听这只瓶子 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《闭上眼，听这只瓶子》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/b81c077c-7af3-4b2a-8ea4-0c87520e847d.mp4",
+    "source": {
+      "url": "https://x.com/Khazix0918/status/2125443929093075394",
+      "author": "@Khazix0918",
+      "author_url": "https://x.com/Khazix0918",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@Khazix0918",
+      "license_url": null
+    },
+    "added_at": "2026-12-06",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者在 X 原文标注使用 MAGI-2，未经独立核实。提示词保留同篇文章原文。X 原视频 1678x720，媒体编号 2125441278741782528。",
+      "zh-CN": "作者在 X 原文标注使用 MAGI-2，未经独立核实。提示词保留同篇文章原文。X 原视频 1678x720，媒体编号 2125441278741782528。"
+    }
+  },
+  {
+    "id": "cms-cbca8340",
+    "status": "published",
+    "title": {
+      "en": "橙色圆点的循环字体动效",
+      "zh-CN": "橙色圆点的循环字体动效"
+    },
+    "summary": {
+      "en": "<inputs> Ask me for: a short label for the opening toggle, one hero word, a percentage for the graph, the text for the final card,…",
+      "zh-CN": "社区 MAGI-2 视频案例（@aiwarts）：橙色圆点的循环字体动效。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "动效",
+      "字体设计"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "<inputs> Ask me for: a short label for the opening toggle, one hero word, a percentage for the graph, the text for the final card, one accent color, and a track with a clear beat. </inputs>  <direction> A 2D motion design film in 16:9. Use a warm off-white canvas, near-black backgrounds, bold typography and one vivid orange accent. The orange dot connects every scene: it starts in the UI, becomes the dot over a letter, traces a spring graph, grows into a shape and returns on the end card. A cursor makes the opening click feel real. Keep the motion sharp and controlled, with small spring overshoots and no dead time. Banned: stock footage, gradients, glows, particle bursts, random transitions and motion that isn't connected to an element already on screen. </direction>  <structure> Around 15 seconds, with a visual change on every major beat. Open: a cursor clicks the orange toggle beside \"Reduce Motion\". The letters bend and move into place until only \"Motion\" remains, with the orange dot above the \"i\". Spring: the dot jumps away from the word and lands on a graph. Its path draws a spring response, overshoots the target and settles beside a \"+22%\" callout. Shape: the dot shoots across a line, grows into an orange circle and fills the frame. A black rounded square rotates inside it, then stretches into a pill. The scene contracts to a single orange dot on black. Type: words like \"SPRINGS\", \"EASING\", \"KINETIC TYPE\", \"3D\" and \"SOUND\" orbit the dot. The circle of type opens out into a field of tiny dots. Reveal: the halftone field expands and flips to black, revealing the final card: \"Opus 5.5\", \"Motion designer.\" and \"0 keyframes\". Return: the orange dot moves back through the halftone, graph and toggle. Match the final frame to the first so the video loops cleanly. </structure>  <build> 1. One HTML file, 1920x1080 at 60fps. Compute every visual from time inside seek(t): no CSS transitions, timers or state carried between frames. 2. Use closed-form springs for the toggle, bouncing dot and graph. Draw the graph from the same spring function that moves the dot. 3. Animate letters individually for the \"Reduce Motion\" to \"Motion\" transformation. Keep the orange dot attached to the \"i\" until it begins its jump. 4. Make the orange circle, rotating square and pill different states of the same shape. Preserve its position and motion through each transformation. 5. Place the orbiting words along a circular path, then move their letters outward to hand the frame over to the halftone grid. 6. Draw the halftone as a grid of dots whose sizes respond to the orange dot. Let it grow past the frame edges before revealing the end card. 7. Sync the click, dot landing, graph peak, shape changes and final title to measured beats. Render one frame per beat to check the pacing before the full export. </build>  <gotchas> The graph and dot must follow the same motion or the spring will feel fake. Keep the orange accent consistent across every scene. Give outgoing and incoming text separate timing so letters don't overlap. When a shape fills the screen, scale it past all four corners. Match the cursor, dot and typography in the first and last frames to avoid a loop stutter. </gotchas>  <start> Ask me for the inputs, then show me the beat map and four stills (toggle, graph, kinetic type, end card) before building the full video. </start>",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 14.8,
+      "fps": 25,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-cbca8340/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 橙色圆点的循环字体动效 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《橙色圆点的循环字体动效》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/d6c97243-5ed2-4490-b7db-68d5af40e312.mp4",
+    "source": {
+      "url": "https://x.com/aiwarts/status/2125588819152167256",
+      "author": "@aiwarts",
+      "author_url": "https://x.com/aiwarts",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@aiwarts",
+      "license_url": null
+    },
+    "added_at": "2026-12-06",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者在 X 原文标注使用 MAGI-2，未经独立核实。提示词保留同篇文章原文。X 原视频 1280x720，媒体编号 2125551112971599873。",
+      "zh-CN": "作者在 X 原文标注使用 MAGI-2，未经独立核实。提示词保留同篇文章原文。X 原视频 1280x720，媒体编号 2125551112971599873。"
+    }
+  },
+  {
+    "id": "cms-d4b8e74f",
+    "status": "published",
+    "title": {
+      "en": "六人排练室的四段硬切",
+      "zh-CN": "六人排练室的四段硬切"
+    },
+    "summary": {
+      "en": "SHOT — rehearsal lounge with @A @B @C @D @E @F Style: large-format cinematic, razor-sharp, high dynamic range, true-to-life colour…",
+      "zh-CN": "社区 MAGI-2 视频案例（@xmliisu）：六人排练室的四段硬切。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "SHOT — rehearsal lounge with @A @B @C @D @E @F\n\nStyle: large-format cinematic, razor-sharp, high dynamic range, true-to-life colour, faint organic film grain. Precise, restrained, nothing accidental. Strictly photoreal.\n\nTIMING (mandatory, absolute, total length 13 seconds):\n\n0.00–3.55s PHASE 1, the wide high-corner shot, locked off. @B reclines in the white swivel chair at left with arms crossed; @F stands beside him knitting; @D sits cross-legged on the floor at centre with the keytar; @A sits in the wooden armchair at centre right; @E sits on the floor at right hugging her knees; @C sits in the mustard egg chair at far right.\n\n3.55–8.22s PHASE 2, medium close-up of @A, the longest hold in the film, locked off. She squeezes the toy accordion once, then slowly turns her eyes to the camera with a deadpan smirk.\n\n8.22–10.57s PHASE 3, medium close-up of @B, locked off. He turns his head to the camera, unimpressed.\n\n10.57–13.00s PHASE 4, medium close-up of @C, locked off, holding to the last frame. She lowers her white sunglasses with one finger and raises an eyebrow.\n\nThe three transitions are instant hard cuts at 3.55s, 8.22s and 10.57s.\n\nSOUND: natural on-set sound effects only. No music, no dialogue. Quiet room tone throughout.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 13.1,
+      "fps": 24,
+      "resolution": "1080p",
+      "aspect_ratio": "3:4",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-d4b8e74f/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 六人排练室的四段硬切 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《六人排练室的四段硬切》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/2217cf43-f9a0-4f10-b9f7-f8eea88d4531.mp4",
+    "source": {
+      "url": "https://x.com/xmliisu/status/2126243684354068810",
+      "author": "@xmliisu",
+      "author_url": "https://x.com/xmliisu",
+      "platform": "X",
+      "published_at": "2026-11-27"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@xmliisu",
+      "license_url": null
+    },
+    "added_at": "2026-12-05",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。作者将完整提示词展示于原视频中，本记录按画面转录，保留 @A 至 @F 参考图标记。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。作者将完整提示词展示于原视频中，本记录按画面转录，保留 @A 至 @F 参考图标记。"
+    }
+  },
+  {
+    "id": "cms-1fbc3d99",
+    "status": "published",
+    "title": {
+      "en": "沙暴化作金色鸟群",
+      "zh-CN": "沙暴化作金色鸟群"
+    },
+    "summary": {
+      "en": "A vast desert at golden hour. A colossal tornado of sand rises from the dunes. As it spins, the grains melt into glowing liquid go…",
+      "zh-CN": "社区 MAGI-2 视频案例（@nicravesh）：沙暴化作金色鸟群。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "A vast desert at golden hour. A colossal tornado of sand rises from the dunes. As it spins, the grains melt into glowing liquid gold that streams upward in spiraling ribbons. The ribbons break apart into thousands of metallic birds that scatter across the sky. The camera starts low on the dunes, then rises fast and sweeps up through the swirling gold into the flock. Volumetric dust, sun rays, fine particle detail, epic nature VFX, cinematic color grade.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 10.1,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "3:4",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-1fbc3d99/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 沙暴化作金色鸟群 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《沙暴化作金色鸟群》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/29b42e45-ee36-4e5e-b790-622f7ae860a8.mp4",
+    "source": {
+      "url": "https://x.com/nicravesh/status/2127038018364018763",
+      "author": "@nicravesh",
+      "author_url": "https://x.com/nicravesh",
+      "platform": "X",
+      "published_at": "2026-11-29"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@nicravesh",
+      "license_url": null
+    },
+    "added_at": "2026-12-05",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。原视频为双模型对照，上半部标为 MAGI-2，下半部为 Seedance 2.5。完整提示词来自作者回复：https://x.com/nicravesh/status/2127038055894700265",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。原视频为双模型对照，上半部标为 MAGI-2，下半部为 Seedance 2.5。完整提示词来自作者回复：https://x.com/nicravesh/status/2127038055894700265"
+    }
   }
 ]

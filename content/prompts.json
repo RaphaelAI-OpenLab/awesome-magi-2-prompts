@@ -12487,5 +12487,400 @@
       "en": "MAGI-2 为作者自述，未经独立核实。原帖发布的是 00:07—00:20 的片段，提示词对应这一片段。作者注明背景音乐为后期自行添加。",
       "zh-CN": "MAGI-2 为作者自述，未经独立核实。原帖发布的是 00:07—00:20 的片段，提示词对应这一片段。作者注明背景音乐为后期自行添加。"
     }
+  },
+  {
+    "id": "cms-eb13952d",
+    "status": "published",
+    "title": {
+      "en": "山间木屋里的火鸡与拥抱",
+      "zh-CN": "山间木屋里的火鸡与拥抱"
+    },
+    "summary": {
+      "en": "【段1 0–5s】 Photorealistic real-life vertical 9:16 video. Follow reference video 1 for movement only: copy the body movements, posit…",
+      "zh-CN": "社区 MAGI-2 视频案例（@lgwny0120）：山间木屋里的火鸡与拥抱。"
+    },
+    "category": "omni-reference",
+    "tags": [
+      "cms-synced",
+      "omni-ref"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "【段1 0–5s】\nPhotorealistic real-life vertical 9:16 video. Follow reference video 1 for movement only: copy the body movements, positions, timing and camera of the original clip, but do NOT copy the people in it. Reference image 1 is the woman: keep her exact face, her voluptuous curvy body shape (full bust, slim waist, long legs - do not slim her down), long straight black hair worn loose, soft light pink cropped fitted t-shirt, soft light pink drawstring shorts with white trim. Reference image 2 is the man: keep his exact handsome youthful face, fair porcelain skin, blond hair, blue eyes, slim athletic build, brown hoodie with the hood DOWN on his back the whole time (never pull the hood up), blue jeans. Setting: wooden mountain cabin kitchen, slanted wood ceiling, big windows with mountain view, marble-topped kitchen island. On the island corner between them sits a roasting tray with exactly ONE whole raw turkey. The man stuffs the turkey neck cavity with both hands in a steady rhythm, one hand holding the cavity open, the other pressing stuffing in; the woman holds an open bag of stuffing low at her waist with both hands, watching him, talking and smiling; she never hands him the bag. Exactly two people, exactly one turkey. Natural skin with fine pores and soft vellus hair, clean even tone, no plastic smoothing. No subtitles, no text, no watermark, no extra people, no extra hands, no cartoon look.\n\n【段2 5–9.4s】\nPhotorealistic real-life vertical 9:16 video. Follow reference video 1 for movement only: copy the body movements, positions, timing and camera of the original clip, but do NOT copy the people in it; do not re-stage the opening moment of the previous segment. Reference image 1 is the woman: keep her exact face, her voluptuous curvy body shape (do not slim her down), long straight black hair worn loose, soft light pink cropped fitted t-shirt, soft light pink drawstring shorts with white trim. Reference image 2 is the man: keep his exact handsome youthful face, fair porcelain skin, blond hair, blue eyes, slim athletic build, brown hoodie with the hood DOWN on his back the whole time (never pull the hood up), blue jeans. The man keeps stuffing and pressing filling into the neck cavity of the ONE raw turkey on the tray at the island corner. The woman first holds the stuffing bag low at her waist and watches him with a smile, then sets the bag down on the counter behind the turkey, one hand resting lightly on the edge of the tray; in the last second she turns toward the man and raises both arms toward him as if about to hug him, ending on that reaching pose. Same cabin kitchen, same clothes, exactly two people, exactly one turkey. Natural skin with fine pores and soft vellus hair, clean even tone, no plastic smoothing. No subtitles, no text, no watermark, no extra people, no extra hands, no cartoon look.\n\n【段3 9.4–13s】\nPhotorealistic real-life vertical 9:16 video. This is a NEW shot with a low camera, do not continue the previous camera angle. Follow reference video 1 for movement only: copy the positions, timing and gentle motion of the original clip, but do NOT copy the people in it. Reference image 1 is the woman: keep her exact face, her voluptuous curvy body shape (do not slim her down), long straight black hair worn loose, soft light pink cropped fitted t-shirt, soft light pink drawstring shorts with white trim. Reference image 2 is the man: keep his exact handsome youthful face, fair porcelain skin, blond hair, blue eyes, slim athletic build, brown hoodie with the hood DOWN on his back (never pull the hood up), blue jeans. Low camera on the marble counter: exactly ONE whole stuffed raw turkey on a roasting tray fills the lower foreground very close to the camera and stays still and sharp. Behind the counter, the woman embraces the man: her arms around his neck, his hands holding her waist, the two swaying gently together, looking at each other and smiling, ending in a close tender hug. Soft natural daylight from the big window with mountain view. Camera completely fixed. Exactly two people, exactly one turkey. Natural skin with fine pores and soft vellus hair, clean even tone, no plastic smoothing. No subtitles, no text, no watermark, no extra people, no extra hands, no cartoon look.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "omni-ref",
+      "duration_sec": 13.1,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-eb13952d/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 山间木屋里的火鸡与拥抱 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《山间木屋里的火鸡与拥抱》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/fd884f18-8876-4b11-8fc5-3f1040007852.mp4",
+    "source": {
+      "url": "https://x.com/lgwny0120/status/2129070592053981655",
+      "author": "@lgwny0120",
+      "author_url": "https://x.com/lgwny0120",
+      "platform": "X",
+      "published_at": "2026-12-05"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@lgwny0120",
+      "license_url": null
+    },
+    "added_at": "2026-12-07",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者称视频使用 YouArt 的 MAGI-2 Reference 生成，模型归属未经独立核实。三段完整提示词均来自原帖。",
+      "zh-CN": "作者称视频使用 YouArt 的 MAGI-2 Reference 生成，模型归属未经独立核实。三段完整提示词均来自原帖。"
+    }
+  },
+  {
+    "id": "cms-88c20fb3",
+    "status": "published",
+    "title": {
+      "en": "从晚自习操场跑进草坪婚礼",
+      "zh-CN": "从晚自习操场跑进草坪婚礼"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@TanLuAI): 从晚自习操场跑进草坪婚礼.",
+      "zh-CN": "社区 MAGI-2 视频案例（@TanLuAI）：从晚自习操场跑进草坪婚礼。"
+    },
+    "category": "omni-reference",
+    "tags": [
+      "cms-synced",
+      "omni-ref"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "【影像风格——全片最高优先级】 极度写实的电影质感，观感如同真实拍摄的电影片段，不能有CG感、AI光滑感、偶像剧滤镜或广告片的精致感。35毫米胶片质感，有自然细腻的颗粒和真实的镜头景深，24帧电影运动质感，自然的运动模糊。结尾必须低角度构图！！！\n\n只使用场景中真实存在的光源，没有美化打光。夜晚操场的光来自远处教学楼一排排亮着的窗户，以及场边一盏昏黄的路灯，画面偏暗，至少一半处于阴影中，暗部保留细节和胶片噪点。婚礼段的光来自真实的黄昏阳光，低斜、温暖，不过曝。色彩克制，不使用浓重滤镜。\n\n人物是真实的人：皮肤有毛孔、细小的绒毛和自然的血色变化，奔跑后脸颊泛红，额角有细汗，碎发被汗粘在脸边，不磨皮、不美颜。运动服是真实的涤纶面料，有褶皱和起球；婚纱的蕾丝和纱裙有真实的重量和质感。动作有真实的重量和惯性。\n\n全片没有魔法光效、粒子特效或卡通感。换装在同一个连续的跟拍镜头中瞬间完成，没有渐变过程，没有闪光、火花或光点。\n\n【时长】 9秒，16:9横屏，共5个镜头，镜头之间硬切。镜头5是一个连续不切的侧面低角度中景跟拍镜头，在其中完成瞬间换装。\n\n【方位与光线】 学校的足球场是一片平坦的草地，教学楼在球场远处，窗户亮着暖黄色的灯。手电筒的光从画面右侧照来。两人被照到之后，向画面左侧逃跑。镜头5中，两人始终在平坦的草地上从画面右侧向左侧奔跑，男主在前，牵着女主的手，女主在他身后半步。婚礼段的夕阳从画面右侧照来，也就是从两人的身后照来。\n\n【人物】 女主严格参考图@女主运动服参考图 {{Mixed 3}} 和@女主婚纱参考图 {{Mixed 4}} ，男主严格参考图@男主运动服参考图 {{Mixed 1}} 和@男主西装参考图 {{Mixed 2}} ，都由二十岁出头的成年演员饰演，两套造型中面容一致。\n\n女主：黑色长发，中分，脑后束低马尾，两侧有几缕碎发。校园段穿白色衣身、宝蓝色插肩袖和立领的运动服外套，白色T恤，宝蓝色带两道白条纹的运动长裤，白色运动鞋。婚礼段穿白色高领蕾丝婚纱：贴颈高领缀着珠片，上身是缀珠饰的蕾丝胸衣，半透明薄纱长袖点缀着蕾丝花片，下身是蓬大的多层纱裙和长长的拖尾，发型仍是低马尾。\n\n男主：黑色短发，自然纹理，刘海略垂在额前。校园段穿与女主同款的运动服。婚礼段穿黑色礼服西装，缎面戗驳领，白衬衫，黑色领结，左胸别一朵白色玫瑰胸花，黑色西裤和皮鞋。\n\n老师只出现声音和手电筒的光，全片不出现老师的身影。\n\n【场景】 学校足球场：夜晚，一片平坦的天然草地球场，草地有些磨损，露出几块泥土，白色的场地线有些斑驳。远处教学楼的窗户亮着，那是正在上晚自习的教室。\n\n婚礼草坪：黄昏，一片平坦开阔的草坪，草地修剪整齐。夕阳从画面右侧低低地照来，在两人的头发、肩膀和婚纱边缘镶上一道金边。草坪上只有他们两个人，远处立着一座缀满白花和绿叶的婚礼拱门。\n\n【镜头1｜00:00—00:01｜男主第一视角，追女主】\n男主的第一视角，摄影机在他的视线高度，随着他的奔跑上下颠簸，带着真实的呼吸感和晃动。\n画面前方几步远，女主在夜晚的球场草地上向前奔跑，低马尾左右甩动，运动服在远处的窗光下泛着淡淡的白。她回头看了一眼，笑出了声，又加快脚步。男主的右手从画面下方伸出来，向她够去，越来越近。\n音效：男主急促的喘气声、两人踩在草地上的脚步声、女主的笑声、远处的虫鸣。\n\n【镜头2｜00:01—00:02｜牵手特写】\n紧接镜头1，两人仍在奔跑。摄影机在两人的侧面，与他们同速跟拍，构图为两只手的特写。\n男主的手一把握住女主的手，女主的手指先是一僵，随即和他的手指扣在一起。两人的脚步慢了下来。\n音效：手掌握住的轻响、放慢的脚步声、两人的喘气声。\n\n【镜头3｜00:02—00:03.30｜侧面双人面部近景，对视】\n紧接镜头2，两人停下脚步，面对面站在草地上，手仍然牵着。摄影机在两人的侧面，与他们视线平齐，构图为两人的面部近景：男主在画面左侧，面朝右；女主在画面右侧，面朝左，两人都是侧脸。\n远处的窗光在两人的脸侧勾出一道淡淡的轮廓光，脸的另一半在暗处。两人还在轻轻喘气，脸颊泛红。女主抿着嘴笑，有点害羞地看着他，男主安静地看着她。\n音效：两人轻轻的呼吸声、远处的虫鸣。\n\n【镜头4｜00:03.30—00:04.80｜手电筒，老师的画外音】\n紧接镜头3，构图不变，两人仍在对视。\n一道雪白的手电筒光从画面右侧直直地照在两人的脸上。两人同时眯起眼睛，转头看向光源，表情一愣。\n画外传来一位中年男老师的声音，用标准的普通话，语气严厉又带点无奈：“你们不上晚自习在干嘛？”\n音效：手电筒开关“咔嗒”一声，随后是老师的画外音。\n\n【镜头5｜00:04.80—00:9｜一镜到底的侧面低角度中景跟拍，瞬间换装】\n男主在画面左半边，女主在画面右半边，两人刚刚站着。男主一把抓住女主的手，转身背对镜头，朝画面左侧纵深的方向猛地跨出一大步：左腿向前迈出，身体前倾，左手握拳在身侧一摆；右臂向身后伸直，用力把女主往前一拉。他扭过头，越过右肩回头看着她，露出右侧脸，嘴角带着笑。\n女主被他一拉，身体往前一冲，靠近他的那只手臂被拉得笔直，脚下迈出第一步跟上去，笑着看着他。两人伸直的手臂在画面中央连成一条横线。保持刚才的姿势，两人一起跑了起来：男主背对镜头在前方大步奔跑，右臂向后伸直拉着女主，不时扭头回看她；女主侧身朝着他，手臂伸直被他牵着，小跑着紧紧跟上。手电筒的白光从镜头这一侧照来，在两人身后的草地上晃动。\n\n两人同时落脚的一瞬间，画面一刹那完成切换，没有任何过渡：运动服变成西装和婚纱，夜晚变成黄昏，球场变成平坦的婚礼草坪。机位、构图、两人的位置、拉手的姿势和伸直的手臂完全不变，奔跑动作连贯。男主穿着黑色西装，背对镜头在画面左半边大步向前跑，右臂向后伸直拉着女主，扭头越过右肩回看她，笑得很开心；女主穿着白色蕾丝婚纱，在画面右半边侧身朝着他，手臂伸直被他拉着跟着跑，纱裙和蕾丝长袖在身后飘起，笑着看他。两人伸直的手臂仍在画面中央连成一条线。夕阳在他们前方，逆光把两人的轮廓勾成金色。画面在两人对望的笑容中结束。\n\n音效：两人的笑声和踩在草地上的脚步声贯穿整个镜头；换装的瞬间，远处的虫鸣一下子变成了风声，之后是婚纱裙摆扫过草地的沙沙声。\n\n【视觉约束】 女主在两套造型中面容、发型完全一致，男主在两套造型中面容、发型完全一致。镜头1中只看到男主的手，不看到他的脸。\n\n镜头5全程是侧面低角度跟拍，两人从膝盖往上入画，占据画面约八成，不使用全景或远景。换装在一瞬间完成，是瞬间切换，不是渐变，没有切镜、遮挡、闪白或叠化。换装前后，摄影机的位置、高度和仰角，两人的大小、位置、奔跑方向和牵手的姿势完全一致。换装之后，两人穿着西装和婚纱至少奔跑2.5秒。两段奔跑都在平坦的草地上。\n\n婚礼段的草坪上只有男女主两个人，没有宾客。\n\n老师只出现画外音和手电筒的光，不出现身影。全片只有老师的一句话：“你们不上晚自习在干嘛？”，用标准普通话说出，没有其他对白。\n\n无字幕、无水印、无背景音乐，只有环境声、动作音效、笑声和老师的那一句画外音",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "omni-ref",
+      "duration_sec": 10.0,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-88c20fb3/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 从晚自习操场跑进草坪婚礼 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《从晚自习操场跑进草坪婚礼》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/007d6e5e-219d-469d-997f-87a297a3b5b1.mp4",
+    "source": {
+      "url": "https://x.com/TanLuAI/status/2129508244402081803",
+      "author": "@TanLuAI",
+      "author_url": "https://x.com/TanLuAI",
+      "platform": "X",
+      "published_at": "2026-12-06"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@TanLuAI",
+      "license_url": null
+    },
+    "added_at": "2026-12-07",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者在该帖标注视频使用 MAGI-2，模型归属为作者自述，未经独立核实。仅收录原帖标注的 MAGI-2 视频。",
+      "zh-CN": "作者在该帖标注视频使用 MAGI-2，模型归属为作者自述，未经独立核实。仅收录原帖标注的 MAGI-2 视频。"
+    }
+  },
+  {
+    "id": "cms-4dd7c3fb",
+    "status": "published",
+    "title": {
+      "en": "五组时装姿势与光影残像（模型对照）",
+      "zh-CN": "五组时装姿势与光影残像（模型对照）"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@ai_lifehack55): 五组时装姿势与光影残像（模型对照）.",
+      "zh-CN": "社区 MAGI-2 视频案例（@ai_lifehack55）：五组时装姿势与光影残像（模型对照）。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "[DECLARATION]\nAVANT-GARDE FASHION FILM／GRAPHIC VISUAL EFFECTS。総尺15秒、アスペクト比4:3。ファッション広告のモデルである主人公が5つのポーズを決め、ポーズが決まるたびに、そのポーズの形と向きのとおりに、ポーズごとに違う種類の視覚効果が空間に炸裂し、最後にすべてが消えて静けさだけが残る映像。6つのカットをハードカットでつなぐ。カメラはカットごとに画の大きさと角度を変え、主人公の全身が画面の中央付近に入る画を基本にし、Shot 5 だけ胸から上の寄りにする。カメラが大きく動くのは2か所だけで、Shot 3 では止まった主人公のまわりを半周回り、Shot 6 では放射と一緒に一気に後ろへ引く。主人公の動きは鋭く、ポーズが決まった瞬間にぴたりと止まる。\n\n[REFERENCE]\nimage1 は主人公。顔、髪型、体型、衣装、靴は、この画像に描かれているとおり。この画像の灰色の背景は、この作品の世界にはない。\n\n[CONDITION]\n主人公は、果てが見えないほど広い光の空間にひとりだけでいる。四角い照明のパネルがすき間なく格子に並び、壁・天井・床の区別はなく、どこまで行っても壁に突き当たらない。どこにカメラを向けても、中から白くやわらかく光る照明のパネルが続き、パネルの格子は遠くへ行くほど細かくなって、光の中に溶けて消えていく。主人公はその光にどこまでも包まれている。パネルの境目は淡い銀灰色の細いすき間で、足もとのパネルには主人公の姿がかすかに映る。この場所では、主人公の体の動きがそのまま光と図形になる。ポーズが決まった瞬間、その体の形から、光の線、半透明の分身、透明な輪、四角い破片、光の帯が生まれて空間に広がり、まわりの照明のパネルもその動きに応えて形や光り方を変え、次のポーズが始まると元の白い光に戻っていく。効果はどれも、白い光と、透明なガラスと、銀でできていて、その縁にだけ真珠のような淡い虹色の反射がかすかに光る。空間も効果も白と銀と明るい灰色でまとまり、色があるのは主人公の姿だけで、画面は静かに締まっている。ただ一度だけ、最後の決めのポーズで両腕が開く瞬間に、シアンとマゼンタの強い光が弾けて、すぐに消える。主人公の顔はいつもはっきり見え、どのポーズでも高級なファッション広告のように鋭く美しい。\n\n[SHOT FLOW]\n[Shot 1｜0.00~2.20秒]\n[START]\n正面のやや低い位置から、照明のパネルの光の中を奥から歩いてくる主人公の全身を写した引きの画。主人公の背後に、照明のパネルの格子が続いている。主人公は最初からカメラへ向かって歩いている。\n[MAIN EVENT]\n主人公が大きく一歩踏み込み、片腕を体の前から横へ鋭く払って、その腕を横に伸ばしたまま決める。払った腕の通った道に、同じ腕の半透明の残像が何本も弧になって残り、主人公の輪郭が白い光と淡い影に左右へずれて点滅する。決まった瞬間、主人公の背後の照明のパネルから、細い白い光の筋が放射状に一瞬開いて消え、筋の縁が淡い真珠色にかすかに光る。カメラは踏み込みに合わせて少しだけ前へ寄る。\n[END]\n照明のパネルの光の中で腕を横に伸ばして止まった主人公の全身と、薄れていく弧の残像。\n\n[Shot 2｜2.20~4.40秒]\n[START]\n横から、主人公の全身を写した画。主人公の向こうに、照明のパネルの格子が並んでいる。主人公は背中を少しカメラに向けている。\n[MAIN EVENT]\n主人公が素早くターンしてカメラに横顔を向け、片腕を肩の高さでまっすぐ前へ伸ばし、手のひらを立てて止まる。止まった瞬間、時間が止まる。主人公を囲んで、ガラスのような透明な輪が何重にも浮かび、伸ばした腕の線に沿って、同じ姿の半透明の分身が腕の高さで帯のように重なって並ぶ。まわりの照明のパネルが一枚ずつ外れて四角い破片になり、宙に浮いたまま止まる。主人公も、分身も、輪も、破片も動かない。\n[END]\n輪と分身と、宙に浮いたパネルの破片の中で、腕を前へ伸ばしたまま止まっている主人公の全身。\n\n[Shot 3｜4.40~6.60秒]\n[START]\nハードカットで切り替わる。主人公の左斜め前の、少し低い位置から、止まったままの主人公の全身を写した画。主人公は片腕を肩の高さでまっすぐ前へ伸ばし、手のひらを立てたまま止まっている。主人公のまわりには、透明な輪と半透明の分身と、宙に浮いたパネルの破片が止まっている。\n[MAIN EVENT]\n主人公も、分身も、輪も、破片も止まったまま動かず、カメラだけが主人公を中心に、左斜め前から背中の側へ、ゆっくりと半周回り込む。回り込むにつれて、背後の照明のパネルの格子と、宙に浮いた破片が、横へ大きく流れていく。\n[END]\n主人公の右斜め後ろから見た、腕を前へ伸ばしたまま止まっている主人公の背中と、その腕の先に浮かぶ輪と分身。\n\n[Shot 4｜6.60~8.80秒]\n[START]\n正面の広い引きの画。背後に照明のパネルの格子が画面いっぱいに続き、主人公の全身が画面の左寄りに入り、左右の空間が大きく見えている。\n[MAIN EVENT]\n主人公が画面の左から中央へ、横向きのまま大きな歩幅で3歩、横へ滑るように進む。一歩ごとに、その場所に主人公と同じ姿の半透明の分身が残る。中央で主人公が正面を向き、片手を腰に当てて止まると、横一列に並んだ分身もみな同時に正面を向き、主人公と同じポーズで止まる。同時に、背後の照明のパネルが縦の列ごとに順に明るさを変えて光り、白から銀、淡い真珠色へと移る縦の光の帯が次々に入れ替わる。\n[END]\n画面の中央で片手を腰に当てて立つ主人公と、その左に横一列に並んで同じポーズをとる半透明の分身たち。背後の照明のパネルは縦の光の帯に光っている。\n\n[Shot 5｜8.80~11.00秒]\n[START]\n正面から、主人公の胸から上を写した寄り。主人公の頭の後ろには、照明のパネルの格子がやわらかくぼけて見え、半透明の分身と四角い破片がまだ浮いている。\n[MAIN EVENT]\n主人公が両手を胸の前に引き寄せ、手のひらを下に向けて、ゆっくりと下へ押し下げる。押し下げるにつれて、まわりの分身と四角い破片と光が渦を巻きながら主人公の胸の中心へ吸い込まれていき、胸の前で白い光とガラスの破片の渦が小さく固く集まる。カメラは主人公の顔へ向かってゆっくり寄っていく。\n[END]\n胸の前で両手を押し下げて止まり、まっすぐ前を見据える主人公の顔と胸。胸の前で光の渦が小さく光っている。\n\n[Shot 6｜11.00~15.00秒]\n[START]\n正面のやや低い位置から、主人公の全身を写した画。主人公のまわりに、足もとと背後の照明のパネルが見えている。主人公は少し身を低く構えている。\n[MAIN EVENT]\n開始直後、主人公が前へ一歩強く踏み出して止まり、胸を張って、両腕を体の横から斜め下へ大きく開き、手のひらを外へ向け、あごを上げてカメラを見据える、ランウェイの先端で決めるようなポーズ。踏み出しの勢いで服の裾が大きく流れ、静かに落ち着く。両腕が開ききったその瞬間、胸の光の渦がはじけ、シアンとマゼンタの太い光の帯が主人公の体から放射状に走ると同時に、空間じゅうの照明のパネルが、足もとも、背後も、頭上も、遠くのものまで一斉に外れ、何千枚もの光る四角い破片になって、主人公を中心に外へ猛烈な勢いで吹き飛ぶ。破片の一部はカメラに向かってまっすぐ飛んできて、画面の手前をかすめて追い越していく。同じ瞬間、カメラは飛び散る破片と一緒に、一気に後ろへ大きく引いていく。シアンとマゼンタの光はすぐに消える。パネルがすべて吹き飛んだあとには、壁も床も格子もない、果てのない真っ白な光の空間だけが残る。カメラが引ききると、その真っ白な光の空間の中央に、両腕を開いたままの主人公がひとり小さく立ち、足もとにだけかすかな影が落ちている。最後の破片が遠くへ消えて、すべてが静かになる。主人公は動かない。\n[END]\n果てのない真っ白な光の空間の中央に、両腕を開いて決めたまま小さく立つ主人公の全身。\n\n[SOUND]\n低く重い一撃と、空気を切る鋭い音、短い電子のノイズで始まる。Shot 2 で止まった瞬間、高く引き伸ばされた音だけが残り、ほかの音が消える。Shot 3 のあいだも、その引き伸ばされた音だけが続く。Shot 4 は一歩ごとにデジタルの刻む音が鳴る。Shot 5 は低くうなる音がだんだん強くなる。Shot 6 で両腕が開いた瞬間、いちばん大きな衝撃音が鳴り、カメラが引ききったところで突然すべての音が止まり、かすかな残響だけが残る。台詞はない。\n\n[NEGATIVE]\n音楽なし、声なし。文字なし、ロゴなし。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 32.0,
+      "fps": 24,
+      "resolution": "1080p",
+      "aspect_ratio": "4:3",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-4dd7c3fb/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 五组时装姿势与光影残像（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《五组时装姿势与光影残像（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/975ec72c-d972-4310-89cf-a5ae9ad23bf2.mp4",
+    "source": {
+      "url": "https://x.com/ai_lifehack55/status/2129527055629140150",
+      "author": "@ai_lifehack55",
+      "author_url": "https://x.com/ai_lifehack55",
+      "platform": "X",
+      "published_at": "2026-12-06"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@ai_lifehack55",
+      "license_url": null
+    },
+    "added_at": "2026-12-07",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。作者说明前半段为 WAN3.0，后半段为 MAGI-2，两段使用同一提示词。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。作者说明前半段为 WAN3.0，后半段为 MAGI-2，两段使用同一提示词。"
+    }
+  },
+  {
+    "id": "cms-74f16f7c",
+    "status": "published",
+    "title": {
+      "en": "夏祭神乐殿的狐面剑士",
+      "zh-CN": "夏祭神乐殿的狐面剑士"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@ai_lifehack55): 夏祭神乐殿的狐面剑士.",
+      "zh-CN": "社区 MAGI-2 视频案例（@ai_lifehack55）：夏祭神乐殿的狐面剑士。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "[DECLARATION]\nPHOTOREAL CINEMATIC JAPANESE FOLK ACTION。総尺30秒、アスペクト比1:1。山あいの大きな夏祭りの夜、普通の若い女性が止まった世界で黒い面の舞手に襲われ、屋台通り、石段、回廊、屋根を逃げ抜けて神楽殿の奥で狐の面をつけ、刀を持つ剣士に変わり、神楽舞台で舞手と戦ってとどめを刺し、止まっていた祭りが動き出すまでの実写の短編。25のカットをハードカットでつなぐ。引きの広角を多く使い、人物を画面いっぱいに詰めず、場所の広さと二人の位置関係が分かる画で組み立てる。主人公が場所を移る瞬間は、高い斜め上から見下ろす動かない引きのカメラの中を、主人公が一瞬で駆け抜けて、通り道の物が一直線に噴き上がる跡だけが残る。速く動く瞬間は激しいモーションブラーで一瞬に過ぎ、駆け抜けた跡に突風が巻き起こる。速さは真横からは見せない。ゆっくりになるのは、最初の風の刃が主人公の脇を抜ける一瞬、足踏みの直前の一瞬、とどめの刀が黒い面に届く直前の一瞬の3か所だけ。26.00秒から最後までは切らずに一つの後退と上昇のカメラでつなぎ、最後の約2秒は夜空いっぱいに開き続ける花火の余韻にする。\n\n[REFERENCE]\nimage1 は変わる前の主人公のキャラクターシート。顔・肩までの黒髪・体型・衣装（濃紺の羽織、生成りの上衣、朱と濃紺の帯、濃紺のワイドパンツ）・白い編み上げのブーツは、正面・真横・後ろ・顔のどの向きも、このシートに描かれているとおり。image2 は変わった後の主人公のキャラクターシートで、image1 と同じひとり。白い狐の面、肩を出した白い上衣、離れた白い袖、黒い腕カバー、黒と朱の帯、背中の朱の大きな結び、重ねた垂れ布、黒のワイドパンツ、白いブーツは、このシートに描かれているとおり。image3 は舞手のキャラクターシート。黒い漆の卵形の面、黒い頭巾、紫の雲の柄の大きな袖、紫の帯、黒の袴、黒い鉄扇は、このシートに描かれているとおり。面の下の顔は見えない。image4 は、この祭りの神楽殿の前の参道を正面から撮った写真で、この作品の見本。社殿と鳥居の形、屋台の造りと色、提灯と裸電球の暖かい灯り、黒く沈む杉の森と山、夜の空気の色は、この写真のとおり。それぞれのカットは、この写真を写すのではなく、新しいカメラの位置と構図で撮った画にする。\n\n[CONDITION]\n山あいの古い神社の、大きな夏祭りの夜。長い提灯の参道に屋台が密に並び、人波が絶えず流れ、湯気、暖簾、紙飾り、うちわが動き、夜空に花火が上がる。主人公は祭りを楽しむ普通の二十歳の女性で、戦う構えも特別な気配もない。ある瞬間、祭りの時間が止まり、止まった世界で動けるのは主人公と黒い面の舞手、攻撃、そして攻撃や駆け抜けた風が直接当たった物だけになり、当たった物も一時だけ舞って止まる。止まった世界の中では、主人公の体は本人にも分からないほど速く動き、逃げる主人公は場所から場所へ一瞬で駆け抜ける。それでも主人公は恐怖と焦りの中にいて、止まるときは滑り、手をつき、体勢を乱す。両手は逃げることと面を取ることだけに使い、刀は持っていない。舞手は神楽殿の奥から、屋台通り、石段、回廊、屋根、神楽殿の中へと、主人公と同じ道筋を途切れずに追ってくる。狐の面が顔に完全にはまった次の瞬間、主人公は狐の面の装束の剣士に変わり、黒と朱の柄、金の鍔、朱みを帯びた刀身の日本刀を右手に持ち、最後までその刀で戦う。変わった後の主人公は、円を描く足運び、低い踏みこみ、体の反転と回転で舞うように斬る神楽の剣士。舞手は逆向きに回る舞で、鉄扇と長い袖で打ちこむ。主人公の側の光と火花は朱と白金、舞手の側は墨色の煙、濃い紫、鈍い金。舞手は一時は主人公を押しこむが、主人公の神楽舞台での一度の足踏みで力関係が逆転し、とどめの一太刀で舞手は面から崩れて消える。そのあと、止まっていた祭りが動き出し、夜空に大きな花火がいくつも続けて開いて、祭りの全景を照らす。実際にカメラで撮った夜の映像で、色は自然、明るいのは提灯と裸電球の暖かい橙色の灯りの周り、森と山は黒く沈む。\n\n[SHOT FLOW]\n[Shot 1｜0.00~1.20秒]\n[START]\n谷の上空のずっと高い所から、真上に近い角度で見下ろす超俯瞰。黒い山と森に囲まれた谷の真ん中を、提灯の参道と屋台の列が細い光の帯になって通り、その先に神社と山の石段の灯りが続く。花火はカメラより下で開く。\n[MAIN EVENT]\nカメラが高い空をゆっくり前へ進み、光の帯の真上へ向きを合わせる。花火の光が森の上に広がる。\n[END]\n谷の真ん中を通る祭りの光の帯。\n\n[Shot 2｜1.20~2.20秒]\n[START]\n同じ高い空から、参道の真上。\n[MAIN EVENT]\nカメラが参道へ向かって一気に急降下し、屋台の屋根、のぼり、提灯の列、人波がみるみる大きくなる。そのまま前へ鋭く加速し、手前の大きな吊り提灯の脇をすれすれに抜ける。\n[END]\n提灯の脇を抜けた先の、人で埋まった参道。\n\n[Shot 3｜2.20~3.40秒]\n[START]\n参道の人混みを、目の高さより少し上から広角で見通す画。両側の屋台と奥の神楽殿まで入る。主人公は画面の中央の人混みの中にいて、全身が画面の高さの約3分の1。\n[MAIN EVENT]\nカメラは屋台の列、人波、湯気、提灯、暖簾を斜めに横切りながら主人公へ寄り、全身から上半身へ自然に近づく。\n[END]\nにぎわう祭りの中の主人公の上半身、まわりに人波と提灯。\n\n[Shot 4｜3.40~4.20秒]\n[START]\n主人公の上半身、画面の中央。\n[MAIN EVENT]\n主人公が違和感に振り向いた瞬間、人々、湯気、炎、紙飾り、提灯、花火の火花、祭りの音が、最も華やかに動いていた形のまま一斉に止まる。灯りの色は鮮やかなまま。カメラが主人公の周りを短く回りこみながら少し引き、奥の神楽舞台の上に舞手がすでに立っているのが見える。\n[END]\n止まった人混みの中の主人公の腰から上、画面の奥の舞台に小さく舞手。\n\n[Shot 5｜4.20~5.40秒]\n[START]\n主人公の斜め前、腰の高さから撮る膝上の画。主人公は画面の左寄り、舞手は画面の右奥の止まった人混みの向こうに小さく見える。\n[MAIN EVENT]\n舞手が閉じた鉄扇を鋭く振る。扇の軌道から、空気をゆがませる三日月形の風の刃（かまいたち）が墨色の煙と鈍い金の火の粉を引いて、画面の右奥から一直線に主人公へ飛んでくる。主人公は見切れず、体が反射的に傾く。風の刃が頬と髪と衣のすぐ脇を抜ける一瞬だけ、とてもゆっくりになり、抜けた直後に速さが鋭く戻る。主人公の背後の布と紙飾りが一斉に裂け、灯りを受けた布片が大きく広がる。\n[END]\nよろめく主人公と、宙に広がる布片。\n\n[Shot 6｜5.40~6.40秒]\n[START]\n屋台通りを、高い斜め上から見下ろす、動かないカメラの引き。左右に屋台の列が奥まで続き、止まった人々が立つ。画面の手前の右に、小さな主人公。\n[MAIN EVENT]\n主人公が一瞬で屋台通りを画面の左奥へ斜めに駆け抜け、姿が見えなくなる。駆け抜けた跡の石畳から、砂ぼこりと紙飾りと暖簾の切れ端が一直線に高く噴き上がって、通りに沿って奥まで続く一本の筋になる。止まった人々は動かない。\n[END]\n主人公の姿はすでに奥へ消え、屋台通りを斜めに貫く砂ぼこりと紙飾りの筋。\n\n[Shot 7｜6.40~7.40秒]\n[START]\n屋台通りの出口を、斜め前の低い位置から撮る、主人公の全身が入る画。\n[MAIN EVENT]\n画面の奥から主人公が猛烈な速さで駆け込んでくる。その正面へ舞手の扇の風が届き、屋台飾りと紙の旗が横へ一斉になぎ倒されて道をふさぐ。主人公はブーツの底で石畳を長く滑り、砂ぼこり、紙片、小石を扇形に大きく跳ね上げ、片手を地面について横へ向きを変える。\n[END]\n片手を地面について、横へ向きを変えた主人公。\n\n[Shot 8｜7.40~8.40秒]\n[START]\n長い石段を、石段の下の高い斜め横から見上げる、動かないカメラの引き。石段の上まで入り、石段の下に小さな主人公。\n[MAIN EVENT]\n主人公が一瞬で石段を駆け上がり、画面の上の外へ消える。駆け抜けた跡の石段から、砂ぼこりと落ち葉が一直線に噴き上がって、石段に沿って上まで続く一本の筋になり、両側の止まった灯籠の灯りが揺れる。\n[END]\n主人公の姿はすでに画面の外。石段に沿って上まで続く砂ぼこりと落ち葉の筋。\n\n[Shot 9｜8.40~9.40秒]\n[START]\n神社の回廊を、高い斜め上から見下ろす、動かないカメラの引き。磨かれた板の床と柱の列が画面の奥へ続き、止まった提灯が並ぶ。\n[MAIN EVENT]\n画面の奥から、主人公が猛烈な速さで斜めに駆け込んできて、みるみる大きくなる。主人公はブーツの底で板の床を長く滑り、滑った跡の床に、提灯の灯りを映す光の筋が長く引かれる。主人公は体勢を崩し、柱に手をついて止まる。\n[END]\n柱に手をついて止まった主人公の全身と、その後ろの床に長く引かれた光る筋。\n\n[Shot 10｜9.40~10.40秒]\n[START]\n回廊の低い屋根を、斜め上から見下ろす引き。屋根の上に主人公、隣の屋根の縁に舞手。二人とも全身が入る。\n[MAIN EVENT]\n舞手が開いた鉄扇を振り下ろし、主人公の前方の瓦を砕いて道を断つ。瓦と木片が鋭く弾ける。主人公はすぐに屋根の縁から、真下の神楽殿の裏の開口部へ飛び降りる。\n[END]\n屋根の縁から飛び降りる主人公と、砕けた瓦。\n\n[Shot 11｜10.40~11.40秒]\n[START]\n殿の中を、斜め前の高い位置から広く見下ろす画。奥の壁の前に白い覆い布をかけた奉納棚、左右の柱と壁、手前の開口部が一つの画に入り、主人公の全身は画面の高さの約3分の1。\n[MAIN EVENT]\n主人公が床に不安定に着地してよろめき、前へ逃げようとして奉納棚に阻まれ、横は柱と壁にふさがれる。手前の開口部から舞手が入ってくる。\n[END]\n奉納棚の前の主人公と、開口部の舞手。\n\n[Shot 12｜11.40~12.40秒]\n[START]\n奉納棚を斜め横から見る画。棚にかけた神事の白い覆い布と、その前の主人公の腰から上。\n[MAIN EVENT]\n舞手が鉄扇を振り、棚の覆い布を切り裂く。布が大きく開き、灯りを受けた布片と白金の細かな光が一瞬広がり、棚の上に白い狐の面が現れる。主人公は反射的に面へ手を伸ばす。\n[END]\n狐の面へ伸びる主人公の手。\n\n[Shot 13｜12.40~14.00秒]\n[START]\n狐の面をつかむ主人公を正面から撮る膝上の画。\n[MAIN EVENT]\n主人公が面をつかみ、手を止めずに顔へ運ぶ。舞手は待たず、鉄扇を開きながら距離を詰める。面が顔に完全にはまった瞬間、朱と白金の強い光、狐の輪郭を一瞬思わせる流れる線、巻き上がる布片と紙飾りが一気に最大まで立ち上がり、主人公は狐の面の装束で刀を持った剣士の姿に変わる。光が収まる動きの中で、主人公が舞手へ向き直る。\n[END]\n狐の面で刀を持ち、舞手へ向き直った主人公。\n\n[Shot 14｜14.00~15.20秒]\n[START]\n二人を斜め前から見る全身の画。主人公は画面の左、舞手は画面の右。\n[MAIN EVENT]\n迫ってきた舞手が開いた鉄扇で主人公へ打ちこむ。主人公は刀を扇の軌道へ滑りこませて初めて受け止め、接点から朱と白金の火花が強く弾ける。火花は二人の姿勢と刀と扇を隠さない。主人公は刀の角度と体のひねりで扇を横へ受け流す。\n[END]\n扇を受け流した主人公。\n\n[Shot 15｜15.20~16.40秒]\n[START]\n神楽殿から神楽舞台を、高い斜め上から見下ろす、動かないカメラの引き。舞台の木の床、朱の欄干、奥の止まった屋台と人波が入る。舞台の左寄りに舞手、右手前の殿の中に主人公。\n[MAIN EVENT]\n主人公が一歩も動かないまま、一瞬でその場から姿がなくなる。立っていた所の床板から木くずが爆ぜる。次の瞬間、主人公は舞手のすぐ懐に低く現れ、朱と白金の刀の軌跡が舞手の前を走る。舞手は長い袖を振り抜いて後ろへ跳び、二人は舞台の真ん中で向き合う。\n[END]\n神楽舞台の真ん中で向き合う二人の全身。\n\n[Shot 16｜16.40~17.40秒]\n[START]\n舞台の真上からの俯瞰。舞台の床全体が画面に入り、二人は小さく見える。\n[MAIN EVENT]\n主人公は円を描く神楽の足運び、舞手は逆向きに回る舞で舞台を動き、朱と白金の円弧と、墨色と紫の逆向きの円弧が床の上に描かれる。\n[END]\n逆向きの二つの円弧の上の二人。\n\n[Shot 17｜17.40~18.40秒]\n[START]\nわずかに水平を傾けた中くらいの画。二人の膝上。\n[MAIN EVENT]\n舞手が逆向きの回転を強め、鉄扇と長い袖を違う角度から次々に振りこみ、主人公の刀の軌道を断ち切る。墨色、紫、金の煙の筋が画面を斜めに横切り、主人公は押しこまれて後ろへ下がる。\n[END]\n押しこまれる主人公。\n\n[Shot 18｜18.40~19.40秒]\n[START]\n舞台を斜め上から見る広角。舞台と奥の止まった祭りが入る。\n[MAIN EVENT]\n舞手の長い袖が主人公の軸足を払い、墨色と紫の衝撃が主人公を押す。主人公は舞台の床を低く滑り、片ひざに近い低い姿勢まで崩れる。舞手は袖と鉄扇を広げて迫る。\n[END]\n舞台で低く崩れた主人公と、迫る舞手。\n\n[Shot 19｜19.40~20.40秒]\n[START]\n神楽舞台の木の床板の上の、主人公の白いブーツの大寄り。\n[MAIN EVENT]\n主人公の足に力が集まり、床板がわずかに沈む。舞手の袖が画面の端から迫った一瞬だけ、とてもゆっくりになり、次の瞬間、速さが鋭く戻って、主人公が床板を強く踏みこむ。\n[END]\n床板を踏みこんだブーツ。\n\n[Shot 20｜20.40~21.60秒]\n[START]\n床すれすれの低い広角。舞台全体と二人の全身が入る。\n[MAIN EVENT]\n主人公が踏み鳴らした点から、朱と白金の光の紋様が床一面へ速く広がり、舞台の柱、提灯、布、紙飾りへ一斉に走って揺らす。舞手の袖と墨色の煙が外へはじき飛ばされる。主人公の背後に、白金の光だけでできた巨大な白狐の平たい影が一瞬立ち上がって消える。\n[END]\n立ち上がった主人公と、はじき飛ばされた舞手。\n\n[Shot 21｜21.60~22.80秒]\n[START]\n舞台を斜め下から見上げる引き。舞台の上の夜空と神楽殿の屋根が入る。\n[MAIN EVENT]\n主人公が床を蹴って高く跳び上がり、宙で刀を大きく振りかぶる。真下の舞手が鉄扇を開いて見上げる。朱と白金の軌跡が宙に弧を描く。\n[END]\n宙で刀を振りかぶった主人公と、真下の舞手。\n\n[Shot 22｜22.80~23.80秒]\n[START]\n狐の面と黒い面の大寄り。二つの面が画面の左右から間近に向き合う。\n[MAIN EVENT]\n主人公が舞手の正面に降り立ち、狐の面と黒い漆の面が間近でにらみ合う。舞手の鉄扇と主人公の刀が二人のあいだで交差し、火の粉が散る。\n[END]\n間近でにらみ合う狐の面と黒い面。\n\n[Shot 23｜23.80~25.00秒]\n[START]\n舞台の二人を斜め前から見る、全身が入る画。\n[MAIN EVENT]\n主人公が扇の外側へ刀を滑らせ、黒い面へまっすぐ斬りこむ。刀が黒い面に届く直前の一瞬だけ、とてもゆっくりになり、主人公の姿勢、刀の刃筋、黒い漆の面がはっきり見える。次の瞬間、速さが鋭く戻り、刀が面に確かに届いて、上から下へ縦一本の朱と白金の巨大な斬撃の光が走り、その後ろに尾が何本もある白狐の光の影が一瞬広がる。\n[END]\n斬り抜けた主人公と、縦一本の斬撃の光。\n\n[Shot 24｜25.00~26.00秒]\n[START]\n黒い面の寄り。\n[MAIN EVENT]\n刀が通った線に沿って黒い面に紫のひびが走り、首、長い袖、衣全体へ続けて広がる。舞手は爆発せず、黒と紫と金の紙片、漆の欠片、光の粒へ崩れて消えていく。\n[END]\n崩れて消えていく舞手。\n\n[Shot 25｜26.00~30.00秒]\n[START]\n神楽舞台の上の主人公を正面から撮る、全身が入る画。崩れた欠片が主人公の周りを流れていく。\n[MAIN EVENT]\n主人公が刀を振り抜いた姿勢から片手を高く上げて決め、刀を自然に収める。切らない一つのカメラで、なめらかに後ろへ下がりながら高く上がっていく。主人公の近くの提灯の炎、暖簾、紙飾り、湯気が動き出し、周りの群衆が止まる前の祭りの動きを再開すると同時に、夜空に花火が上がり始める。カメラが上がるにつれて画面の上半分に夜空が広がり、大きな花火がいくつも続けて開いて、祭りの全景と主人公を照らし続ける。\n[END]\n高い位置から見る、夜空の上半分を埋めて開き続ける大きな花火と、その光に照らされた神楽殿、屋台、人波、提灯、小さな主人公。\n\n[SOUND]\n0〜3.4秒は群衆、屋台、布、花火の豊かな祭りの環境音、世界が止まると同時に急に消える。以後は止まった祭りの静けさの中で、鉄扇、鋭い風圧、布が裂ける音、駆け抜ける突風、靴底が石畳と床を滑る音、砂ぼこりと紙飾りが噴き上がる音、瓦、着地、覆い布、覚醒の瞬間の音、刀と鉄扇の金属の接触音、木の床板、火花の音を短くはっきり置く。足踏みは床板を強く打つ音と一瞬の低い衝撃音。とどめは黒い面に届く鋭い斬撃音、面のひびの音、紙片と漆の欠片の崩れる音。26.0秒からは近くの炎、布、湯気の音と群衆のざわめきが戻り、続いて花火の打ち上げと破裂の音が何度も重なって、歓声とともに最後まで続く。台詞なし、ナレーションなし。\n\n[NEGATIVE]\nBGM や音楽、祭り囃子、楽器の音、歌を足さない。文字なし、字幕なし、ロゴなし。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "1:1",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-74f16f7c/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 夏祭神乐殿的狐面剑士 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《夏祭神乐殿的狐面剑士》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/7c3b8071-01c4-4b90-9a7c-62dcdbcdc608.mp4",
+    "source": {
+      "url": "https://x.com/ai_lifehack55/status/2129055603310125203",
+      "author": "@ai_lifehack55",
+      "author_url": "https://x.com/ai_lifehack55",
+      "platform": "X",
+      "published_at": "2026-12-05"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@ai_lifehack55",
+      "license_url": null
+    },
+    "added_at": "2026-12-07",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。提示词来自作者回复 https://x.com/ai_lifehack55/status/2129055610348151228",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。提示词来自作者回复 https://x.com/ai_lifehack55/status/2129055610348151228"
+    }
+  },
+  {
+    "id": "cms-6909aebb",
+    "status": "published",
+    "title": {
+      "en": "丝路十一城的羊毛毡定格动画",
+      "zh-CN": "丝路十一城的羊毛毡定格动画"
+    },
+    "summary": {
+      "en": "Create “Felt Silk Road”: a 30-second, 24fps, 1080p Three.js stop-motion animation in a handcrafted needle-felt and wool miniature…",
+      "zh-CN": "社区 MAGI-2 视频案例（@doctorwasif）：丝路十一城的羊毛毡定格动画。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Create “Felt Silk Road”: a 30-second, 24fps, 1080p Three.js stop-motion animation in a handcrafted needle-felt and wool miniature aesthetic.\n\nCaravan: Five Bactrian camels carrying silk, carpets, porcelain and spices, led by a robed merchant with a small dog. Add swinging bells, tassels and footprints.\n\nJourney: Travel east to west through these 11 stops in this exact order, showing every landmark:\n\n1. Xi'an — Big Wild Goose Pagoda, Bell Tower, Terracotta Warriors.\n2. Lanzhou — Yellow River waterwheels, Iron Bridge.\n3. Dunhuang — Mogao Caves, Crescent Lake, Mingsha Dunes.\n4. Turpan — Flaming Mountains, grape trellises, Jiaohe ruins.\n5. Kashgar — Id Kah Mosque, bazaar, livestock market.\n6. Samarkand — Registan, Gur-e-Amir, blue domes.\n7. Bukhara — Kalyan Minaret, Ark, Lyabi-Hauz.\n8. Merv — ancient walls, Kyz Kala.\n9. Tehran — Golestan Palace, Grand Bazaar, Azadi Tower.\n10. Tabriz — Grand Bazaar, Blue Mosque, carpet weavers.\n11. Istanbul — Hagia Sophia, Galata Tower, Grand Bazaar, Bosphorus.\n\nAnimation: Fast, seamless camera tracking; ~2.5 seconds per stop. Landscapes magically felt into existence with wool, stitching and 3D growth. Add numbered city banners, landmark labels, wooden signs, Silk Road markets, oases and a brief desert-night transition.\n\nLook: Fuzzy fibers, yarn stitching, earthy ochre, indigo and turquoise, high-angle tilt-shift miniature photography, stop-motion characters at 12 poses/sec.\n\nAudio: Attached music, trimmed to 30 seconds with a 2-second fade. Add camel footsteps, bells, horns, woolly transition sounds, wind, bazaar ambience, oud and Istanbul seagulls. Target -16 LUFS.\n\nDeliver: 1080p MP4 and a shareable webpage with a compressed 720p video and clickable timestamped 11-stop itinerary.\n\nWORKFLOW: Generate a close-up caravan preview still FIRST. Wait for my approval before rendering the full film.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 29.3,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-6909aebb/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 丝路十一城的羊毛毡定格动画 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《丝路十一城的羊毛毡定格动画》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/5e97464f-ba3b-4bc0-a5aa-17d6d20eda69.mp4",
+    "source": {
+      "url": "https://x.com/doctorwasif/status/2129471769249743234",
+      "author": "@doctorwasif",
+      "author_url": "https://x.com/doctorwasif",
+      "platform": "X",
+      "published_at": "2026-12-06"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@doctorwasif",
+      "license_url": null
+    },
+    "added_at": "2026-12-07",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。"
+    }
   }
 ]

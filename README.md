@@ -38,7 +38,7 @@
 
 ## 🏷️ Browse by category
 
-[All (171)](#all-cases) · [Dialogue & Lip-Sync (18)](#category-dialogue-lip-sync) · [Multi-Shot Storytelling (22)](#category-multi-shot-storytelling) · [Omni-Reference Consistency (25)](#category-omni-reference) · [Product & Commercials (89)](#category-product-commercials) · [SFX, Music & Ambience (6)](#category-sfx-ambience) · [Cinematic & Animation (11)](#category-cinematic-animation)
+[All (175)](#all-cases) · [Dialogue & Lip-Sync (18)](#category-dialogue-lip-sync) · [Multi-Shot Storytelling (24)](#category-multi-shot-storytelling) · [Omni-Reference Consistency (26)](#category-omni-reference) · [Product & Commercials (90)](#category-product-commercials) · [SFX, Music & Ambience (6)](#category-sfx-ambience) · [Cinematic & Animation (11)](#category-cinematic-animation)
 
 <a id="contents"></a>
 
@@ -128,11 +128,11 @@ SAMPLES=my_samples.json bash scripts/run_demo.sh
 
 | **Metric** | **Count** |
 | --- | --- |
-| 🎬 Total cases | **171** |
+| 🎬 Total cases | **175** |
 | ⭐ Featured cases | **6** |
-| 🔄 Last updated | **2026-12-08 UTC 02:23:49** |
+| 🔄 Last updated | **2026-12-08 UTC 15:44:16** |
 
-<!-- cms-stats 178 2026-12-08T02:23:49Z -->
+<!-- cms-stats 182 2026-12-08T15:44:16Z -->
 
 <a id="featured"></a>
 
@@ -2057,9 +2057,153 @@ STORY: Maya keeps dodging Pip's pointy cuddles, until an unreachable sweater itc
 
 ### Multi-Shot Storytelling
 
+<a id="case-cms-e90b9fb5"></a>
+
+#### 19. 王女夺回王座（模型对照）
+
+**Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
+
+Community MAGI-2 video case (@ai_lifehack55): 王女夺回王座（模型对照）.
+
+<a href="https://awesome.raphael.app/materials/9834eabb-0ff4-4499-b410-1e9c52ea7677.mp4"><img src="assets/examples/cms-e90b9fb5/preview.jpg" alt="Preview still frame from 王女夺回王座（模型对照） MAGI-2 clip" width="640" /></a>
+
+▶ **[Watch audio-enabled MP4](https://awesome.raphael.app/materials/9834eabb-0ff4-4499-b410-1e9c52ea7677.mp4)**
+
+<details><summary><strong>Full Structured Prompt (5600 chars)</strong></summary>
+
+```text
+[DECLARATION]
+PHOTOREAL CINEMATIC ACTION。総尺20秒、アスペクト比1:1。奪われた王城へひとりで戻った王女が、正門と兵の列を突破し、玉座の間で将軍と剣を交えて打ち負かす実写の短編。23の短いカットを、戦太鼓の拍に合わせたハードカットでたたみかける。1つのカットに1つの動作。極端な寄り（瞳、鍔、足もと）と、長い距離を見通す引きを交互に重ねる。この作品の見どころは速さの落差で、目に追えない速さ、すべてが止まる瞬間、ひとつだけがとてもゆっくり動く瞬間が、何度も入れ替わる。速く動く瞬間は激しいモーションブラーで一瞬に過ぎる。剣が振られると、刃の通った跡に光の弧が一瞬だけ残る。王女は、正門から玉座の間まで、いつも城の奥へ向かって進む。
+
+[REFERENCE]
+image1 は、この作品の2人を並べたキャラクターシート。王女は、区画 01・02・04 に写っている人物で、顔、髪、体つき、衣装（深紅のサーコートと胸の中央の王冠の紋章、白い衣服とブーツ、銀の肩当てと籠手）、銀の片手剣は、この画像のとおり。将軍は、区画 03・05・06 に写っている人物で、顔、体つき、黒い鎧と胸の金の獅子の紋章、黒いマント、幅の広い両手剣は、この画像のとおり。区画 06 は、将軍が降伏するときの姿。シートの白い背景、区切りの線、題字、見出しの文字は、この作品の世界にはない。
+
+[CONDITION]
+将軍に奪われた古い石の王城。城の外には雲ひとつない昼の光の広い草原が広がり、その中を一本の石畳の道がまっすぐ城の正門まで続いている。道の両側には、将軍の黒い獅子の旗が等間隔に立ち並んでいる。門の内側の広場には、兜で顔の見えない兵たちが、槍と盾を構えて列をなしている。城のいちばん奥の玉座の間は、高い窓から冷たい青い光の筋が差し込む暗い広間で、両側に背の高い燭台の炎が並んで灯っている。将軍は黒い玉座に深く座って待っている。王女はひとりだけで、この作品に王女の姿は一度にひとつしか現れない。将軍は王女より頭ひとつ背が高く、肩も厚い。王女の剣の光の弧は深紅と白の細い三日月、将軍の剣の軌跡は鋼色の幅の広い楔の形。刃がぶつかるたびに金色の火花が散る。
+
+[SHOT FLOW]
+[Shot 1｜0.00~0.60秒｜03]
+[START]
+暗い玉座の間。黒い玉座に座る将軍を、斜め下の横から見上げた引きの画。冷たい青い光の筋が斜めに差し込んでいる。
+[MAIN EVENT]
+将軍は両手剣を床に立てて柄に両手を重ねており、その指が柄をゆっくり握り直す。
+[END]
+玉座に座る将軍の全身を斜め下から。
+
+[Shot 2｜0.60~1.20秒｜05]
+[START]
+将軍の顔を斜め横から写した寄り。顔はうつむいている。
+[MAIN EVENT]
+将軍が顔を上げ、こちらへ鋭く目を向ける。
+[END]
+斜め横からこちらを見据える将軍の顔。
+
+[Shot 3｜1.20~1.80秒｜03]
+[START]
+将軍の胸を斜めから写した寄り。黒い胸甲の中央に金の獅子の紋章。
+[MAIN EVENT]
+青い光が胸甲を横切り、獅子の紋章が鈍く光る。
+[END]
+斜めから見た金の獅子の紋章。
+
+[Shot 4｜1.80~2.30秒｜04]
+[START]
+王女の目元だけの極端な寄り。
+[MAIN EVENT]
+王女の目が静かに開き、前を見据える。
+[END]
+鋭い王女の瞳。
+
+[Shot 5｜2.30~2.80秒｜01]
+[START]
+王女の剣の金の鍔と、柄を握る手の寄り。
+[MAIN EVENT]
+手が柄を強く握り直す。
+[END]
+握られた柄と鍔。
+
+[Shot 6｜2.80~3.80秒｜01]
+[START]
+草原の中の石畳の道の上。カメラは道の上の、王女の正面の少し離れた位置にある。王女はカメラのほうを向いて立っている。画面の奥には、王女の背後に広がる草原と空と、遠くへ延びていく道だけが見える。
+[MAIN EVENT]
+王女が剣を一気に抜き放ち、刃の通った跡に白い光の弧が一瞬残る。そのまま剣を低く後ろへ引き、深く身を沈めて、動かずに溜める。
+[END]
+カメラのほうを向いて、低く身を沈めて止まっている王女の全身。
+
+[Shot 7｜3.80~4.80秒｜01]
+[START]
+斜め上の高い位置から、王女の背中越しに道の先を見た引きの画。手前に低く身を沈めた王女の背中。草原の中の一本の石畳の道が、奥へすぼまりながらずっと遠くまで続き、その突き当たりに城の閉じた正門が小さく見える。道の両側に将軍の黒い旗が並んでいる。
+[MAIN EVENT]
+王女が飛び出した瞬間、王女のいた場所に白い水蒸気の輪が円錐の形に一気に広がり、その場に残って薄れていく。王女の姿はモーションブラーの中で、もう道の奥に小さくなっている。道の両側の黒い旗が、手前から奥へ順に、外側へ激しく吹き倒されていく。
+[END]
+手前のスタート地点には誰もいない。薄れる水蒸気の輪と、奥へ向かって順に倒れていく旗の列の先、道の奥に、走っていく王女の背中が小さく見える。
+
+[Shot 8｜4.80~5.60秒｜01]
+[START]
+城の正門の前の地面すれすれの低い位置から、正門を斜め横に見上げ
+
+... [truncated in root README; open standalone case page for full prompt]
+```
+
+[Read complete 5600-char prompt →](cases/cms-e90b9fb5/README.md)
+
+</details>
+
+| Parameter | Value |
+| --- | --- |
+| Model | MAGI-2 (flagship) |
+| Task type | t2v |
+| Duration / FPS | 41.2s · 24 fps |
+| Resolution / Ratio | 1080p · 1:1 |
+| Audio mode | mixed (audio=True) |
+
+[Original source](https://x.com/ai_lifehack55/status/2129881680190255293) · Creator: [@ai_lifehack55](https://x.com/ai_lifehack55) · 2026-12-07
+
+> 模型归属为作者自述，未经独立核实。X 原视频为 MAGI-2 与 Seedance 2.5 Flash 的成片对照。
+
+[Case page](cases/cms-e90b9fb5/README.md) · **[Generate similar on Raphael →](https://raphael.app/ai-video-generator?utm_source=github&utm_medium=repository&utm_campaign=magi_2_launch&utm_content=case_cms-e90b9fb5&utm_term=en)**
+
+---
+
+<a id="case-cms-216c8c67"></a>
+
+#### 20. 曼哈顿雨夜的外卖骑手（模型对照）
+
+**Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
+
+Night in Manhattan, heavy rain. A delivery cyclist in a yellow rain jacket speeds down a wet street past a corner bodega with a gl…
+
+<a href="https://awesome.raphael.app/materials/036877ad-5c21-42b9-8fb3-971a9d3692a9.mp4"><img src="assets/examples/cms-216c8c67/preview.jpg" alt="Preview still frame from 曼哈顿雨夜的外卖骑手（模型对照） MAGI-2 clip" width="640" /></a>
+
+▶ **[Watch audio-enabled MP4](https://awesome.raphael.app/materials/036877ad-5c21-42b9-8fb3-971a9d3692a9.mp4)**
+
+<details><summary><strong>Full Structured Prompt (560 chars)</strong></summary>
+
+```text
+Night in Manhattan, heavy rain. A delivery cyclist in a yellow rain jacket speeds down a wet street past a corner bodega with a glowing neon OPEN sign, yellow taxis and steam rising from a street grate. A taxi splashes through a puddle, spraying water droplets toward the camera. The cyclist swerves, a coffee cup flies out of his hand and bursts into drops. Sparks fly from a flickering neon sign above. Fast handheld tracking shot, camera backs up as he rides, reflections of red and blue lights on the wet asphalt. Cinematic, sharp focus, realistic physics.
+```
+
+</details>
+
+| Parameter | Value |
+| --- | --- |
+| Model | MAGI-2 (flagship) |
+| Task type | t2v |
+| Duration / FPS | 8.1s · 25 fps |
+| Resolution / Ratio | 1080p · 3:4 |
+| Audio mode | sfx (audio=True) |
+
+[Original source](https://x.com/nicravesh/status/2128136251278508179) · Creator: [@nicravesh](https://x.com/nicravesh) · 2026-12-02
+
+> MAGI-2 与 Seedance 2.5 的归属均为作者自述，未经独立核实。保留 X 原帖发布的完整对照视频。完整提示词来自同一作者的关联回复 https://x.com/nicravesh/status/2128136518598287496
+
+[Case page](cases/cms-216c8c67/README.md) · **[Generate similar on Raphael →](https://raphael.app/ai-video-generator?utm_source=github&utm_medium=repository&utm_campaign=magi_2_launch&utm_content=case_cms-216c8c67&utm_term=en)**
+
+---
+
 <a id="case-cms-e570a4c9"></a>
 
-#### 19. 会谈判的感恩节火鸡
+#### 21. 会谈判的感恩节火鸡
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2105,7 +2249,7 @@ Maintain realistic turkey anatomy, consistent human identity, coherent kitchen g
 
 <a id="case-cms-b1181354"></a>
 
-#### 20. 水下教堂的发光水母（模型对照）
+#### 22. 水下教堂的发光水母（模型对照）
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2139,7 +2283,7 @@ Deep ocean abyss, a colossal bioluminescent jellyfish drifts through the ruins o
 
 <a id="case-cms-a116b8f4"></a>
 
-#### 21. 小章鱼装饰海底圣诞树
+#### 23. 小章鱼装饰海底圣诞树
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2185,7 +2329,7 @@ Maintain the octopus's eight tentacles and consistent anatomy. Convincing underw
 
 <a id="case-cms-74f16f7c"></a>
 
-#### 22. 夏祭神乐殿的狐面剑士
+#### 24. 夏祭神乐殿的狐面剑士
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2253,7 +2397,7 @@ image1 は変わる前の主人公のキャラクターシート。顔・肩ま�
 
 <a id="case-cms-3c7f335b"></a>
 
-#### 23. 海崖上的青铜战甲变身
+#### 25. 海崖上的青铜战甲变身
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2317,7 +2461,7 @@ Outfits:
 
 <a id="case-cms-18147d8a"></a>
 
-#### 24. 冰川峡谷中的熔岩碰撞（模型对照）
+#### 26. 冰川峡谷中的熔岩碰撞（模型对照）
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2351,7 +2495,7 @@ A river of molten lava flows through a glacier canyon at night. A wall of ice sl
 
 <a id="case-cms-32a67930"></a>
 
-#### 25. 橙发少女的 360 度角色转台
+#### 27. 橙发少女的 360 度角色转台
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2395,7 +2539,7 @@ Community MAGI-2 video case (@rotejin): 橙发少女的 360 度角色转台.
 
 <a id="case-cms-c84be2d5"></a>
 
-#### 26. 玻璃蜂鸟的碎裂与重组
+#### 28. 玻璃蜂鸟的碎裂与重组
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2429,7 +2573,7 @@ A glassblower's workshop at night, warm furnace glow. A blob of molten orange gl
 
 <a id="case-cms-a15c4a6e"></a>
 
-#### 27. 黑猫贴纸卡点变装
+#### 29. 黑猫贴纸卡点变装
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2463,7 +2607,7 @@ Community MAGI-2 video case (@garrix_wong): 黑猫贴纸卡点变装.
 
 <a id="case-cms-51d06b16"></a>
 
-#### 28. 黑猫耳卡点变装
+#### 30. 黑猫耳卡点变装
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Silent` · **Status**: `Source-linked`
 
@@ -2497,7 +2641,7 @@ Community MAGI-2 video case (@DDJCXX): 黑猫耳卡点变装.
 
 <a id="case-cms-07c1a9db"></a>
 
-#### 29. 暴雨废城的机甲突袭
+#### 31. 暴雨废城的机甲突袭
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2563,7 +2707,7 @@ Community MAGI-2 video case (@sairin_hamumu): 暴雨废城的机甲突袭.
 
 <a id="case-cms-dfdf12b6"></a>
 
-#### 30. 从实验桌到 Kimi 字标
+#### 32. 从实验桌到 Kimi 字标
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2650,7 +2794,7 @@ Community MAGI-2 video case (@TATALAB_AI): 从实验桌到 Kimi 字标.
 
 <a id="case-cms-2f62ca8c"></a>
 
-#### 31. 冬日站台上的父女告别
+#### 33. 冬日站台上的父女告别
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2800,7 +2944,7 @@ No unnatural animation.
 
 <a id="case-cms-57fc941b"></a>
 
-#### 32. 小丑与机器人的表情符号短片
+#### 34. 小丑与机器人的表情符号短片
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2834,7 +2978,7 @@ No unnatural animation.
 
 <a id="case-cms-dd430d93"></a>
 
-#### 33. 从起晚到登机的一路狂奔
+#### 35. 从起晚到登机的一路狂奔
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2908,7 +3052,7 @@ NEGATIVE PROMPT: No subtitles, no on-screen text, no logos, no watermarks, no du
 
 <a id="case-cms-a1430d20"></a>
 
-#### 34. 厨房里的舒芙蕾危机
+#### 36. 厨房里的舒芙蕾危机
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2956,7 +3100,7 @@ BRUNO, the waiter. A 35-year-old Italian man: tanned olive skin, shiny round che
 
 <a id="case-cms-70a5da83"></a>
 
-#### 35. 工业竞技场的机器人拳赛
+#### 37. 工业竞技场的机器人拳赛
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -2992,7 +3136,7 @@ A premium futuristic robot boxing match inside a huge industrial arena. Two athl
 
 <a id="case-cms-414dc90a"></a>
 
-#### 36. 收市前的巷战
+#### 38. 收市前的巷战
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -3161,7 +3305,7 @@ cut14:
 
 <a id="case-cms-104c29a3"></a>
 
-#### 37. 忙碌清晨的家庭录像
+#### 39. 忙碌清晨的家庭录像
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -3231,7 +3375,7 @@ Consistency and quality: Preserve the woman's identity, clothing, dog appearance
 
 <a id="case-cms-17ddf808"></a>
 
-#### 38. 在森林里煮杯面
+#### 40. 在森林里煮杯面
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -3311,7 +3455,7 @@ cut17: バストショット、斜め横から。 ふうっと息を吐いて遠
 
 <a id="case-red-paper-kite-five-styles"></a>
 
-#### 39. Red Paper Kite Across Five Art Styles
+#### 41. Red Paper Kite Across Five Art Styles
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -3358,7 +3502,7 @@ Audio: steady soft wind throughout and a single gentle solo piano melody that sl
 
 <a id="case-library-note-youth-short"></a>
 
-#### 40. Library Note — Silent High-School Youth Short
+#### 42. Library Note — Silent High-School Youth Short
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -3405,9 +3549,57 @@ Audio: steady soft wind throughout and a single gentle solo piano melody that sl
 
 ### Omni-Reference Consistency
 
+<a id="case-cms-2de15d3b"></a>
+
+#### 43. 美式餐馆的时间静止（模型对照）
+
+**Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
+
+Photorealistic cinematic 1990s American diner, red vinyl booths, neon signs, chrome details, checkerboard floor, soft natural wind…
+
+<a href="https://awesome.raphael.app/materials/c2ca1a23-881b-41e3-9532-ce737bf425af.mp4"><img src="assets/examples/cms-2de15d3b/preview.jpg" alt="Preview still frame from 美式餐馆的时间静止（模型对照） MAGI-2 clip" width="640" /></a>
+
+▶ **[Watch audio-enabled MP4](https://awesome.raphael.app/materials/c2ca1a23-881b-41e3-9532-ce737bf425af.mp4)**
+
+<details><summary><strong>Full Structured Prompt (2420 chars)</strong></summary>
+
+```text
+Photorealistic cinematic 1990s American diner, red vinyl booths, neon signs, chrome details, checkerboard floor, soft natural window light mixed with warm practicals, subtle handheld texture, rich lived-in period detail, heavy film grain. Shot with modern realism and precise temporal control. Use the provided reference image as the exact character lock for the girl with long wavy copper-red hair, green-hazel eyes, winged eyeliner, deep maroon lipstick, and an orange dress. Maintain perfect facial structure, hair, head shape, skin texture and clothing consistency at all times. Do not change any other character, scene, action, camera movement, timing, lighting, environment, or visual detail.
+
+0-5s: [Medium Wide] The girl @Image 1 sits in a red vinyl booth. She stands up, turns, and collides hard into a waitress carrying a full breakfast tray (eggs, bacon, toast, coffee pot). Impact is sudden and physical.
+
+5-12s: [Dynamic Tracking into Super Slow-Motion] Collision detonates. Tray, plate, eggs, bacon strips and coffee pot explode upward. Coffee erupts into long liquid ribbons and perfect suspended droplets. Camera orbits smoothly around the impact. Time locks completely at the peak of the spill. Every face freezes in pure shock. Only the girl remains free to move. She freezes for one beat with a clear "I fucked up" expression, then quickly grabs two bacon strips and a fried egg from the floating debris.
+
+12-22s: [Tracking Shot] Still inside the frozen diner, she walks toward the exit door while taking deliberate bites of bacon then egg. All patrons, waitress and flying food stay perfectly suspended in mid-air.
+
+22-27s: [Medium Shot] Just as she reaches the door and is about to push it open, time snaps back to normal speed. Everything that was floating crashes down at once — plates, eggs, bacon, tray and coffee slam onto the floor with a loud chaotic impact. The waitress and patrons react in sudden real-time shock.
+
+27-30s: [Medium Close-Up] She pauses, turns slightly, raises her eyebrows and gives a small casual "it is what it is" shrug with a quiet half-smile of acceptance, still holding the remaining food.
+
+Photorealistic, ultra-detailed fluid and object physics, perfect volume and surface tension on liquids, sharp motion blur only on moving elements, stable character, cinematic lighting, heavy natural film grain, no artifacts, movie-level temporal coherence, high rewatch value.
+```
+
+</details>
+
+| Parameter | Value |
+| --- | --- |
+| Model | MAGI-2 (flagship) |
+| Task type | omni-ref |
+| Duration / FPS | 30.2s · 30 fps |
+| Resolution / Ratio | 1080p · 8:9 |
+| Audio mode | music (audio=True) |
+
+[Original source](https://x.com/EvoLinkAi/status/2126072001433325655) · Creator: [@EvoLinkAi](https://x.com/EvoLinkAi) · 2026-11-26
+
+> MAGI-2 为作者自述，未经独立核实。原视频为 MAGI-2 与 Seedance 2.5 的同提示词对照。完整提示词来自作者回复 https://x.com/EvoLinkAi/status/2126072002611970447
+
+[Case page](cases/cms-2de15d3b/README.md) · **[Generate similar on Raphael →](https://raphael.app/ai-video-generator?utm_source=github&utm_medium=repository&utm_campaign=magi_2_launch&utm_content=case_cms-2de15d3b&utm_term=en)**
+
+---
+
 <a id="case-cms-1a25907a"></a>
 
-#### 41. 牛仔布包的工艺广告
+#### 44. 牛仔布包的工艺广告
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -3471,7 +3663,7 @@ One continuous shoulder strap consists of interwoven silver-tone and champagne-g
 
 <a id="case-cms-eb13952d"></a>
 
-#### 42. 山间木屋里的火鸡与拥抱
+#### 45. 山间木屋里的火鸡与拥抱
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -3515,7 +3707,7 @@ Photorealistic real-life vertical 9:16 video. Follow reference video 1 for movem
 
 <a id="case-cms-88c20fb3"></a>
 
-#### 43. 从晚自习操场跑进草坪婚礼
+#### 46. 从晚自习操场跑进草坪婚礼
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -3612,7 +3804,7 @@ Community MAGI-2 video case (@TanLuAI): 从晚自习操场跑进草坪婚礼.
 
 <a id="case-cms-8af09ca5"></a>
 
-#### 44. 驶向灯塔的手绘海上冒险
+#### 47. 驶向灯塔的手绘海上冒险
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -3678,7 +3870,7 @@ The final result should look like a beautiful, professionally hand-painted 2D an
 
 <a id="case-cms-eea76dc2"></a>
 
-#### 45. 彩绘墙前的户外手势舞
+#### 48. 彩绘墙前的户外手势舞
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -3721,7 +3913,7 @@ Community MAGI-2 video case (@johnAGI168): 彩绘墙前的户外手势舞.
 
 <a id="case-cms-c69347ab"></a>
 
-#### 46. 雨天公交站的七套换装
+#### 49. 雨天公交站的七套换装
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -3780,7 +3972,7 @@ Community MAGI-2 video case (@aehyok): 雨天公交站的七套换装.
 
 <a id="case-cms-b7add406"></a>
 
-#### 47. 金晶巫师与红烛幽灵
+#### 50. 金晶巫师与红烛幽灵
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -3824,7 +4016,7 @@ SOUND (premium, loud, crisp, full-range, never muffled): high-tempo epic orchest
 
 <a id="case-cms-83628df6"></a>
 
-#### 48. 八套高定色卡卡点换装
+#### 51. 八套高定色卡卡点换装
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -3903,7 +4095,7 @@ NEGATIVE / 全片负面约束
 
 <a id="case-cms-52597cd7"></a>
 
-#### 49. 珍珠盲盒里的红发人偶变装
+#### 52. 珍珠盲盒里的红发人偶变装
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -3989,7 +4181,7 @@ Negative:
 
 <a id="case-cms-b01d7382"></a>
 
-#### 50. 麻省理工校园的一天
+#### 53. 麻省理工校园的一天
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -4098,7 +4290,7 @@ Accurate MIT signage. No gibberish text, visual morphing or artificial transitio
 
 <a id="case-cms-8fa7e61c"></a>
 
-#### 51. 首尔霓虹街头的双人舞
+#### 54. 首尔霓虹街头的双人舞
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -4142,7 +4334,7 @@ Accurate MIT signage. No gibberish text, visual morphing or artificial transitio
 
 <a id="case-cms-055e27e6"></a>
 
-#### 52. 福冈广告工作室的一天
+#### 55. 福冈广告工作室的一天
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -4251,7 +4443,7 @@ No subtitles or on-screen text.
 
 <a id="case-cms-46a819b0"></a>
 
-#### 53. 环形行星下的复古动画对决
+#### 56. 环形行星下的复古动画对决
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -4297,7 +4489,7 @@ image 2 = THE ENEMY SHEET, two designs on one sheet, never mix them: on the left
 
 <a id="case-cms-245a9427"></a>
 
-#### 54. 米兰时装系列发布之夜
+#### 57. 米兰时装系列发布之夜
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -4380,7 +4572,7 @@ Signature camera move 2: A cinematic low-angle tracking shot alongside a passing
 
 <a id="case-cms-da31aafa"></a>
 
-#### 55. 红衣枪客与白衣剑客
+#### 58. 红衣枪客与白衣剑客
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -4471,7 +4663,7 @@ Community MAGI-2 video case (@liyue_ai): 红衣枪客与白衣剑客.
 
 <a id="case-cms-5bf15e3a"></a>
 
-#### 56. 从晚自习逃到婚礼草坪
+#### 59. 从晚自习逃到婚礼草坪
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -4571,7 +4763,7 @@ Community MAGI-2 video case (@TanLuAI): 从晚自习逃到婚礼草坪.
 
 <a id="case-cms-ebb51a35"></a>
 
-#### 57. 居家穿搭变装短片
+#### 60. 居家穿搭变装短片
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -4667,7 +4859,7 @@ NEGATIVE / 全片负面约束：
 
 <a id="case-cms-ea3e77d5"></a>
 
-#### 58. 暴风雪后的雪板追逐
+#### 61. 暴风雪后的雪板追逐
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -4725,7 +4917,7 @@ If the previous shot is mid-carve, the next continues the same carve; if the pre
 
 <a id="case-cms-b0f22c2e"></a>
 
-#### 59. 粉色睡衣的夜间自拍视频
+#### 62. 粉色睡衣的夜间自拍视频
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -4808,7 +5000,7 @@ Preserve the exact same facial identity throughout. No face morphing, no charact
 
 <a id="case-cms-ac09eb92"></a>
 
-#### 60. 废墟骑士与三头犬
+#### 63. 废墟骑士与三头犬
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -4861,7 +5053,7 @@ Leon from @Image2: a young knight with short brown hair, silver plate armor with
 
 <a id="case-cms-fdda6fe4"></a>
 
-#### 61. 雨中巴黎的冷面喜剧
+#### 64. 雨中巴黎的冷面喜剧
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -4897,7 +5089,7 @@ THE GENTLEWOMAN 02 — THE ART OF NOT CARING. CLIP 2: THE CITY BOWS DOWN. Create
 
 <a id="case-cms-de6cd92d"></a>
 
-#### 62. ONE HIT 时装换装广告
+#### 65. ONE HIT 时装换装广告
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5007,7 +5199,7 @@ Final result should feel like a high-end Korean fashion campaign mixed with a Y2
 
 <a id="case-cms-bd4ae1e1"></a>
 
-#### 63. 无底洞里走回来的鞋
+#### 66. 无底洞里走回来的鞋
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5097,7 +5289,7 @@ Community MAGI-2 video case (@john87445528): 无底洞里走回来的鞋.
 
 <a id="case-rococo-garden-three-room-oner"></a>
 
-#### 64. Rococo Garden Three-Room One-Take
+#### 67. Rococo Garden Three-Room One-Take
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5161,7 +5353,7 @@ Community MAGI-2 video case (@john87445528): 无底洞里走回来的鞋.
 
 <a id="case-bangkok-night-market-cel-anime"></a>
 
-#### 65. Bangkok Night Market Cel-Anime (13 Cuts)
+#### 68. Bangkok Night Market Cel-Anime (13 Cuts)
 
 **Origin**: `community` · **Task**: `OMNI-REF` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5263,7 +5455,7 @@ cut13:
 
 <a id="case-cms-5fc01881"></a>
 
-#### 66. 衣柜上的人和怕蜘蛛的女鬼
+#### 69. 衣柜上的人和怕蜘蛛的女鬼
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5311,9 +5503,45 @@ Scene 2 (4-8s): medium close-up of Jeff at the door, seen slightly from above, f
 
 ---
 
+<a id="case-cms-07ad6cc7"></a>
+
+#### 70. 洛克菲勒中心的圣诞滑冰（模型对照）
+
+**Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
+
+Christmas evening, 2006, Rockefeller Center, New York City, the sky a deep bruised indigo just past the last blush of sunset. The…
+
+<a href="https://awesome.raphael.app/materials/c805895a-61f3-49c5-adf1-f641344a9b16.mp4"><img src="assets/examples/cms-07ad6cc7/preview.jpg" alt="Preview still frame from 洛克菲勒中心的圣诞滑冰（模型对照） MAGI-2 clip" width="640" /></a>
+
+▶ **[Watch audio-enabled MP4](https://awesome.raphael.app/materials/c805895a-61f3-49c5-adf1-f641344a9b16.mp4)**
+
+<details><summary><strong>Full Structured Prompt (1175 chars)</strong></summary>
+
+```text
+Christmas evening, 2006, Rockefeller Center, New York City, the sky a deep bruised indigo just past the last blush of sunset. The camera begins low, almost touching the ice, as a figure skater's blade carves a long silver arc and throws up a fine, glittering fan of ice crystals that hang in the air like spilled sugar. The frozen rink is a dark mirror: every warm bulb on the towering Norway spruce, every gold-lit window of 30 Rock, every red coat drifting past is doubled in the ice, trembling softly with each passing blade. Breath clouds rise from skaters in puffy parkas and knitted scarves, a yellow cab glows faintly beyond the plaza, a chestnut cart sends up a thread of smoke, and a little girl in red mittens wobbles, grabs her father's hand and laughs, "Dad, don't let go!" Falling snow turns to warm sparks wherever it crosses the lights. In one slow tilting crane move the camera rises over the crowd and reveals the whole glowing tree and the Manhattan skyline behind it, amber and gold on the highlights, cold blue in the shadows. Soft halation around every bulb, light film grain, shallow depth of field, tender, nostalgic, early-2000s holiday-postcard feel.
+```
+
+</details>
+
+| Parameter | Value |
+| --- | --- |
+| Model | MAGI-2 (flagship) |
+| Task type | t2v |
+| Duration / FPS | 8.1s · 25 fps |
+| Resolution / Ratio | 1080p · 3:4 |
+| Audio mode | sfx (audio=True) |
+
+[Original source](https://x.com/nicravesh/status/2128876453924159797) · Creator: [@nicravesh](https://x.com/nicravesh) · 2026-12-04
+
+> MAGI-2 与 Seedance 2.5 的归属均为作者自述，未经独立核实。保留 X 原帖发布的完整对照视频。完整提示词来自同一作者的关联回复 https://x.com/nicravesh/status/2128876779158847833
+
+[Case page](cases/cms-07ad6cc7/README.md) · **[Generate similar on Raphael →](https://raphael.app/ai-video-generator?utm_source=github&utm_medium=repository&utm_campaign=magi_2_launch&utm_content=case_cms-07ad6cc7&utm_term=en)**
+
+---
+
 <a id="case-cms-a9270584"></a>
 
-#### 67. 雨夜归家的小丑
+#### 71. 雨夜归家的小丑
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5370,7 +5598,7 @@ SHOT 1 — 0.0s to 6.0s — MEDIUM SHOT, STATIC CAMERA:
 
 <a id="case-cms-6909aebb"></a>
 
-#### 68. 丝路十一城的羊毛毡定格动画
+#### 72. 丝路十一城的羊毛毡定格动画
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5432,7 +5660,7 @@ WORKFLOW: Generate a close-up caravan preview still FIRST. Wait for my approval 
 
 <a id="case-cms-4dd7c3fb"></a>
 
-#### 69. 五组时装姿势与光影残像（模型对照）
+#### 73. 五组时装姿势与光影残像（模型对照）
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5530,7 +5758,7 @@ image1 は主人公。顔、髪型、体型、衣装、靴は、この画像に�
 
 <a id="case-cms-fe4cc918"></a>
 
-#### 70. 圣诞树旁的捣蛋猫
+#### 74. 圣诞树旁的捣蛋猫
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5578,7 +5806,7 @@ In frame only: Sam and Toffee. The bedroom door on the left wall, screen left ne
 
 <a id="case-cms-cbca8340"></a>
 
-#### 71. 橙色圆点的循环字体动效
+#### 75. 橙色圆点的循环字体动效
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5614,7 +5842,7 @@ In frame only: Sam and Toffee. The bedroom door on the left wall, screen left ne
 
 <a id="case-cms-d4b8e74f"></a>
 
-#### 72. 六人排练室的四段硬切
+#### 76. 六人排练室的四段硬切
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5666,7 +5894,7 @@ SOUND: natural on-set sound effects only. No music, no dialogue. Quiet room tone
 
 <a id="case-cms-d098cf73"></a>
 
-#### 73. 飞驰列车与骑马警长的运镜对照
+#### 77. 飞驰列车与骑马警长的运镜对照
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5717,7 +5945,7 @@ Do not slow the train down. Do not make the train drift gently. Do not make the 
 
 <a id="case-cms-bc19da9a"></a>
 
-#### 74. 地下拳馆的环绕长镜头
+#### 78. 地下拳馆的环绕长镜头
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5783,7 +6011,7 @@ Important constraints:
 
 <a id="case-cms-b93fc32c"></a>
 
-#### 75. 燃烧机库的五组同提示词对照
+#### 79. 燃烧机库的五组同提示词对照
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5829,7 +6057,7 @@ DIALOGUE, EXACT WORDS IN THIS ORDER, lip-synced to the speaker only, EVERY LINE 
 
 <a id="case-cms-7261324e"></a>
 
-#### 76. 死神来敲门，奶奶另有打算
+#### 80. 死神来敲门，奶奶另有打算
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5880,7 +6108,7 @@ INPUTS:
 
 <a id="case-cms-6e190503"></a>
 
-#### 77. 高尔夫沙坑双球测试（模型对照）
+#### 81. 高尔夫沙坑双球测试（模型对照）
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Silent` · **Status**: `Source-linked`
 
@@ -5920,7 +6148,7 @@ INPUTS:
 
 <a id="case-cms-1fbc3d99"></a>
 
-#### 78. 沙暴化作金色鸟群
+#### 82. 沙暴化作金色鸟群
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -5956,7 +6184,7 @@ A vast desert at golden hour. A colossal tornado of sand rises from the dunes. A
 
 <a id="case-cms-01ab7bf0"></a>
 
-#### 79. 石厅红毯与花瓣一镜到底（模型对照）
+#### 83. 石厅红毯与花瓣一镜到底（模型对照）
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Silent` · **Status**: `Source-linked`
 
@@ -6000,7 +6228,7 @@ The carpet never rolls back up, and no second roll appears.
 
 <a id="case-cms-ef2b5739"></a>
 
-#### 80. 彩绘玻璃蜂鸟复活（模型对照）
+#### 84. 彩绘玻璃蜂鸟复活（模型对照）
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -6034,7 +6262,7 @@ A stained-glass hummingbird in a gothic cathedral window comes to life: the colo
 
 <a id="case-cms-c45641d5"></a>
 
-#### 81. 心理咨询室里的圣诞老人独白
+#### 85. 心理咨询室里的圣诞老人独白
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -6082,7 +6310,7 @@ Performance: understated and restrained, tiredness turning into bitterness, then
 
 <a id="case-cms-b77dd4d3"></a>
 
-#### 82. 迈阿密保时捷修车坊邂逅
+#### 86. 迈阿密保时捷修车坊邂逅
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -6162,7 +6390,7 @@ Man 1 opens the driver's door and examines the beautifully restored cognac leath
 
 <a id="case-cms-b5fe2e83"></a>
 
-#### 83. 暴雨中断桥上的巴士撤离
+#### 87. 暴雨中断桥上的巴士撤离
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -6207,7 +6435,7 @@ Medium shot in pouring rain at night as the female uniform officer steps out of 
 
 <a id="case-cms-ac9ac4a7"></a>
 
-#### 84. 荒野越野车电影广告
+#### 88. 荒野越野车电影广告
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -6327,7 +6555,7 @@ Community MAGI-2 video case (@yyyole): 荒野越野车电影广告.
 
 <a id="case-cms-70d216ef"></a>
 
-#### 85. 火元素与巨浪冲浪广告
+#### 89. 火元素与巨浪冲浪广告
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -6410,7 +6638,7 @@ Premium cinematic advertising, ARRI Alexa 35 look, vibrant summer colors, realis
 
 <a id="case-cms-4f462163"></a>
 
-#### 86. 鹈鹕搅局的海滨城市游戏实况
+#### 90. 鹈鹕搅局的海滨城市游戏实况
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -6450,7 +6678,7 @@ Photorealistic comedy short, 16:9. The full frame shows third-person open-world 
 
 <a id="case-cms-3f00a0b0"></a>
 
-#### 87. 粉衣女英雄大战巨兽
+#### 91. 粉衣女英雄大战巨兽
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -6496,7 +6724,7 @@ READ THIS FIRST — TWENTY-FOUR SHOTS, NOT ONE TAKE AND NOT MORE. Straight hard 
 
 <a id="case-cms-3e8586ed"></a>
 
-#### 88. 夜行少女的长镜头
+#### 92. 夜行少女的长镜头
 
 **Origin**: `community` · **Task**: `I2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -6551,7 +6779,7 @@ INPUTS.
 
 <a id="case-cms-21727c6a"></a>
 
-#### 89. 从眼部微距拉到完整人像
+#### 93. 从眼部微距拉到完整人像
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -6598,7 +6826,7 @@ INPUTS.
 
 <a id="case-cms-16b7f575"></a>
 
-#### 90. 津巴布韦创作者的复合维生素开箱
+#### 94. 津巴布韦创作者的复合维生素开箱
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -6709,7 +6937,7 @@ The final result should look like a genuine viral product-review video filmed by
 
 <a id="case-cms-af1ab639"></a>
 
-#### 91. 气态巨行星云层中的隐秘舰队
+#### 95. 气态巨行星云层中的隐秘舰队
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -6763,7 +6991,7 @@ Maintain consistent spacecraft geometry and recognizable ship silhouettes. The b
 
 <a id="case-cms-ab50d6a7"></a>
 
-#### 92. 伦敦街头的雨伞冷幽默
+#### 96. 伦敦街头的雨伞冷幽默
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -6811,7 +7039,7 @@ LOCKS: Exactly two featured people: [HERO] and [PORTER]. HERO crosses RIGHT to L
 
 <a id="case-cms-9bac1d8d"></a>
 
-#### 93. 骑摩托穿越喜马拉雅山
+#### 97. 骑摩托穿越喜马拉雅山
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -6939,7 +7167,7 @@ She looks toward the valley and takes a deep breath.
 
 <a id="case-cms-12725593"></a>
 
-#### 94. 日本夏祭的山顶烟花
+#### 98. 日本夏祭的山顶烟花
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -6993,7 +7221,7 @@ Main character (keep identical in every shot): a teenage anime girl with shoulde
 
 <a id="case-cms-f1660f45"></a>
 
-#### 95. 城市路口的诺瓦与石兽之战
+#### 99. 城市路口的诺瓦与石兽之战
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7042,7 +7270,7 @@ The beast i
 
 <a id="case-cms-8615c286"></a>
 
-#### 96. 棒球场边的冰镇葡萄汽水
+#### 100. 棒球场边的冰镇葡萄汽水
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7086,7 +7314,7 @@ Community MAGI-2 video case (@TanLuAI): 棒球场边的冰镇葡萄汽水.
 
 <a id="case-cms-ded77551"></a>
 
-#### 97. 校园走廊里的念力定格
+#### 101. 校园走廊里的念力定格
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7122,7 +7350,7 @@ In a telekinetic action scene, a South Korean high school girl in a white short-
 
 <a id="case-cms-59894827"></a>
 
-#### 98. 湿地动物的悬崖闹剧
+#### 102. 湿地动物的悬崖闹剧
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7160,7 +7388,7 @@ High on a mossy cliff edge above a wide wetland valley, a twig nest with big spe
 
 <a id="case-cms-43612d68"></a>
 
-#### 99. 雨夜高架上的机甲对决
+#### 103. 雨夜高架上的机甲对决
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7265,7 +7493,7 @@ refer
 
 <a id="case-cms-426b111e"></a>
 
-#### 100. 秋日列车上的速写本
+#### 104. 秋日列车上的速写本
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7308,7 +7536,7 @@ Rich layered backgrounds, natural parallax, consistent character design, convinc
 
 <a id="case-cms-2cb277a1"></a>
 
-#### 101. 逃离首尔燃烧的摩天楼
+#### 105. 逃离首尔燃烧的摩天楼
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7390,7 +7618,7 @@ Inside the building, the Korean woman sprints through a smoke-filled office corr
 
 <a id="case-cms-ec7a40b8"></a>
 
-#### 102. 雾中接住坠马骑士
+#### 106. 雾中接住坠马骑士
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7447,7 +7675,7 @@ FORMAT: 16:9 horizontal landscape, 15 seconds, premium photorealistic live-actio
 
 <a id="case-cms-ceea5886"></a>
 
-#### 103. 倒放的感恩节餐桌
+#### 107. 倒放的感恩节餐桌
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7494,7 +7722,7 @@ Maintain exact table geometry, consistent serving dishes and visually coherent o
 
 <a id="case-cms-b96bc971"></a>
 
-#### 104. 蒸汽城堡的齿轮重启
+#### 108. 蒸汽城堡的齿轮重启
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7547,7 +7775,7 @@ Use natural sound throughout. No dialogue or on-screen text.
 
 <a id="case-cms-7f5b7368"></a>
 
-#### 105. 失重餐厅的镇定侍者
+#### 109. 失重餐厅的镇定侍者
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7590,7 +7818,7 @@ Maintain consistent characters, restaurant layout, costumes and object identitie
 
 <a id="case-cms-779455dd"></a>
 
-#### 106. 蓝调时刻的末班电车
+#### 110. 蓝调时刻的末班电车
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7631,7 +7859,7 @@ Sound starts close with wheel hum and a soft rail-joint clack, then fades with d
 
 <a id="case-cms-68f92871"></a>
 
-#### 107. 浮空石桥上的双翼追逐
+#### 111. 浮空石桥上的双翼追逐
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7695,7 +7923,7 @@ BEATS:
 
 <a id="case-cms-187e1fe1"></a>
 
-#### 108. 热带湿地的瀑布闹剧
+#### 112. 热带湿地的瀑布闹剧
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7759,7 +7987,7 @@ Rich, crisp cartoon sound design: splashes, boings, squeaks, rolling coconut sou
 
 <a id="case-cms-d2852ed3"></a>
 
-#### 109. 雨夜洗衣店里的两位老友
+#### 113. 雨夜洗衣店里的两位老友
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7813,7 +8041,7 @@ LIGHT: night. Ceiling tubes warmed to a soft amber-white, a warm glow from a ven
 
 <a id="case-cms-c1a0d46b"></a>
 
-#### 110. 日落沙丘上的皮卡广告
+#### 114. 日落沙丘上的皮卡广告
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7849,7 +8077,7 @@ LIGHT: night. Ceiling tubes warmed to a soft amber-white, a warm glow from a ven
 
 <a id="case-cms-9c63a79d"></a>
 
-#### 111. 海滨山城的 BMX 下坡动画
+#### 115. 海滨山城的 BMX 下坡动画
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7899,7 +8127,7 @@ Use the following action-driven hard-cut sequence, each cut starting with the ri
 
 <a id="case-cms-7ef72a9a"></a>
 
-#### 112. 灰烬中变形的魔神
+#### 116. 灰烬中变形的魔神
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -7953,7 +8181,7 @@ Movement: grotesque, unnatural, demonic, stop-motion-like. He balances on ONE le
 
 <a id="case-cms-3662107a"></a>
 
-#### 113. 城市逃亡中的英雄装甲变身
+#### 117. 城市逃亡中的英雄装甲变身
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8002,7 +8230,7 @@ A brief cinematic slow-motion moment: the protagonist delivers a powerful punch 
 
 <a id="case-cms-2b1d8682"></a>
 
-#### 114. 荒漠火车追逐的游戏直播
+#### 118. 荒漠火车追逐的游戏直播
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8052,7 +8280,7 @@ The final result must look like an authentic PC gaming livestream recording, not
 
 <a id="case-cms-fa134f7b"></a>
 
-#### 115. 三人偶像团的赛博说唱
+#### 119. 三人偶像团的赛博说唱
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8156,7 +8384,7 @@ Stylish kinetic moving underground fashion magazine spread.
 
 <a id="case-cms-f34765d0"></a>
 
-#### 116. 猫咪乘坐里斯本老电车
+#### 120. 猫咪乘坐里斯本老电车
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8202,7 +8430,7 @@ Diegetic sound only and absolutely no background music, not even at the end: tra
 
 <a id="case-cms-f0dfcc77"></a>
 
-#### 117. 济州岛海边的夏日录像
+#### 121. 济州岛海边的夏日录像
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8273,7 +8501,7 @@ Overall feeling: A beautiful forgotten summer memory captured on an old family c
 
 <a id="case-cms-ec76a653"></a>
 
-#### 118. 兄妹争夺最后一个餐包
+#### 122. 兄妹争夺最后一个餐包
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8320,7 +8548,7 @@ Maintain identical anime character designs, coherent hand positions, table geogr
 
 <a id="case-cms-e5251a4a"></a>
 
-#### 119. 雨伞与咖啡的无声喜剧
+#### 123. 雨伞与咖啡的无声喜剧
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8370,7 +8598,7 @@ FOCUS: deadpan physical comedy, effortless luck, chaos happening around a calm g
 
 <a id="case-cms-e4f16f6e"></a>
 
-#### 120. 穿过婚宴大厅的飞镖
+#### 124. 穿过婚宴大厅的飞镖
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8432,7 +8660,7 @@ At the release the camera swings forward past her hand and settles 45 centimeter
 
 <a id="case-cms-df2a04e9"></a>
 
-#### 121. 微型运动员的体育商店冒险
+#### 125. 微型运动员的体育商店冒险
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8490,7 +8718,7 @@ NEGATIVE: No cartoon, anime, toy-like appearance, animation, duplicated characte
 
 <a id="case-cms-c8128797"></a>
 
-#### 122. 差点错过航班的动画旅程
+#### 126. 差点错过航班的动画旅程
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8540,7 +8768,7 @@ NEGATIVE: No subtitles, text overlays, logos, watermarks, duplicate characters, 
 
 <a id="case-cms-bfa2c992"></a>
 
-#### 123. 紫色雷霆降临战场
+#### 127. 紫色雷霆降临战场
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8612,7 +8840,7 @@ She teleport
 
 <a id="case-cms-aa4fdb64"></a>
 
-#### 124. 从海滩到烟火的三段流行音乐短片
+#### 128. 从海滩到烟火的三段流行音乐短片
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8666,7 +8894,7 @@ Overview: A high-end international pop music video about love and joy. A young c
 
 <a id="case-cms-977d291c"></a>
 
-#### 125. 非洲草原上的猎豹追逐
+#### 129. 非洲草原上的猎豹追逐
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8710,7 +8938,7 @@ Global style lock: photoreal cinematic FPV; the camera stays low, the animals st
 
 <a id="case-cms-974b571c"></a>
 
-#### 126. 深夜例行检查
+#### 130. 深夜例行检查
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8746,7 +8974,7 @@ Global style lock: photoreal cinematic FPV; the camera stays low, the animals st
 
 <a id="case-cms-92e103f1"></a>
 
-#### 127. 蒸汽朋克城市的循环镜头
+#### 131. 蒸汽朋克城市的循环镜头
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8793,7 +9021,7 @@ The elegant Victorian woman stands in the foreground admiring the city, but noth
 
 <a id="case-cms-9011c6c1"></a>
 
-#### 128. 木精灵女王唤醒森林
+#### 132. 木精灵女王唤醒森林
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8839,7 +9067,7 @@ THE YOUNGLING, a newborn sapling sprite without a sheet, designed in the same 3D
 
 <a id="case-cms-889ad968"></a>
 
-#### 129. 终点线上的毫秒之争
+#### 133. 终点线上的毫秒之争
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8899,7 +9127,7 @@ AVOID: Slow motion, crashes, fire, blood, real car brand logos, cartoon look, sl
 
 <a id="case-cms-830f5f4b"></a>
 
-#### 130. 末班列车的丧尸危机
+#### 134. 末班列车的丧尸危机
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8935,7 +9163,7 @@ TITLE: THE LAST TRAIN HOME. Create a 30-second ultra-realistic live-action Korea
 
 <a id="case-cms-81c6ef3d"></a>
 
-#### 131. 盲剑客与红伞少女
+#### 135. 盲剑客与红伞少女
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -8971,7 +9199,7 @@ Create a 15-second cinematic 2D animated dark-folklore sequence featuring a blin
 
 <a id="case-cms-6f1b1086"></a>
 
-#### 132. 放下弓的重逢
+#### 136. 放下弓的重逢
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9063,7 +9291,7 @@ ONLY natural breathing, footsteps, clothing movement, wind, birds chirping and s
 
 <a id="case-cms-4c951e7f"></a>
 
-#### 133. 无人机飞越恐龙世界
+#### 137. 无人机飞越恐龙世界
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9107,7 +9335,7 @@ The flight launches already diving steeply from high above a fern-choked prehist
 
 <a id="case-cms-4497bbed"></a>
 
-#### 134. 霓虹赛道上的赛车广告
+#### 138. 霓虹赛道上的赛车广告
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9178,7 +9406,7 @@ Dark studio, symmetrical top-down view from front-above, 50-70mm. The camera slo
 
 <a id="case-cms-3e3de801"></a>
 
-#### 135. 猎豹冲下碎石坡
+#### 139. 猎豹冲下碎石坡
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9224,7 +9452,7 @@ Global style lock: photoreal cinematic FPV; the chase only goes DOWN, nothing ri
 
 <a id="case-cms-3a8e19c6"></a>
 
-#### 136. 荒漠中的超自然对决
+#### 140. 荒漠中的超自然对决
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9311,7 +9539,7 @@ The protagonist lands, stumbles half a step through loose sand, recovers his
 
 <a id="case-cms-2b0ce4a1"></a>
 
-#### 137. 穿过屏幕隧道的动画街景
+#### 141. 穿过屏幕隧道的动画街景
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9385,7 +9613,7 @@ The upper screens gradually enclose into an incomple
 
 <a id="case-cms-2056663c"></a>
 
-#### 138. 雨夜街头的机甲对决
+#### 142. 雨夜街头的机甲对决
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9421,7 +9649,7 @@ A cinematic ultra-realistic battle in a rain-soaked futuristic city at night. A 
 
 <a id="case-cms-1a76655c"></a>
 
-#### 139. 霓虹都市的开放世界试玩片段
+#### 143. 霓虹都市的开放世界试玩片段
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9485,7 +9713,7 @@ Make it feel like actual uninterrupted gameplay footage, not a slideshow or coll
 
 <a id="case-cms-14d99ace"></a>
 
-#### 140. 女孩与猫滑过纽约
+#### 144. 女孩与猫滑过纽约
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9553,7 +9781,7 @@ Audio: Natural New York street ambience, skateboard wheels rolling, trucks grind
 
 <a id="case-cms-014fb4e5"></a>
 
-#### 141. 纽约深夜地铁惊魂
+#### 145. 纽约深夜地铁惊魂
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9595,7 +9823,7 @@ NEGATIVE: Cartoon, anime, obvious CGI, excessive gore, unrealistic movements, in
 
 <a id="case-cms-f7ba0d44"></a>
 
-#### 142. 感恩节晚餐体育直播
+#### 146. 感恩节晚餐体育直播
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9641,7 +9869,7 @@ Maintain consistent family members, table geography, dish trajectories and natur
 
 <a id="case-cms-eeb1c07c"></a>
 
-#### 143. 摩天楼玻璃上的圣诞雪花
+#### 147. 摩天楼玻璃上的圣诞雪花
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9687,7 +9915,7 @@ Maintain consistent skyscraper geometry, platform construction, safety equipment
 
 <a id="case-cms-eaba3dd3"></a>
 
-#### 144. 迷你厨师做巨型早餐
+#### 148. 迷你厨师做巨型早餐
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9739,7 +9967,7 @@ IMPORTANT: Every scene must connect naturally to the next. Avoid sudden cuts, in
 
 <a id="case-cms-d53ca8bf"></a>
 
-#### 145. 雨天伦敦的连环闹剧
+#### 149. 雨天伦敦的连环闹剧
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9779,7 +10007,7 @@ Make this short, cinematic and entertaining, with seven fast-paced London sequen
 
 <a id="case-cms-ca066ab7"></a>
 
-#### 146. 海滨小城的意外英雄
+#### 150. 海滨小城的意外英雄
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9837,7 +10065,7 @@ Visual style: High-end Pixar-inspired 3D animation, expressive facial expression
 
 <a id="case-cms-be9dc2dd"></a>
 
-#### 147. 奶奶的感恩节秘方
+#### 151. 奶奶的感恩节秘方
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9883,7 +10111,7 @@ Maintain consistent characters, recipe-card appearance and kitchen layout. Drama
 
 <a id="case-cms-ba7672e8"></a>
 
-#### 148. 日式精致料理广告
+#### 152. 日式精致料理广告
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9925,7 +10153,7 @@ BGM: Sophisticated jazz mixed with rhythmic kitchen sounds, knife impacts, sizzl
 
 <a id="case-cms-b52d2b0b"></a>
 
-#### 149. 电梯里的第十三层
+#### 153. 电梯里的第十三层
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -9983,7 +10211,7 @@ AVOID: Slow motion, horror, ghosts, monsters, blood, cartoon look, slideshow eff
 
 <a id="case-cms-a1baa303"></a>
 
-#### 150. 烛光餐厅的三场约会
+#### 154. 烛光餐厅的三场约会
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -10035,7 +10263,7 @@ In frame only: Stella, Brad, Tony and the background diners. Every other table i
 
 <a id="case-cms-9f948804"></a>
 
-#### 151. 迷你工人的可口可乐工厂
+#### 155. 迷你工人的可口可乐工厂
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -10097,7 +10325,7 @@ The camera slowly pulls backward and rises above the factory floor, revealing th
 
 <a id="case-cms-8868357e"></a>
 
-#### 152. 迷你女孩闯进体育用品店
+#### 156. 迷你女孩闯进体育用品店
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -10177,7 +10405,7 @@ No 3D rendering, photorealism, live-action, CGI, anime styling, character duplic
 
 <a id="case-cms-31031581"></a>
 
-#### 153. 给爸爸做松饼
+#### 157. 给爸爸做松饼
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -10233,7 +10461,7 @@ Negative: No distorted faces, extra fingers, flickering, scene jumps, subtitles,
 
 <a id="case-asics-gel-nimbus-ugc-ad"></a>
 
-#### 154. ASICS Gel Nimbus Vertical UGC Ad (9:16)
+#### 158. ASICS Gel Nimbus Vertical UGC Ad (9:16)
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -10326,7 +10554,7 @@ Finished ad direction: A genuine creator-style product recommendation with a str
 
 <a id="case-cms-df19b89f"></a>
 
-#### 155. 闭上眼，听这只瓶子
+#### 159. 闭上眼，听这只瓶子
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -10366,7 +10594,7 @@ Community MAGI-2 video case (@Khazix0918): 闭上眼，听这只瓶子.
 
 <a id="case-cms-d2d8aa9f"></a>
 
-#### 156. 微型送货女孩闯纽约
+#### 160. 微型送货女孩闯纽约
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -10403,7 +10631,7 @@ Combine expressive hand-drawn 2D animation with photorealistic urban environment
 
 <a id="case-cms-b6a12ce7"></a>
 
-#### 157. 醉仙翁大战三兄弟
+#### 161. 醉仙翁大战三兄弟
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -10521,7 +10749,7 @@ Community MAGI-2 video case (@abulu8): 醉仙翁大战三兄弟.
 
 <a id="case-cms-fb4c34de"></a>
 
-#### 158. 雨夜屋顶武侠短片
+#### 162. 雨夜屋顶武侠短片
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -10635,7 +10863,7 @@ Community MAGI-2 video case (@abulu8): 雨夜屋顶武侠短片.
 
 <a id="case-cms-5378ef28"></a>
 
-#### 159. 红帽女孩的冬日录像
+#### 163. 红帽女孩的冬日录像
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -10687,7 +10915,7 @@ Maintain identical facial features, clothing, hairstyle, and body proportions th
 
 <a id="case-neon-night-run-edm"></a>
 
-#### 160. Neon Night Run Music Video (128 BPM EDM)
+#### 164. Neon Night Run Music Video (128 BPM EDM)
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -10725,7 +10953,7 @@ Generate with full audio: a loud continuous EDM music soundtrack must play from 
 
 <a id="case-cms-85417c73"></a>
 
-#### 161. 粉色篮球穿越微缩香港
+#### 165. 粉色篮球穿越微缩香港
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -10779,7 +11007,7 @@ The ball rolls between fruit stalls and vegetable crates toward the open cha cha
 
 <a id="case-cms-20fd6db9"></a>
 
-#### 162. 霓虹舞台上的赛璐璐踩点舞
+#### 166. 霓虹舞台上的赛璐璐踩点舞
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -10860,7 +11088,7 @@ Community MAGI-2 video case (@criscxuan): 霓虹舞台上的赛璐璐踩点舞.
 
 <a id="case-cms-7a8d2fa2"></a>
 
-#### 163. 冰原上的八人队伍一镜登场
+#### 167. 冰原上的八人队伍一镜登场
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -10951,7 +11179,7 @@ Community MAGI-2 video case (@TanLuAI): 冰原上的八人队伍一镜登场.
 
 <a id="case-cms-ae34c5c0"></a>
 
-#### 164. 沉水石城的巨兽之战
+#### 168. 沉水石城的巨兽之战
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -11002,7 +11230,7 @@ Community MAGI-2 video case (@akakuma0219): 沉水石城的巨兽之战.
 
 <a id="case-cms-ae78a185"></a>
 
-#### 165. 复古武侠片
+#### 169. 复古武侠片
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -11130,7 +11358,7 @@ Community MAGI-2 video case (@abulu8): 复古武侠片.
 
 <a id="case-cms-93c5b8fa"></a>
 
-#### 166. 雪山村的列车大冒险
+#### 170. 雪山村的列车大冒险
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -11197,7 +11425,7 @@ No dialogue, no text, no subtitles, no logos, no references to existing films or
 
 <a id="case-cms-71c121de"></a>
 
-#### 167. 新东京高架上的摩托追逐
+#### 171. 新东京高架上的摩托追逐
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -11261,7 +11489,7 @@ Keep the exact art style, line art, colours, muted sepia-and-lavender palette an
 
 <a id="case-cms-6ca34618"></a>
 
-#### 168. 蓝调时刻的城市追逐
+#### 172. 蓝调时刻的城市追逐
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -11333,7 +11561,7 @@ Community MAGI-2 video case (@TanLuAI): 蓝调时刻的城市追逐.
 
 <a id="case-cms-42531667"></a>
 
-#### 169. 早餐桌上的微型滑板女孩
+#### 173. 早餐桌上的微型滑板女孩
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -11399,7 +11627,7 @@ Tiny skateboard wheel rolling, wooden tabletop rattles, blueberry impact, sharp 
 
 <a id="case-tiny-2d-girl-in-nyc"></a>
 
-#### 170. Tiny 2D Anime Girl in Photoreal NYC
+#### 174. Tiny 2D Anime Girl in Photoreal NYC
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 
@@ -11459,7 +11687,7 @@ AUDIO: No dialogue and no narration. Use immersive New York street ambience, dis
 
 <a id="case-the-door-in-the-sky"></a>
 
-#### 171. The Door in the Sky — Fantasy Short
+#### 175. The Door in the Sky — Fantasy Short
 
 **Origin**: `community` · **Task**: `T2V` · **Audio**: `Yes` · **Status**: `Source-linked`
 

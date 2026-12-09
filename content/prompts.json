@@ -13998,5 +13998,242 @@
       "en": "MAGI-2 与 Seedance 2.5 的归属均为作者自述，未经独立核实。保留 X 原帖发布的完整对照视频。完整提示词来自同一作者的关联回复 https://x.com/nicravesh/status/2128136518598287496",
       "zh-CN": "MAGI-2 与 Seedance 2.5 的归属均为作者自述，未经独立核实。保留 X 原帖发布的完整对照视频。完整提示词来自同一作者的关联回复 https://x.com/nicravesh/status/2128136518598287496"
     }
+  },
+  {
+    "id": "cms-a5b7ce03",
+    "status": "published",
+    "title": {
+      "en": "橙味芬达的幸运一刻",
+      "zh-CN": "橙味芬达的幸运一刻"
+    },
+    "summary": {
+      "en": "30-second feature film quality 3D animation, premium cinematic family adventure, award-winning animated movie quality, Pixar-inspi…",
+      "zh-CN": "社区 MAGI-2 视频案例（@Sheldon056）：橙味芬达的幸运一刻。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "30-second feature film quality 3D animation, premium cinematic family adventure, award-winning animated movie quality, Pixar-inspired emotional storytelling, DreamWorks expressive acting, Netflix-quality animation, handcrafted stylized realism, premium physically based rendering (PBR), ultra detailed textures, expressive facial animation, soft rounded character design, fluffy curly hair, warm orange color palette, cinematic lighting, volumetric sunlight, HDR, ray-traced reflections, realistic depth of field, beautiful composition, ultra polished, masterpiece, 4K UHD, 60fps.\nMAIN CHARACTER\nCute 6-year-old boy, fluffy curly dark brown hair, large expressive brown eyes, soft round cheeks, oversized orange hoodie, beige shorts, white sneakers, adorable proportions, consistent appearance throughout the entire film.\nENVIRONMENT\nModern clean city sidewalk during warm golden afternoon. Bright orange Fanta vending machine beside the sidewalk. Everything is clean, colorful and cinematic.\nSTORY — 30 SECONDS\n0–6 seconds:\nThe little boy happily walks toward the orange Fanta vending machine. His eyes sparkle with excitement after seeing rows of cold Fanta Orange cans behind the glass.\nBoy (excited): “Yayyy! Fanta!”\nHe smiles brightly and carefully inserts one coin.\nShow a close-up of the coin entering the correct coin slot. The coin disappears naturally inside the machine. Mechanical sounds play.\n6–11 seconds:\nThe machine accepts the coin, but nothing comes out. The delivery slot remains empty.\nBoy (sad): “Aww… why won’t it come out? I just wanted a Fanta…”\nHe sighs and slowly sits down beside the vending machine, leaning against it with lowered shoulders.\n========================\n\nCONTINUITY LOCK\nFrom this exact moment until the end of the film:\nThe boy MUST remain beside the vending machine.\nFreeze character continuity. Lock character position. Lock sitting pose. Lock body orientation. Lock camera orientation. Lock spatial relationship with the vending machine.\nThe boy NEVER stands up. The boy NEVER walks. The boy NEVER moves forward. The boy NEVER enters the street.\nThe distance between the boy and the vending machine NEVER changes.\nMaintain identical sitting position for every remaining shot.\n11–17 seconds:\nMeanwhile, an orange Fanta delivery truck drives smoothly along the road.\nA cute chubby orange cat suddenly jumps onto the truck windshield.\nThe driver is surprised and immediately performs an emergency brake.\nThe truck DOES NOT crash. The truck DOES NOT hit anything. The truck DOES NOT flip. The truck remains completely intact.\nThe sudden braking creates a powerful jolt.\nThe rear container door accidentally swings open.\n17–22 seconds:\nHundreds of perfectly clean, unopened Fanta Orange cans burst outward.\nSome cans remain inside the container. Some bounce onto the road.\nSeveral cans fly gracefully through the air using believable cartoon physics.\nOne perfectly clean, unopened, factory-sealed Fanta Orange can flies directly toward the boy.\n22–26 seconds:\nWithout changing his sitting position, without standing, and without moving away from the vending machine, the boy simply extends both hands and catches the sealed can in mid-air.\nThe can NEVER touches the ground.\nThe can remains completely unopened after being caught.\nBoy (excited): “Whoa! I think I just used all my luck for this year!”\nHe laughs happily.\n26–30 seconds:\nOnly AFTER catching the can, he looks at it.\nHe slowly pulls the tab.\nThe can opens with a refreshing fizz sound.\nHe takes his very first sip.\nHe smiles with pure joy.\nGolden sunlight fills the scene.\nEnd with a beautiful cinematic hero shot of the happy little boy still sitting beside the orange Fanta vending machine while holding the opened Fanta can.\nCAMERA\nCinematic tracking shot. Smooth dolly movement. Close-up coin insertion. Close-up facial emotions. Smooth transition. Slow-motion flying can. Close-up catch. Hero ending.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.1,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-a5b7ce03/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 橙味芬达的幸运一刻 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《橙味芬达的幸运一刻》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/c437bb4a-f97c-4c5d-bfc3-bc4e047a26e8.mp4",
+    "source": {
+      "url": "https://x.com/Sheldon056/status/2125526833785614640",
+      "author": "@Sheldon056",
+      "author_url": "https://x.com/Sheldon056",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@Sheldon056",
+      "license_url": null
+    },
+    "added_at": "2026-12-09",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者在 X 原帖标注使用 MAGI-2，模型为作者自述，未经独立核实。完整提示词来自同一作者对原帖的回复：https://x.com/Sheldon056/status/2125526839741276495",
+      "zh-CN": "作者在 X 原帖标注使用 MAGI-2，模型为作者自述，未经独立核实。完整提示词来自同一作者对原帖的回复：https://x.com/Sheldon056/status/2125526839741276495"
+    }
+  },
+  {
+    "id": "cms-837bd3c9",
+    "status": "published",
+    "title": {
+      "en": "红色雪橇冲过崩冰峡谷（制作对照）",
+      "zh-CN": "红色雪橇冲过崩冰峡谷（制作对照）"
+    },
+    "summary": {
+      "en": "COMPLETE PHOTOGRAPHIC WORLD FROM THE REBUILT NATURAL STUDIO SCENE Element1 is the NEW NATURAL-WORLD Studio motion master. Its actu…",
+      "zh-CN": "社区 MAGI-2 视频案例（@HexxRL）：红色雪橇冲过崩冰峡谷（制作对照）。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "COMPLETE PHOTOGRAPHIC WORLD FROM THE REBUILT NATURAL STUDIO SCENE\nElement1 is the NEW NATURAL-WORLD Studio motion master. Its actual geometry has been rebuilt throughout the full24seconds: a continuous uneven serac cliff with rounded vertical relief, deep physical calving cavities and ragged ledges; smoothly continuous wind-scoured terrain; naturally bounded crevasse walls; thick broken crystal shards; and merged soft turbulent powder instead of separate snow spheres. Follow THIS NEW moving video exclusively. No old primitive-wall proxy or earlier finished film is attached. Element2 is the matched photographic opening guide controlling full-world photographic finish, real ice/snow/sky light and the same sled/cargo identity.\nMaintain the natural photographic appearance throughout the ENTIRE changing camera path, including newly revealed areas after3seconds, the jump and the final basin. Render thick translucent fractured blue ice with irregular seracs and snow cornices, layered frost, granular snow and organic mountains. No rectangular flat wall panels, mesh triangles in hills, painted star icons, smooth avalanche balls, flat blue polygon projectiles, manufactured hook or box-shaped trench. The new 3D source has removed those old placeholders; do not reintroduce them. Keep the same overall cliff footprint, route, three calving-source positions and the EXACT12m gap and equal-height crossing shelves from the new video.\nEach of the THREE primary shard threats is a single recognizable coherent fractured ice mass with jagged crystalline edges, internal refraction and changing highlights, plus at most the two small companion chips already in the video. Preserve each exact trajectory, fixed impact point, rotation and gravity. The broad B may be visibly fractured but remains one broad launched threat, not a swarm of new projectiles. C keeps its curved broken-ice shape, one skip and far-side miss. Natural wall cavities and physical calving/spindrift bursts replace drawn fracture symbols. Keep merged avalanche powder behind the wall and behind the escape route, never a string of spheres or a cloud hiding the sled.\nThe validated motion is unchanged: THREE visible wall launches at2.8/5.8/15.8, THREE grounded evasive carves, ONE jump10.8–12.2, and one intact uncrewed red sled with TWO black runners, ONE graphite case and ONE taut white band. Keep every camera transform and timing. At17.4 the third shard is behind the sled in depth, with a full physical clearance; screen overlap is occlusion only, no contact, damage or impact jolt. Preserve the red beacon pass and upright escape. The image sets appearance while the full new video sets motion and geography.\n\nCreate WHITEOUT RELAY — SHARD GAUNTLET as one finished 24-second 16:9 1080p photoreal polar action shot, with native synchronized audio. Element 1 is the NEW clean Studio motion proxy, controlling camera, forward direction, lateral lanes, all three shard trajectories and dodge timing, gap geometry, jump arc, runner contacts and cargo stability. Element 2 is the NEW aligned photographic world reference, whiteout-relay-aligned-look-v3.png. It controls the finished appearance of the ENTIRE glacier wall, organic terrain, snow atmosphere, sled, cargo, light and palette. Its composition already matches the opening proxy frame. Preserve the moving proxy composition; do not freeze the still.\n\nIDENTITY AND DANGER\nExactly one compact uncrewed glossy rounded RED cargo sled, exactly TWO separate curled BLACK runners with articulated mounts, one GRAPHITE crate fixed by ONE taut WHITE transverse band. No driver, wheels, second sled or extra straps. Keep the red body, separate runner tips, crate proportions and white band identical through the whole take.\nBlue-white polar glacier, hard granular snow, dark blue crevasse and low cold sun. A long blue ice wall borders the BACK of the route and continues beyond the gap. A distant avalanche sends spreading fractures along it. Three visible fractures violently eject THREE distinct primary ice shards: long jagged spear A, broad broken crystalline slab B, irregular hooked crystal C. Up to two minor chips accompany each. Every projectile visibly originates at its wall fracture and then follows gravity and inertia. No invisible attackers, homing ice, magical lights or shards appearing from nowhere. Danger reads as a cinematic glacial collapse.\n\nEXACT ACTION AND READABLE CAUSE/EFFECT\n0–2.5s: Sled races screen right between two irregular natural blue-ice boulders; runner trails and contact shadows establish grip. Distant avalanche starts and a first background-wall fracture vents spindrift.\n2.8–5s: First fracture throws long shard A toward a FIXED center-route impact point ahead. Sled instantly carves into the nearer foreground lane. At 4.0s A strikes the original center-lane mark as sled passes at 4.3s in the near lane, at least one sled width clear. Show wall launch, flight, carve and miss; a brief plume follows impact without hiding the sled. Keep the primary shard identifiable after impact.\n5.8–8.8s: Second fracture throws broad shard B toward a FIXED point in that near lane. Sled countercarves back to CENTER, bank and snow spray reversing smoothly. At 7.2s B slams into the vacated foreground lane and slides past, at least a sled width away. Sled straightens by 8.8s. Distinct A and B remain behind; no duplicated primary shards.\n8.8–10.8s: Sled lines up for the raised crevasse lip; show both lips and the broad far shelf together. No shard obstructs its airborne route.\n10.8–12.2s: Both runners launch together. At about 10m/s the sled crosses a 12m-wide gap in one 1.4s ballistic arc, apex about 2.6m above equal-height shelves, red hull nearly level. Both runners land simultaneously at 12.2s; suspension compresses once and recovers by 13s. Crate stays rigid and band taut. Runner hiss stops in air and resumes on contact. No midair steering or hovering.\n13–15.5s: Sled accelerates toward one fixed red beacon. Behind, a small old launch-edge fragment breaks off into the gap; the far landing shelf stays sound. Third wall fracture opens visibly ahead.\n15.8–19s: Third fracture throws hooked shard C low toward a fixed CENTER-lane point. It hits ice at 16.9s, makes ONE physically caused skip, then crosses the center line. Sled makes a decisive near-lane carve and passes it at 17.4s with a full sled width clearance. C continues far-to-near across the sled's old tracks BEHIND its tail, never reversing direction or homing. Sled passes red beacon at 18.5s without contact and straightens, two runners planted.\nAt the closest third-shard pass near 17.4s, the sled may occlude part of shard C in the camera projection. This is far-side depth occlusion only: preserve the clear physical separation in the proxy, with no shard touching the hull, crate, strap or runners. No impact jolt or damage to the sled.\n19–22s: Distant avalanche billows along the background wall behind the sled. All three primary shards are behind and outside its escape line. Snow streaming past, runner flex and fast reflections sustain speed as camera reveals the open basin.\n22–24s: Red sled continues right into clear blue-white basin, crate and single white band intact, both runners visible and down. Finish in forward motion.\n\nCAMERA AND FINISH\nOne continuous flank tracking shot, initially 1.5m high and slightly ahead of the sled, looking back enough to show wall launches and lateral lane changes. Foreground lane always remains nearer camera; forward travel stays screen right. Smoothly crane to about 4m during 9–14s to show both lips throughout the jump, track closer for third dodge, then widen by 22s. No cuts, axis reversals, whip pans or random shake. Use real scale, crisp wind-blown snow, refracting blue shards, distinct launch bursts, short impact debris and weighty suspension. Keep the sled's silhouette readable. No proxy geometry, text, HUD, watermark, split-screen or graphic injury.\n\nAUDIO ON\nUrgent runner hiss, wind rush, crate hardware rattle and tightly mixed original percussion/low-string chase score. Background avalanche rumble begins around 1.5s and builds. Three distinct ice-wall cracks at 2.8, 5.8, 15.8s synchronized to the launches; rising shard whooshes follow their actual paths. Hard granular impacts at 4.0, 7.2 and 16.9s, plus one audible skip for C. Carving runner scrub and snow spray follow all three dodges. Hiss drops out at 10.8s for the airborne beat; heavy double-runner thump at 12.2s, one suspension rebound and restored hiss. Distant collapsing ice stays behind in the final run. No speech, vocals or unrelated explosions. Keep impacts and runner contacts prominent over music.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 24.0,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "5:6",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-837bd3c9/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 红色雪橇冲过崩冰峡谷（制作对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《红色雪橇冲过崩冰峡谷（制作对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/3222d83f-51eb-4193-8adb-1a6a8e039672.mp4",
+    "source": {
+      "url": "https://x.com/HexxRL/status/2127666261970600100",
+      "author": "@HexxRL",
+      "author_url": "https://x.com/HexxRL",
+      "platform": "X",
+      "published_at": "2026-12-01"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@HexxRL",
+      "license_url": null
+    },
+    "added_at": "2026-12-08",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。收录 X 原帖发布的完整制作对照视频，上半部为 MAGI-2 成片，下半部为 VidMuse Animation Studio 预演。提示词保留原帖中对应的 MAGI-2 成片段落。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。收录 X 原帖发布的完整制作对照视频，上半部为 MAGI-2 成片，下半部为 VidMuse Animation Studio 预演。提示词保留原帖中对应的 MAGI-2 成片段落。"
+    }
+  },
+  {
+    "id": "cms-e432bfdb",
+    "status": "published",
+    "title": {
+      "en": "第一视角穿越废弃城市",
+      "zh-CN": "第一视角穿越废弃城市"
+    },
+    "summary": {
+      "en": "Raw GoPro footage from an FPV racing drone, 12 seconds, vertical 9:16, one continuous flight with no cuts. Real action-camera look…",
+      "zh-CN": "社区 MAGI-2 视频案例（@Nishit_alt）：第一视角穿越废弃城市。"
+    },
+    "category": "omni-reference",
+    "tags": [
+      "cms-synced",
+      "omni-ref"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Raw GoPro footage from an FPV racing drone, 12 seconds, vertical 9:16, one continuous flight with no cuts. Real action-camera look: wide fisheye lens with strong barrel distortion, slightly overexposed bright sky with a sun flare in the upper left, mild rolling-shutter wobble on fast turns, light video compression, natural motion blur, horizon rolling through every bank. Neutral daylight white balance and natural muted colours, the look of real amateur drone footage straight from the camera.\n\nLOCATION: the exact abandoned city from the first reference image, with the same layout, buildings, colours and light. A tall slim red-brick factory chimney with an open round top stands among roofless grey concrete factory blocks with empty window frames and caved-in roofs. A gutted grey concrete high-rise with rows of open window bays stands on the left. Burnt-out rusted cars sit on dry yellow-brown grass and rubble. A green-grey river crosses the middle of the city under two collapsed rusted steel truss bridges, with rows of ruined Soviet-style apartment blocks on both banks fading to the flat horizon. Late winter, bare dry vegetation, clear blue sky with a few thin white clouds, bright low sun from the upper left casting long sharp shadows.\n\nANIMALS: two adult roe deer does exactly matching the second reference image: small slender bodies, grey-brown winter coats, cream-white rump patches, black noses with a white muzzle band, large rounded ears, no antlers, real wild fur texture.\n\nTIMELINE:\n00:00-00:03 | The drone starts high above the factory district looking down at an angle at the brick chimney, then pitches nose-down and dives fast along the chimney's brick wall, bricks rushing past close to the lens, the dry ground approaching quickly.\n00:03-00:06 | It snaps out of the dive just above the ground, propeller wash flattening the dry grass; the two roe deer grazing near the chimney bolt away across the rubble with quick bounding strides. The drone banks hard right and skims low past the burnt-out rusted cars and the walls of a roofless factory block, everything whipping by close to the camera.\n00:06-00:09.5 | It races up along the face of the gutted concrete high-rise, sunlight flickering through the open window bays, then cuts through one open window bay near the top floor, crosses the empty concrete floor between bare pillars and exits through an open window bay on the far side into open air.\n00:09.5-00:12 | A steep climb into the blue sky, one quick barrel roll with the horizon spinning through the frame, then the drone levels out high over the ruined city, the river and the collapsed bridges, holding steady for the last second.\n\nMOTION: fast, slightly imperfect hand-flown FPV piloting with hard banks, quick corrections, small overshoots, real weight and momentum. Strong parallax: near walls, cars and grass tear past while distant apartment blocks move slowly. Exposure shifts naturally between the bright sky and shaded areas.\n\nAUDIO: loud high-pitched drone motor whine rising and falling with the throttle, rushing wind, a short hollow echo inside the high-rise, hooves on rubble and rustling dry grass as the deer run, faint distant birds. No music, no dialogue.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "omni-ref",
+      "duration_sec": 11.1,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-e432bfdb/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 第一视角穿越废弃城市 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《第一视角穿越废弃城市》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/a9be04a7-4e87-40c5-afb8-ad939ccbcb5e.mp4",
+    "source": {
+      "url": "https://x.com/Nishit_alt/status/2125527574331941154",
+      "author": "@Nishit_alt",
+      "author_url": "https://x.com/Nishit_alt",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@Nishit_alt",
+      "license_url": null
+    },
+    "added_at": "2026-12-08",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者回复：https://x.com/Nishit_alt/status/2125527665046364348",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者回复：https://x.com/Nishit_alt/status/2125527665046364348"
+    }
   }
 ]

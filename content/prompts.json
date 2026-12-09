@@ -14235,5 +14235,558 @@
       "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者回复：https://x.com/Nishit_alt/status/2125527665046364348",
       "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者回复：https://x.com/Nishit_alt/status/2125527665046364348"
     }
+  },
+  {
+    "id": "cms-c93eff88",
+    "status": "published",
+    "title": {
+      "en": "雨夜咖啡馆的闪电与叫号屏（模型对照）",
+      "zh-CN": "雨夜咖啡馆的闪电与叫号屏（模型对照）"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@lanshu): 雨夜咖啡馆的闪电与叫号屏（模型对照）.",
+      "zh-CN": "社区 MAGI-2 视频案例（@lanshu）：雨夜咖啡馆的闪电与叫号屏（模型对照）。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "一镜到底写实商业级摄影，24fps自然运动模糊。\n[0–2秒] 镜头起自下雨的夜晚街头，平稳向右平移并穿过一扇正在缓缓推开的玻璃店门进入暖黄色调的小咖啡馆，玻璃门中央贴着清晰中文白字“每日手冲”和营业时间“08:30-21:00”。\n[2–4.5秒] 进店后镜头立即转为向前稳步推近并完成焦点转移（Rack Focus），清晰聚焦到吧台立柱上挂着的黑色哑光电子叫号屏，屏幕上亮着极其清晰工整的白色中文与数字：“已出餐 #042”。\n[4.5–6秒] 一名系着棕色围裙的咖啡师持托盘从屏幕前景横向走过，其肩膀与手臂在约0.6秒内完全遮挡住黑色叫号屏；几乎同一瞬间，店外落地玻璃窗外划过一道刺眼的冷白色闪电，瞬间将冷白强光同时投射在窗框、咖啡馆木质台面与玻璃器皿的反射高光上。\n[6–8秒] 咖啡师走过屏幕重新露出，闪电余晖消退、室内恢复暖黄灯光，黑色屏幕上的文字依然完整稳定地保持“已出餐 #042”毫无乱码或数字跳变。",
+    "structured_prompt": null,
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 32.3,
+      "fps": 24,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-c93eff88/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 雨夜咖啡馆的闪电与叫号屏（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《雨夜咖啡馆的闪电与叫号屏（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/dac9d972-0ca0-4f83-84a0-333e47727fa0.mp4",
+    "source": {
+      "url": "https://x.com/lanshu/status/2129969467157623154",
+      "author": "@lanshu",
+      "author_url": "https://x.com/lanshu",
+      "platform": "X",
+      "published_at": "2026-12-07"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@lanshu",
+      "license_url": null
+    },
+    "added_at": "2026-12-09",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。X 原文发布的三模型对照视频（另含 Seedance 2.5 和 HappyWan），提示词为原文中三模型共用的完整生成提示词。X 原媒体：https://video.twimg.com/amplify_video/2129950757206282241/vid/avc1/1920x1080/IQY-HokhcJGVgyxH.mp4?tag=29",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。X 原文发布的三模型对照视频（另含 Seedance 2.5 和 HappyWan），提示词为原文中三模型共用的完整生成提示词。X 原媒体：https://video.twimg.com/amplify_video/2129950757206282241/vid/avc1/1920x1080/IQY-HokhcJGVgyxH.mp4?tag=29"
+    }
+  },
+  {
+    "id": "cms-e3258047",
+    "status": "published",
+    "title": {
+      "en": "红衣球员的过人与低射（模型对照）",
+      "zh-CN": "红衣球员的过人与低射（模型对照）"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@genoneai): 红衣球员的过人与低射（模型对照）.",
+      "zh-CN": "社区 MAGI-2 视频案例（@genoneai）：红衣球员的过人与低射（模型对照）。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "足球集锦。体育场灯光下，一名红衣球员先用踩单车晃过一名防守球员，再把球从另一人胯下穿过，两段都是慢动作。随后恢复正常速度，他低射破门，球越过扑救的门将，然后张开双臂庆祝。",
+    "structured_prompt": null,
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 7.1,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "832:1251",
+      "has_audio": false,
+      "audio_mode": "silent"
+    },
+    "preview": {
+      "path": "assets/examples/cms-e3258047/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 红衣球员的过人与低射（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《红衣球员的过人与低射（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/fe291ac7-f49b-4b8d-a7cc-61888af6f4f3.mp4",
+    "source": {
+      "url": "https://x.com/genoneai/status/2129800883580158243",
+      "author": "@genoneai",
+      "author_url": "https://x.com/genoneai",
+      "platform": "X",
+      "published_at": "2026-12-07"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@genoneai",
+      "license_url": null
+    },
+    "added_at": "2026-12-09",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。原视频上半部标注 Black Falcon，下半部标注 MAGI-2；两者使用同一条提示词。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。原视频上半部标注 Black Falcon，下半部标注 MAGI-2；两者使用同一条提示词。"
+    }
+  },
+  {
+    "id": "cms-ef40ee28",
+    "status": "published",
+    "title": {
+      "en": "赌气时的拥抱（模型对照）",
+      "zh-CN": "赌气时的拥抱（模型对照）"
+    },
+    "summary": {
+      "en": "A 15-second live-action domestic comedy, filmed with a “DV 16mm tape camcorder handheld feel.” Vertical 9:16. An intimate, believa…",
+      "zh-CN": "社区 MAGI-2 视频案例（@YourAlphaMom）：赌气时的拥抱（模型对照）。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "A 15-second live-action domestic comedy, filmed with a “DV 16mm tape camcorder handheld feel.” Vertical 9:16. An intimate, believable home-video look, with natural human performances and precise visual comic timing. One continuous overhead shot.\n\nCAMERA AND IMAGE  \nAn unseen camera operator holds the camcorder directly above the bed, lens pointed straight down at the mattress throughout the shot. Two cream pillows run across the TOP of the picture. Their heads are near the top and their feet point toward the bottom. Frame the couple from their heads to their upper thighs. Their faces, forearms and the small space between their hands are all clearly visible. A sage-green quilt rests across their upper thighs.\n\nNatural hand tremor, a slightly crooked frame, a little drift followed by a small correction. During the pause before Mila reaches back, the operator makes one small, slightly clumsy optical zoom toward her offended face. The autofocus catches up a fraction late. The framing settles in time to show her hand finding his wrist and placing his palm on her robe, all in the same overhead shot. Soft, slightly blurry tape quality, faint tape noise, subtly bloomed highlights, muted contrast and realistic skin tones. Light from a warm bedside lamp falls across Mila’s cheek. Fine skin texture, believable hair and physically accurate fabric movement.\n\nMILA  \nMILA, a beautiful adult American brunette in her twenties. Long dark-brown hair worn loose, expressive eyes, feminine facial features, full glossy lips, light soft-glam makeup and small sparkling stud earrings. A slim, toned hourglass figure with a very very large, full bust, very full rounded buttocks, a narrow waist, a flat stomach, lean arms and slender legs.\n\nShe wears a short blush-pink satin wrap robe ending at mid-thigh, with a flattering low neckline and a securely tied waist belt. The opaque satin drapes over her full bust and rounded hips, clearly defining her waist and silhouette. The robe stays securely wrapped throughout. Mila lies on the RIGHT. Her loose hair fans out on the pillow behind her head, leaving her cheek and eyes visible.\n\nHER HUSBAND  \nHer adult husband, around thirty, with short sandy-brown hair and light stubble. A charcoal T-shirt and loose checked pajama trousers. He lies on the LEFT, already angled slightly toward Mila. His free forearm rests loosely on the sheet between them, within easy reach of her hand.\n\n0–3 seconds. Mila is already annoyed when the shot begins. Her arms are folded, her chin is raised a fraction, and her lips are pressed into a small pout. Her eyes are fixed on the RIGHT edge of the mattress. She lets out a short breath through her nose and turns her shoulders the rest of the way toward that edge, leaving her back to him. Her cheek sinks into the pillow. From above we can still see her profile and the set of her mouth.\n\n3–5 seconds. He glances at her, unsure what she wants. His hand stays on the sheet. Mila waits. Give the silence a full beat. When the hug still hasn’t come, her lips press together a little tighter. Her gaze stays on the empty side of the bed.\n\n5–8 seconds. Without turning her head, Mila reaches her upper hand backward along the sheet. Her fingers find his wrist by feel. In one deliberate, familiar movement, she draws his arm around her waist and places his palm flat on the pink satin at the front of her belly. She gives the back of his hand one brisk little pat. Then her pink-sleeved hand travels back to the pillow beside her chin. His bare hand stays exactly where she placed it. Hold for a beat on her face: the same indignant pout after arranging the hug herself.\n\n8–11 seconds. Now he understands. Keeping his palm on that same spot, he shifts closer until his chest touches her back and his cheek rests just behind her head. Hold the overhead picture for two full seconds. His bare forearm is clearly visible around her pink robe. Her own hands are up by her chin. The quilt is still down. He closes his eyes. Mila is still sulking.\n\n11–15 seconds. Mila catches the edge of the quilt with one hand and draws it up over both of them to their shoulders. The fabric passes over his arm while he continues holding her. She settles back against him and closes her eyes. Her lips stay slightly pursed, the corners of her mouth still turned down. Hold that expression through the final frame.\n\nQuiet bedroom ambience, one small huff, a soft rustle of satin and bedding. No dialogue, music, captions or end card.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.1,
+      "fps": 60,
+      "resolution": "1080p",
+      "aspect_ratio": "540:607",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-ef40ee28/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 赌气时的拥抱（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《赌气时的拥抱（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/5bafd362-35dd-475b-9eaa-e49a42941d8b.mp4",
+    "source": {
+      "url": "https://x.com/YourAlphaMom/status/2130043232058777903",
+      "author": "@YourAlphaMom",
+      "author_url": "https://x.com/YourAlphaMom",
+      "platform": "X",
+      "published_at": "2026-12-07"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@YourAlphaMom",
+      "license_url": null
+    },
+    "added_at": "2026-12-09",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。原视频上半部为 Seedance 2.5，下半部标注 MAGI-2；两者使用同一条提示词。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。原视频上半部为 Seedance 2.5，下半部标注 MAGI-2；两者使用同一条提示词。"
+    }
+  },
+  {
+    "id": "cms-d09a3455",
+    "status": "published",
+    "title": {
+      "en": "一剑斩开葡萄酒杯",
+      "zh-CN": "一剑斩开葡萄酒杯"
+    },
+    "summary": {
+      "en": "Multi shot edit. Shot 01 (5 seconds) : use @image1 as the starting frame. Camera slowly pushes in as a warrior on the left with th…",
+      "zh-CN": "社区 MAGI-2 视频案例（@indystryfilms）：一剑斩开葡萄酒杯。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Multi shot edit. \nShot 01 (5 seconds) : use @image1  as the starting frame. Camera slowly pushes in as a warrior on the left with the sword takes two steps closer to the man sitting by the table on the right. The man on the table picks up a wine glass and offers it to the warrior, extending his hand out towards the warrior. The warrior casually swings his sword in front of him slicing the wine glass diagonally. \nShot 02 (2 seconds) : extreme closeup slow motion shot of the wine glass getting sliced as the wine spills to the floor. \nShot 03(3 seconds) : over the shoulder shot of the man on the table with his outstretched arm holding the sliced glass. He mutters a little \"Hmmmm\" sound as he drops the leftover cut glass to the floor.\nShot 04(5 seconds) : close up over the shoulder face side profile shot of the man on the table. He speaks in a clear calm voice. Dialogue: \"You wouldn't mind if I had the last drink, would you?\" He picks up the other wine glass and brings it closer to his mouth as the sword slowly enters the frame, resting against his neck.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.1,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "dialogue"
+    },
+    "preview": {
+      "path": "assets/examples/cms-d09a3455/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 一剑斩开葡萄酒杯 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《一剑斩开葡萄酒杯》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/443628a4-c704-43ec-ad89-cb23c6062c32.mp4",
+    "source": {
+      "url": "https://x.com/indystryfilms/status/2130131375881605371",
+      "author": "@indystryfilms",
+      "author_url": "https://x.com/indystryfilms",
+      "platform": "X",
+      "published_at": "2026-12-08"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@indystryfilms",
+      "license_url": null
+    },
+    "added_at": "2026-12-09",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "视频使用 MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在同一讨论串中发布的回复：https://x.com/indystryfilms/status/2129959835542106345",
+      "zh-CN": "视频使用 MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在同一讨论串中发布的回复：https://x.com/indystryfilms/status/2129959835542106345"
+    }
+  },
+  {
+    "id": "cms-1b4a5c7d",
+    "status": "published",
+    "title": {
+      "en": "蚊子视角的潜行游戏（模型对照）",
+      "zh-CN": "蚊子视角的潜行游戏（模型对照）"
+    },
+    "summary": {
+      "en": "THE MOSQUITO HEIST — MISSION IMPOSSIBLE REFERENCE IMAGES @Image1 = Female Lead @Image2 = Environment Style: Ultra-photorealistic l…",
+      "zh-CN": "社区 MAGI-2 视频案例（@mi7_crypto）：蚊子视角的潜行游戏（模型对照）。"
+    },
+    "category": "omni-reference",
+    "tags": [
+      "cms-synced",
+      "omni-ref"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "THE MOSQUITO HEIST — MISSION IMPOSSIBLE\n\nREFERENCE IMAGES\n\n@Image1 = Female Lead\n@Image2 = Environment\n\nStyle: Ultra-photorealistic live-action footage, authentic early-2000s MiniDV consumer camcorder aesthetic, immersive insect survival game, dynamic mosquito-following perspective, humorous storytelling, realistic environmental physics, and interactive gaming HUD overlays.\nFEMALE LEAD — SITTING POSITION\n\nThe Female Lead is sitting comfortably on a seat in the Environment in a naturally relaxed position.\n\nHer left leg is naturally extended, while her right leg is slightly bent. Both feet are barefoot. Her left foot extends slightly beyond the edge of the seat, allowing its toes, heel, arch, and sole to remain naturally visible from different camera perspectives.\n\nHer clothing is naturally arranged so that her feet remain visible.\n\nHer body language is relaxed, confident, playful, and naturally expressive.\n\nLOCATION AND ENVIRONMENT\n\nFaithfully reproduce the Environment throughout the entire video.\nMOSQUITO — MAIN GAME CHARACTER\nA tiny, anatomically accurate, photorealistic mosquito with translucent wings, slender legs, a segmented body, and realistic antennae.\n\nThe mosquito remains visually consistent throughout the video. Its wings move at a believable frequency, and its flight includes natural hovering, sudden directional changes, brief landings, rapid escapes, and realistic reactions to human movement.\n\nThe mosquito behaves like the playable character in a humorous insect survival video game.\n\nDYNAMIC CAMERA ANGLES\n\nThe camera must not maintain a repetitive top-down perspective. It dynamically changes angles while following the mosquito's flight.\n\nGround-level FPV: The camera flies extremely close to the ground surface, revealing both feet and the surrounding environment.\n\nSide-profile tracking: Capture the natural shape of the entire foot from toes to heel.\n\n180-degree orbital shot: Follow the mosquito as it flies around the left foot.\n\nLow frontal angle: Reveal both feet and the Female Lead's complete sitting position.\nMacro tracking: Clearly capture the mosquito's landings, takeoffs, and bite attempts.\nRear three-quarter perspective: Reveal the heel and natural foot position.\nWide-angle reveal: Capture the Female Lead's face, upper garment, legs, and both feet within the same frame.\nCamera movements should feel imperfect and spontaneous, combining immersive insect-following perspectives with authentic consumer camcorder characteristics.\nSCENE BREAKDOWN\n0–4 Seconds — The First Attack\n\nThe video begins extremely close to the ground surface. The camera follows behind the mosquito as it rapidly approaches the Female Lead's bare feet.\n\nThe mosquito performs a semicircular flight around her left foot. The camera naturally transitions between frontal, lateral, heel, and sole perspectives.\n\nThe mosquito attempts to land, but the Female Lead unexpectedly moves her foot. The mosquito narrowly avoids a collision at the last moment and rapidly changes direction.\n\nHUD: “TARGET ACQUIRED — LEFT FOOT”\nReward: +150 XP\n\n4–8 Seconds — Heel Checkpoint\n\nThe mosquito flies alongside the Female Lead's left foot and approaches her heel.\n\nThe camera maintains a low-angle tracking perspective, capturing the complete foot and its natural position.\nThe mosquito lands briefly on the side of her heel and attempts to bite. Feeling slight irritation, the Female Lead naturally rotates her ankle and adjusts her foot position.\n\nThe mosquito immediately takes off to avoid being disturbed.\n\nHUD: “CHECKPOINT — HEEL”\nHUD: “BITE INTERRUPTED”\nReward: +250 XP\n\n8–12 Seconds — Ankle and Left Leg\n\nThe mosquito circles her left ankle before flying upward alongside her left leg.\n\nThe camera gradually pulls backward, revealing her extended left leg, both feet, clothing, and upper garment within a single composition.\n\nThe mosquito lands briefly on her lower leg. The Female Lead notices the sensation and moves her hand toward the area.\nThe mosquito rapidly escapes before her hand reaches it.\nHUD: “INCOMING HAND”\nReward: +400 XP\n\n12–17 Seconds — The Clothing Expedition\n\nThe mosquito follows the outer surface of her clothing and approaches her upper garment.\n\nThe camera captures the details and fabric textures of her clothing in macro detail.\n\nThe mosquito lands on the surface of her clothing.\n\nA gaming target scanner activates, detects the fabric, and indicates that the area is inaccessible. The mosquito immediately takes flight again.\n\nHUD: “FABRIC — NO ACCESS”\nReward: +500 XP\n17–21 Seconds — Shoulder Attack\n\nThe mosquito flies past the upper edge of her clothing and lands briefly on the Female Lead's exposed shoulder, attempting another bite.\n\nThe Female Lead casually adjusts her hair. Moving hair strands create an unexpected obstacle for the mosquito.\n\nThe mosquito narrowly avoids the moving strands and rapidly dives downward.\n\nThe camera follows its descent, transitioning naturally from the Female Lead's face to her clothing, legs, and feet.\n\nHUD: “WARNING — HAIR TORNADO”\nReward: +600 XP\n\n21–25 Seconds — The Final Chase\nThe Female Lead finally notices the mosquito and attempts to wave it away with her hand.\n\nThe mosquito narrowly avoids her moving hand before rapidly flying downward alongside her left leg.\n\nThe camera performs an imperfect orbital movement around her left foot, revealing its upper surface, side profile, and heel from different perspectives.\n\nThe Female Lead naturally adjusts the position of both feet while trying to locate the mosquito.\n\nHUD: “FINAL BOSS — HUMAN HAND”\nReward: +1000 XP\n\n25–28 Seconds — Mission Successful\n\nThe mosquito gently lands on the side of her left foot and performs a brief, realistic, non-graphic mosquito bite.\nThe camera maintains a three-quarter side perspective, allowing the mosquito and complete foot to remain clearly visible.\n\nThe mission progress indicator rapidly reaches 100%.\n\nHUD: “BITE SUCCESSFUL”\nHUD: “MISSION COMPLETED”\nReward: +2000 XP\n\n28–30 Seconds — Game Over\n\nThe Female Lead suddenly feels irritation, looks toward her foot with a naturally surprised expression, and reaches forward to wave the mosquito away.\n\nThe mosquito desperately attempts to escape.\n\nThe camera shakes abruptly, briefly loses focus, and freezes mid-flight.\nThe retro gaming interface fills the screen.\n\nGAME OVER\n\nFINAL SCORE: 4900 XP\n\nCONTINUE?\n\nCAMCORDER AESTHETIC\n\nAuthentic early-2000s MiniDV consumer camcorder footage, resembling a rediscovered home videotape recorded between 2002 and 2005.\nInclude:\nSlight handheld camera shake.\n\nImperfect and occasionally accidental framing.\n\nNatural autofocus hunting.\n\nOccasional automatic exposure pumping.\n\nMildly blown highlights.\n\nSoft digital sharpness.\n\nInterlaced-looking motion characteristics.\n\nSubtle natural motion blur.\n\nLimited dynamic range.\n\nFaded, slightly warm colors.\n\nRealistic digital sensor noise.\n\nTiny compression artifacts.\n\nOccasional accidental micro-zoom.\nImperfect automatic white balance.\nSlight lens flare when a light source in the Environment hits the lens.\nSubtle focus breathing.\nNatural camera operator mistakes.\nFaint digital tape noise.\nMild highlight bloom under the lighting of the Environment.\nDo not make the footage excessively degraded. The Female Lead's face, clothing, mosquito, and surrounding environment must remain clearly recognizable.\nThe gaming HUD should resemble an early-2000s video game interface, featuring pixel-inspired typography, simple target scanners, XP counters, warning indicators, and mission progress bars.\nREALISM\nThe most important goal is BELIEVABILITY.\nAvoid perfect symmetry, perfect lighting, perfectly smooth camera movements, hyper-sharp skin, artificial bokeh, glossy fashion photography, exaggerated facial expressions, cinematic color grading, or unnecessarily dramatic shots.\nThe Female Lead must maintain identical facial identity, hairstyle, clothing, accessories, and body proportions throughout every shot.\nHands must remain anatomically correct, with exactly five fingers on each hand. Clothing must move naturally with her body and surrounding airflow.\nObjects must remain physically consistent throughout the entire sequence.\nThe mosquito's movement must follow believable insect flight behavior rather than cartoon physics.\nAUDIO\nRaw consumer camcorder microphone audio only.\nInclude realistic environmental sounds appropriate to the Environment, such as:\n\nNatural mosquito wing buzzing.\n\nNatural outdoor ambience, when appropriate.\n\nDistant conversations, when appropriate.\n\nSubtle fabric movement.\n\nNatural breathing.\n\nGentle footsteps in the background.\n\nDistant movement sounds, when appropriate.\n\nFaint background activity appropriate to the Environment.\n\nWind occasionally hitting the microphone, when appropriate.\n\nSoft sounds of the seat moving as the Female Lead adjusts her position.\n\nNatural hand and body movements.\n\nNo music.\nNo narration.\nNo modern voice-over.\nNo cinematic sound design.\nNo exaggerated electronic gaming sound effects.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "omni-ref",
+      "duration_sec": 30.2,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "8:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-1b4a5c7d/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 蚊子视角的潜行游戏（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《蚊子视角的潜行游戏（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/47f6a219-dcc2-45e5-b1f5-00033bbc623f.mp4",
+    "source": {
+      "url": "https://x.com/mi7_crypto/status/2129437526540829073",
+      "author": "@mi7_crypto",
+      "author_url": "https://x.com/mi7_crypto",
+      "platform": "X",
+      "published_at": "2026-12-06"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@mi7_crypto",
+      "license_url": null
+    },
+    "added_at": "2026-12-09",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2，未经独立核实。保留原帖发布的 MAGI-2 与 Seedance 2.5 对照片。",
+      "zh-CN": "作者自述使用 MAGI-2，未经独立核实。保留原帖发布的 MAGI-2 与 Seedance 2.5 对照片。"
+    }
+  },
+  {
+    "id": "cms-970da26f",
+    "status": "published",
+    "title": {
+      "en": "饭桌前的手机实拍感",
+      "zh-CN": "饭桌前的手机实拍感"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@msjiaozhu): 饭桌前的手机实拍感.",
+      "zh-CN": "社区 MAGI-2 视频案例（@msjiaozhu）：饭桌前的手机实拍感。"
+    },
+    "category": "omni-reference",
+    "tags": [
+      "cms-synced",
+      "omni-ref"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "主体：@图片1 的女生，保持同一张脸、黑色高马尾、细框眼镜和黑色一字肩短上衣、深灰紧身短裤造型，用同一个人重新拍摄动态镜头，参考图不是首帧。\n场景：@图片1 的米色素墙和饭桌，16:9 横屏。\n机位：Shot 01–04、Shot 06–11 使用 @图片1 的饭桌主机位：手机放在饭桌同一个位置，低机位略仰拍，机位、高度、角度和焦距都不变。Shot 05 是一次单独的同轴脸部极近景插入，硬切进入，再硬切回 Shot 06 的原始饭桌构图；不要用推拉、变焦或重新移动手机来代替这次切镜。每个相邻 Shot 都是明确硬切，不加叠化、闪白或其他转场；远近变化主要靠她自己走近或退后。右下前景的黑碗和筷子在主机位 Shot 01–04、06–10 位置不变，Shot 05 可以完全看不到，Shot 11 硬切后已在她手里。\n音乐：原创性感 electro-funk / 2-step pop，约 90 BPM，切分鼓组、圆润弹跳低音、短促人声切片和清脆 hi-hat，欢快利落又带一点撩人的律动。Shot 01 和 Shot 02 是前奏，低音和 hi-hat 先建立律动，甩马尾落在第一个重拍；Shot 03 到 Shot 05 进入主歌，她凑近镜头时鼓点收小，只留低音和人声切片；Shot 06 和 Shot 07 退回墙前时切分鼓组满编进来；Shot 08 和 Shot 09 再凑近时保留弹跳低音；Shot 10 是最满的一段；Shot 11 前停一拍，最后一句性感 hook 收在她夹起零食向镜头展示的瞬间。Shot 05 硬切近景和 Shot 06 切回主机位落在明显重拍，其余跳剪保留原片非等长节奏。无台词、无口型。\nShot 01：远处，她站在墙前画面偏左，大腿以上入画，侧身摆臂跳了一小段，随后一甩头把高马尾甩起。\nShot 02：她从画面左边随节奏晃着肩走到中间，身体慢慢前倾凑近镜头，从半身变成胸口以上，用一根手指推了推眼镜，直视镜头微笑。\nShot 03：脸部近景，双手握拳托在下巴下，歪头一笑。\nShot 04：脸部近景，一只手在脸旁比划后搭到肩头，抿嘴看镜头，眼神俏皮。\nShot 05：硬切到同轴的脸部极近景插入，脸几乎贴到镜头，侧着头微笑，镜片一点反光，背景亮处过曝；这是独立近景，不是手机推近。\nShot 06：再硬切回 @图片1 的原始饭桌低机位，远处墙前居中，双臂一张，随即捂嘴一笑，右下黑碗和筷子恢复在原来的位置。\nShot 07：远处，她在墙前随节奏左右摆动身体，马尾跟着甩，然后双臂向两侧大幅张开，舒展地摆了一圈。\nShot 08：她走近到半身近景，一只手放在胸前、一只手扶着马尾，看镜头笑。\nShot 09：半身近景，她再压低身体凑近镜头，手放在胸前，歪头左右轻晃，最后转成侧脸笑起来。\nShot 10：远处，她侧身对着镜头跳完整的一段：身体随节奏扭动，一只手臂举过头顶再大幅甩下来，转回正面又甩一次手臂。\nShot 11：硬切后右下前景已空，黑碗已经在她左手里：她从碗里用右手筷子夹起一小块浅黄色片状、像饼干的零食，举到镜头前展示，嘴角带一点小笑；零食停在脸前，不碰嘴唇，不送入口，不咀嚼、不吞咽，只保留很轻的室内底噪和 BGM，不要碗筷碰撞声。\n所有 Shot 都是 real-time 实时速度，禁止升格慢放。\n动作惯性：舞步保持生活化和不完全对称，脚步有自然的落地和重心转移；身体尤其肩膀、上身、衣料和碎发随着惯性轻微跟动，动作之间保留一点自然余动，不编排成机械舞、不突然定格、不刻意放大身体局部。\n背景微动效：墙上人物影子随动作轻微移动，马尾随动作摆动。\n画质：抖音用户手机前置随手拍，不是舞蹈广告片。整幅持续轻微软焦，五官可辨但不锐利；马尾、手指和手臂有方向正确的动态拖影；她凑近镜头时出现对焦呼吸，镜片偶有反光，自动曝光和白平衡小幅泵动，背景亮处轻微溢出；中间调和暗部有细小随机亮度颗粒和少量逐帧变化彩噪；手机降噪局部涂抹墙面，平台压缩块，滚动快门轻微形变。720p。\n禁止：任何文字、LOGO、水印、运动品牌标识；用推拉、变焦或移动手机代替 Shot 05 的硬切近景；叠化闪白等转场特效；Shot 06 必须硬切回原始饭桌构图；Shot 11 之前碗筷离开前景或出现在她手里；Shot 11 的零食送入口、吞咽、吃下、变成面条或悬空掉落；贴近镜头时脸部变形；只拍躯干不露脸的低角度画面或身体部位局部特写；HDR、影棚精修、稳定器般平滑、无噪点；整幅重度模糊、固定颗粒贴图、满屏粗噪点。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "omni-ref",
+      "duration_sec": 25.1,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "dialogue"
+    },
+    "preview": {
+      "path": "assets/examples/cms-970da26f/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 饭桌前的手机实拍感 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《饭桌前的手机实拍感》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/3372c1b5-62b1-47e1-9bea-6630f19909b0.mp4",
+    "source": {
+      "url": "https://x.com/msjiaozhu/status/2130242307811361211",
+      "author": "@msjiaozhu",
+      "author_url": "https://x.com/msjiaozhu",
+      "platform": "X",
+      "published_at": "2026-12-08"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@msjiaozhu",
+      "license_url": null
+    },
+    "added_at": "2026-12-09",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2，未经独立核实。完整提示词来自同一作者回复 https://x.com/msjiaozhu/status/2130242310889976299 。",
+      "zh-CN": "作者自述使用 MAGI-2，未经独立核实。完整提示词来自同一作者回复 https://x.com/msjiaozhu/status/2130242310889976299 。"
+    }
+  },
+  {
+    "id": "cms-590dccc5",
+    "status": "published",
+    "title": {
+      "en": "沙发上的误会",
+      "zh-CN": "沙发上的误会"
+    },
+    "summary": {
+      "en": "15 seconds, vertical 9:16. A wordless domestic comedy in the cinematic 3D animation style of the two supplied character portraits.…",
+      "zh-CN": "社区 MAGI-2 视频案例（@TrixiHQ）：沙发上的误会。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "15 seconds, vertical 9:16. A wordless domestic comedy in the cinematic 3D animation style of the two supplied character portraits. Expressive faces, warm daylight, believable weight and natural fabric motion. Play the misunderstanding sincerely. The audience discovers his secret only in the final shot.\n\nREFERENCES\nImage 1 = the man. Preserve his face, thick dark curls, eyebrows, light stubble and build. Keep his brown blazer with rolled cuffs and white pocket square, open black shirt, silver pendant, dark trousers, brown belt, watch and white sneakers.\nImage 2 = the woman. Preserve her face, freckles, green eyes, high lavender-pink ponytail and loose curls. Keep her shimmering lilac evening gown with thin straps, thigh slit and flowing hem, her jewelry and ankle-strap heels.\nUse only these two character images. Create the room, props and camera compositions from the descriptions below. Exactly two adult characters appear.\n\nLOCATION AND VISUAL CLUE\nA cream sofa with two adjoining seat cushions in a warm, sunlit living room. A short hallway with a pale wood floor leads to a paneled front door with a brass handle. A bright garden path is visible outside.\nThe pair of briefs hidden in the sofa is vivid cherry-red lace with scalloped edges and a small red satin bow centered on the waistband. The man is already wearing a separate matching pair with an identical bow centered at the back. His blazer, shirt and trousers conceal the waistband completely until the final shot. Make the bow recognizable in both close-ups.\n\n0.00-0.85 | She spots something\nSeated eye-level two-shot. The man is on screen left, the woman on screen right, side by side. A sliver of red fabric peeks out of the cushion seam between them, beside her right thigh. She notices it, leans forward and reaches into the seam with her right hand. His eyes follow her hand.\n\n0.85-1.95 | The discovery\nTight insert on the same seam. Her thumb and forefinger pinch the red edge and draw it upward in one continuous pull. The cushions compress, then spring back as the briefs come free. The lower part unfolds under its own weight.\n\n1.95-3.40 | She looks at him\nMedium close-up over his shoulder. She catches the opposite end of the waistband with her left hand and holds the briefs open at chest height, the little bow facing camera. Keep both her eyes and the red lace visible. Her mouth parts in surprise. Then her lips press together, her brows lower and her eyes shift from the briefs to the man. She holds his gaze.\n\n3.40-5.00 | His smile gives him away\nReverse close-up of the man from her side. The red waistband is still in her hands at the lower edge of frame. He gives her a nervous smile. When she keeps staring, his smile collapses and both palms come up in a silent “wait” gesture. Hard cut as his palms reach chest height.\n\n5.00-6.70 | She packs\nTime jump. Overhead insert of an open navy-blue rolling suitcase on the hallway floor. A folded cream sweater is already inside. Her hands lay folded jeans on top. Cut to a low frontal angle as she presses the lid shut. Behind her, he leans forward with one hand extended. She keeps her eyes on the case.\n\n6.70-8.55 | She walks out\nCut forward to the case fastened and upright, handle extended. Low tracking insert of the wheels rolling across the wood. Cut to a full-length view from outside the open front door. She strides through, looking straight ahead, pulling the suitcase beside and slightly behind her so its wheels stay clear of her gown. The wheels bump over the sill. Her train slides across the threshold. He remains inside, reaching after her.\n\n8.55-9.65 | The door closes\nHis viewpoint from inside. His reaching hand is in the foreground. Beyond it, she is already on the path with her suitcase, back to camera. The door swings shut after she has fully cleared it, briefly blocking her from view before the latch clicks. His hand drops.\n\n9.65-11.45 | He breaks down\nFrontal medium-full shot from the door side, showing his face and the floor beneath his knees. Facing the closed door, he buckles and lands on both knees once. He clutches his curls, squeezes his eyes shut and opens his mouth in a wordless cry. Still kneeling, he releases his head and starts folding forward, reaching toward the floor.\n\n11.45-15.00 | The punchline\nCut behind him, matching the forward bend already in progress. Both knees remain planted. His palms meet the floor in front of him. As his back rounds and his shoulders reach forward, the rear hems of his blazer and black shirt ride up together. Just above the fastened trouser waistband, a narrow strip of cherry-red scalloped lace comes into view. At its center is the same distinctive red satin bow the woman examined on the sofa. Only the lace trim and bow are visible above the trousers. His shoulders tremble once. Ease the camera slightly closer, settle focus on the bow and hold the final composition for at least 1.5 seconds. Cut to black.\n\nSOUND AND EDIT\nQuiet room tone, a cushion creak, lace sliding against upholstery, the suitcase lid closing, small wheels rattling over the sill, a distinct door-latch click, the soft impact of his knees and a short muffled sob. Leave the final hold quiet. Clean hard cuts, natural speed, no spoken dialogue, music, captions, logos or end card.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.1,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-590dccc5/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 沙发上的误会 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《沙发上的误会》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/12372916-cf61-47b3-a1d0-71d47648f9fb.mp4",
+    "source": {
+      "url": "https://x.com/TrixiHQ/status/2130215285621719140",
+      "author": "@TrixiHQ",
+      "author_url": "https://x.com/TrixiHQ",
+      "platform": "X",
+      "published_at": "2026-12-08"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@TrixiHQ",
+      "license_url": null
+    },
+    "added_at": "2026-12-09",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2，未经独立核实。",
+      "zh-CN": "作者自述使用 MAGI-2，未经独立核实。"
+    }
   }
 ]

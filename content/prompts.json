@@ -14788,5 +14788,242 @@
       "en": "作者自述使用 MAGI-2，未经独立核实。",
       "zh-CN": "作者自述使用 MAGI-2，未经独立核实。"
     }
+  },
+  {
+    "id": "cms-b899defc",
+    "status": "published",
+    "title": {
+      "en": "从铅笔素描跃入动漫城市",
+      "zh-CN": "从铅笔素描跃入动漫城市"
+    },
+    "summary": {
+      "en": "The pencil sketch on the desk comes alive. The pencil lines start to move, ink flows into them and colors bloom across the drawing…",
+      "zh-CN": "社区 MAGI-2 视频案例（@nrvisionai）：从铅笔素描跃入动漫城市。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "The pencil sketch on the desk comes alive. The pencil lines start to move, ink flows into them and colors bloom across the drawing like spreading watercolor. The girl blinks, comes to life and leaps off the page. The camera pushes into the paper and follows her as the sketch world transforms into a full-color 2D anime city at sunset. She lands on a rooftop, crimson scarf whipping, and looks back at the camera with a smile. One continuous shot. Sound: pencil scratching, paper rustle, a whoosh, swelling orchestral music.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.2,
+      "fps": 25,
+      "resolution": "4K",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-b899defc/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 从铅笔素描跃入动漫城市 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《从铅笔素描跃入动漫城市》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/4914464c-2025-452f-a2a7-abbb0b9386fb.mp4",
+    "source": {
+      "url": "https://x.com/nrvisionai/status/2125497820518199324",
+      "author": "@nrvisionai",
+      "author_url": "https://x.com/nrvisionai",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@nrvisionai",
+      "license_url": null
+    },
+    "added_at": "2026-12-10",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自作者在原帖下的回复：https://x.com/nrvisionai/status/2125498620099326054",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自作者在原帖下的回复：https://x.com/nrvisionai/status/2125498620099326054"
+    }
+  },
+  {
+    "id": "cms-bea843e3",
+    "status": "published",
+    "title": {
+      "en": "调查船旁跃起的座头鲸（模型对照）",
+      "zh-CN": "调查船旁跃起的座头鲸（模型对照）"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@asei_ikarashi): 调查船旁跃起的座头鲸（模型对照）.",
+      "zh-CN": "社区 MAGI-2 视频案例（@asei_ikarashi）：调查船旁跃起的座头鲸（模型对照）。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "ハリウッドの海の冒険映画のような、本物の実写に見える映像。10秒を、切り替えなしの1カットで。縦（9:16）。\n\n場面：夕方に近い午後。厚い嵐の雲の下の、荒れた灰色がかった緑の外洋。左から、低い金色の日差しが雲の切れ間から差す。鋼の調査船が、3メートルのうねりを進む。甲板はぬれていて、しぶきが吹きつける。船のすぐ横の波で、イルカが跳ねている。\n\n人物：主役は、20代後半の韓国の女性。映画スターのような存在感のある、架空の人物。後ろで結んだ黒い髪、ほおに張りつくぬれた髪、紺の防水のジャケット、集中した勇敢な表情。年齢のちがう乗組員が4人、オレンジと黄色の雨具で、彼女の後に続く。\n\n動き：\n0〜3秒：彼女が、揺れる甲板を、カメラへ向かって全力で走る。長靴が海水をはね上げ、乗組員がすぐ後ろを走る。\n3〜6秒：彼女が右側の手すりに着いて、両手でつかみ、驚いて見上げる。船のすぐ横で、船と同じくらい長い、巨大なザトウクジラが、海からまっすぐ跳ね上がって、甲板の上にそびえる。体から海水が流れ落ちる。\n6〜10秒：クジラが海へ倒れこみ、白いしぶきの壁が甲板を越えていく。彼女と乗組員は、ずぶぬれで手すりにつかまり、ほっとして笑う。背びれの高いシャチの群れと、イルカの群れが、船と並んで泳ぐ。\n\nカメラ：なめらかな、ひと続きの動きを1つ。ひざの高さの低い位置から始めて、彼女の前を後ろ向きに進みながら、顔を少し寄りで映す。クジラが上がるのに合わせて上を向き、そのまま上がりながら引いて、高い空からの広い画へ。小さな船、クジラのしぶき、シャチとイルカが見える。空からの広い画で終わる。\n\n見た目：大きいセンサーの映画用デジタルカメラ、35mmのレンズ。水のしずくが付いた自然な肌。重さのある本物らしい水としぶき。自然な動きのぶれ。暖かいハイライトの、鋼のような青の色合い。細かいフィルムの粒。\n\n音：音楽なし、セリフなし。強い風、船体に当たる重い波、ぬれた鋼の上の長靴、クジラが上がる時の低い鳴き声、とどろく水しぶき、甲板に降る水、息を切らした短い笑い声。\n\n決まり：実際の速さで、スローモーションなし。画面に文字・字幕・ロゴ・透かしを入れない。黒い帯のない、縦いっぱいの画。人物は全員、架空の人物で、実在の人に似せない。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.0,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "8:5",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-bea843e3/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 调查船旁跃起的座头鲸（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《调查船旁跃起的座头鲸（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/d4c6f18b-5c65-4d4f-a714-bb26f90b142b.mp4",
+    "source": {
+      "url": "https://x.com/asei_ikarashi/status/2130618469490290983",
+      "author": "@asei_ikarashi",
+      "author_url": "https://x.com/asei_ikarashi",
+      "platform": "X",
+      "published_at": "2026-12-09"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@asei_ikarashi",
+      "license_url": null
+    },
+    "added_at": "2026-12-10",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。原视频为三模型对照，左为 MAGI-2，中为 Seedance 2.5，右为 Seedance 2.5 Flash。完整日文提示词转录自同一作者回复中的图片：https://x.com/asei_ikarashi/status/2130618469892882438",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。原视频为三模型对照，左为 MAGI-2，中为 Seedance 2.5，右为 Seedance 2.5 Flash。完整日文提示词转录自同一作者回复中的图片：https://x.com/asei_ikarashi/status/2130618469892882438"
+    }
+  },
+  {
+    "id": "cms-7e129483",
+    "status": "published",
+    "title": {
+      "en": "赛博雨夜的摩托漂移（模型对照）",
+      "zh-CN": "赛博雨夜的摩托漂移（模型对照）"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@shitunote): 赛博雨夜的摩托漂移（模型对照）.",
+      "zh-CN": "社区 MAGI-2 视频案例（@shitunote）：赛博雨夜的摩托漂移（模型对照）。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "25 秒，16:9，1080p，25fps，一镜到底跟拍。一台黑色赛博朋克摩托，轮圈带蓝色霓虹光，在雨夜反光的赛博城区漂移过弯，骑手大幅度压车，水花飞溅，湿路面反射霓虹招牌。电影感运动拖影，体积雾，雨丝，低角度动态跟拍。原生同步音频：引擎轰鸣、轮胎摩擦声、雨水击打金属。约束：摩托结构不变，骑手人体稳定，霓虹反光贴合曲面，物体不凭空闪现消失。",
+    "structured_prompt": null,
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 25.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "8:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-7e129483/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 赛博雨夜的摩托漂移（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《赛博雨夜的摩托漂移（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/ed1cc3e3-525c-48f3-b20f-72a423089a18.mp4",
+    "source": {
+      "url": "https://x.com/shitunote/status/2127212304790085937",
+      "author": "@shitunote",
+      "author_url": "https://x.com/shitunote",
+      "platform": "X",
+      "published_at": "2026-11-30"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@shitunote",
+      "license_url": null
+    },
+    "added_at": "2026-12-09",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 模型归属为作者自述，未经独立核实。X 原视频为同一提示词的双模型对照，上方为 MAGI-2，下方为 Seedance 2.5。",
+      "zh-CN": "MAGI-2 模型归属为作者自述，未经独立核实。X 原视频为同一提示词的双模型对照，上方为 MAGI-2，下方为 Seedance 2.5。"
+    }
   }
 ]

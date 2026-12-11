@@ -2,8 +2,8 @@
   "collection": "magi2_materials",
   "cms_base_url": "https://raphael-cms.colorepistle.com",
   "media_base_url": "https://awesome.raphael.app/materials/",
-  "synced_at": "2026-12-11T16:01:46Z",
-  "total_cms_records": 204,
+  "synced_at": "2026-12-11T20:01:57Z",
+  "total_cms_records": 205,
   "id_map": {
     "014fb4e5-3d96-4838-b822-02dd9a0c5c5b": "cms-014fb4e5",
     "01ab7bf0-2858-48db-8bf9-e59a54e84bac": "cms-01ab7bf0",
@@ -76,6 +76,7 @@
     "5bf15e3a-035f-4b09-9cf8-914cb8147370": "cms-5bf15e3a",
     "5fc01881-4e15-4233-9fd7-fd1c15c9349a": "cms-5fc01881",
     "6094b16a-7163-4149-971a-8d94e17d96f7": "bangkok-night-market-cel-anime",
+    "62e86d09-0f2c-4fc6-accb-0d965a06686d": "cms-62e86d09",
     "65f4e52b-290f-4467-b19c-de698125ed06": "cms-65f4e52b",
     "68f92871-eaca-4383-8294-ed1135ae174a": "cms-68f92871",
     "6909aebb-e477-49e2-9f61-4e861cb583b8": "cms-6909aebb",

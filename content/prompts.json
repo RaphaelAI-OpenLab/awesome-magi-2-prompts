@@ -15025,5 +15025,324 @@
       "en": "MAGI-2 模型归属为作者自述，未经独立核实。X 原视频为同一提示词的双模型对照，上方为 MAGI-2，下方为 Seedance 2.5。",
       "zh-CN": "MAGI-2 模型归属为作者自述，未经独立核实。X 原视频为同一提示词的双模型对照，上方为 MAGI-2，下方为 Seedance 2.5。"
     }
+  },
+  {
+    "id": "cms-95624f4c",
+    "status": "published",
+    "title": {
+      "en": "老灯塔看守人的四镜头角色设定片",
+      "zh-CN": "老灯塔看守人的四镜头角色设定片"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@maxescu): 老灯塔看守人的四镜头角色设定片.",
+      "zh-CN": "社区 MAGI-2 视频案例（@maxescu）：老灯塔看守人的四镜头角色设定片。"
+    },
+    "category": "dialogue-lip-sync",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "写实",
+      "角色设定"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "# global_caption\ncore_caption:一段15秒的写实视频角色设定片，共4个镜头，身穿藏青色连帽油布外套、头戴灰色针织帽的老灯塔看守人在纯色无缝中灰色摄影棚背景前走到站位、转身、活动、展示面部并匆忙横穿画面，情绪从疲惫的平静过渡到恐惧，再到冷峻的决心。\nformat_and_structure:15秒，16:9，实时运动。4个镜头以硬切相连，剪辑点位于5.0秒、9.0秒和12.0秒。\nnarrative_and_emotional_design:他走到站位，原地转一整圈，随后裹紧外套，回头看向肩后，接着面部从疲惫的平静变为睁大双眼的恐惧，再变为冷峻的决心，最后他以老人僵硬的跑姿匆忙横穿画面，并回头看向镜头；情绪由他的眼睛、呼吸和微驼的姿态承载。\nvisual_design:写实数字电影质感，自然清晰的细节；由中灰色背景、深藏青色油布、蓝灰色羊毛、棕色羊毛和黑色橡胶组成的中性色调，反差柔和，克制的饱和度；主光是来自左前方的一个大面积柔光光源，柔和均匀，右侧有柔和补光，后方有一道淡淡的轮廓光；中等景深，让他在纯色背景前完全清晰；清晰可见的饱经风霜的皮肤、灰白的胡须、上蜡的油布和针织羊毛。\naudio_design:安静的摄影棚底噪；他的靴子踩在哑光地面上的声音、硬挺油布外套的吱嘎声和他粗重的呼吸声；无音乐；无对白。\ncontinuity_requirements:身穿藏青色连帽油布外套、头戴灰色针织帽的老灯塔看守人在每个镜头中保持其条目中写明并在Image 1中显示的面孔、胡须、体型、帽子、外套、长裤和靴子 | 纯色无缝中灰色摄影棚背景和左前方的主光在每个镜头中保持一致 | 画面中只有他一个人，双手始终空着 | 四肢、面孔和双手在每次运动和剪辑中保持形状\n# reference_bank\n## reference_bank1\nreference_identifier:ref_keeper\nreference_type:character\nlabel:老灯塔看守人\nrole:这段设定片的唯一主体。Image 1 控制ref_keeper的胡须、帽子、外套、长裤、靴子和体型，即Image 1左半边的老人；忽略其暴风雨背景、光线、提灯和姿势，他在Image 1中大半背对镜头，所以他的面孔以这段文字为准。\ndescription:身穿藏青色连帽油布外套、头戴灰色针织帽的老灯塔看守人\nappearance_or_design:一名七十多岁、饱经风霜的男子，脸庞宽阔，皱纹很深，鼻头泛着红色血丝，浓密的灰色眉毛下是一双浅蓝色眼睛，留着浓密而凌乱的灰白络腮胡；灰白的长发从一顶蓝灰色针织羊毛帽下露出来；身穿一件深藏青色上蜡油布长外套，兜帽垂在背后，纽扣扣到胸口，下摆过膝；棕色羊毛长裤塞进黑色橡胶靴里；体格微驼但结实；这是他在0.0秒时的样子。\n## reference_bank2\nreference_identifier:ref_studio\nreference_type:setting\nlabel:摄影棚\nrole:一个中性的空间，只展示这位老人，让设定片只承载他的外貌和动作。\ndescription:纯色无缝中灰色摄影棚背景\nappearance_or_design:前景：哑光中灰色地面无缝地向上弯曲连接背景；背景：同样均匀的中灰色；左前方一个大面积柔光光源，右侧柔和补光，后方一道淡淡的轮廓光；空间里除了他空无一物。\n# shot_timeline\n## shot_timeline1\nshot_identifier:shot_01_turnaround\ntime_range_seconds:0.0 | 5.0\nscene_reference_identifier:ref_studio\nshot_caption:身穿藏青色连帽油布外套、头戴灰色针织帽的老灯塔看守人站在纯色无缝中灰色摄影棚背景前；他向前走到站位，原地转一整圈；结束时他面向摄影机，自然呼吸，双臂自然垂在身侧。\ncamera_lighting_and_composition:正面平视全景，Sony VENICE 2搭配ZEISS Supreme Prime 35mm定焦，光圈T4，固定机位；他从帽子到靴子的全身位于画面中央，头顶和脚下留出均匀空间；焦点对准他的脸，并在转身过程中始终跟住他；左前方的大面积柔光主光均匀地照亮他，右侧的柔和补光让暗部清晰可读，后方淡淡的轮廓光把他的肩膀和兜帽与背景分开；自然的肤色，清晰可见的油布、羊毛和橡胶纹理。\nmotion_and_physical_logic:0.4秒时他左脚先迈出，沉重地向前走两步，1.4秒时停在站位上。1.7秒时他开始用小心的小步原地顺时针转一整圈，2.5秒时露出右侧面，3.3秒时露出垂着兜帽的背面，4.0秒时露出左侧面，4.7秒时重新面向正面。转身时长外套微微摆动，随后落回贴着靴子。他的胸口随呼吸起伏，目光在房间里移动。\nreference_identifiers:ref_keeper | ref_studio\naudio_event_identifiers:audio_room_tone | audio_boots_turn\n## shot_timeline2\nshot_identifier:shot_02_gesture\ntime_range_seconds:5.0 | 9.0\nscene_reference_identifier:ref_studio\nshot_caption:切至身穿藏青色连帽油布外套、头戴灰色针织帽的老灯塔看守人站在站位上的中景；他把外套在胸前裹紧，把帽子往下拉，回头看向左肩后方；结束时他看向镜头，自然呼吸。\ncamera_lighting_and_composition:正面平视中景，Sony VENICE 2搭配ZEISS Supreme Prime 50mm定焦，光圈T2.8，手持轻微漂移，轻微而平稳，从腰部以上取景，帽子位于画面上方三分之一附近；焦点对准他的眼睛；左前方的主光柔和地塑造他布满皱纹的脸，右侧柔和补光，帽子和外套肩部有淡淡的轮廓光；灰色背景在他身后柔和地虚化。\nmotion_and_physical_logic:5.4秒时他双手抓住外套两侧，在胸前裹紧。6.0秒时他用右手把针织帽往下拉，盖住耳朵。6.6秒时他转动头部和肩膀，回头看向左肩后方，保持呼吸，7.8秒时转回正面。整个过程中他眨眼，胡须随每次呼吸微动，胸口持续起伏。\nreference_identifiers:ref_keeper | ref_studio\naudio_event_identifiers:audio_room_tone | audio_coat_creak\n## shot_timeline3\nshot_identifier:shot_03_face\ntime_range_seconds:9.0 | 12.0\nscene_reference_identifier:ref_studio\nshot_caption:切至身穿藏青色连帽油布外套、头戴灰色针织帽的老灯塔看守人的特写；他的面部从疲惫的平静变为睁大双眼的恐惧，再变为冷峻的决心；结束时他看向镜头，自然呼吸。\ncamera_lighting_and_composition:左前方平视特写，Sony VENICE 2搭配ZEISS Supreme Prime 85mm定焦，光圈T2.8，固定机位；他的脸从帽檐到胡须充满画面；焦点精准对准他的眼睛；左前方的主光在他脸颊深深的皱纹上形成柔和的阴影边缘，右侧柔和补光，两只浅蓝色眼睛里各有一个小小的眼神光；清晰可见的饱经风霜的皮肤、灰白的眉毛和胡须以及帽子的针织纹理。\nmotion_and_physical_logic:9.3秒时他呼出一口气，沉重的眼皮微微垂下，带着疲惫的平静。10.0秒时他的双眼睁大，眉毛扬起，嘴在胡须里张开，呼吸变快。11.2秒时他眯起眼睛盯着镜头，双唇紧抿，下颌收紧。11.6秒时他眨一次眼，鼻翼随每次呼吸张合。\nreference_identifiers:ref_keeper | ref_studio\naudio_event_identifiers:audio_room_tone | audio_breath_close\n## shot_timeline4\nshot_identifier:shot_04_hurry\ntime_range_seconds:12.0 | 15.0\nscene_reference_identifier:ref_studio\nshot_caption:切至身穿藏青色连帽油布外套、头戴灰色针织帽的老灯塔看守人的右侧面中景；他以老人僵硬的跑姿从画面左侧匆忙跑到右侧并停下；他把头转向摄影机，结束时大口喘气，目光落在镜头上。\ncamera_lighting_and_composition:右侧面平视中景，Sony VENICE 2搭配ZEISS Supreme Prime 50mm定焦，光圈T2.8，以他的速度向右横移，平稳，让他保持在画面中央，膝盖以上取景；焦点对准他的脸；左前方的主光此时从他身后照来，在帽子和外套上形成柔和的轮廓光，柔和补光照亮他的侧脸；纯灰色背景在他身后。\nmotion_and_physical_logic:12.2秒时他左脚先迈出，身体前倾，快步走起来。12.7秒时他转为僵硬笨重的小跑，手肘用力摆动，长外套在靴子周围翻飞。14.0秒时他用三步沉重的步子放慢，14.3秒时双脚站稳。14.5秒时他把头转向摄影机，肩膀随着粗重的呼吸起伏直到结束。\nreference_identifiers:ref_keeper | ref_studio\naudio_event_identifiers:audio_room_tone | audio_boots_run\n# audio_event_timeline\n## audio_event_timeline1\naudio_event_identifier:audio_room_tone\nevent_type:ambient\ntime_range_seconds:0.0 | 15.0\nsource_reference_identifier:ref_studio\naudio_caption:安静干燥的摄影棚底噪，非常低且平稳。\nsynchronization_note:在5.0秒、9.0秒和12.0秒的剪辑处保持连续。\n## audio_event_timeline2\naudio_event_identifier:audio_boots_turn\nevent_type:foley\ntime_range_seconds:0.4 | 4.7\nsource_reference_identifier:ref_keeper\naudio_caption:厚重的橡胶靴踩在哑光摄影棚地面上的声音：先是两步缓慢的脚步，然后是转身时细碎的挪步声。\nsynchronization_note:每一步都落在ref_keeper脚部可见的着地动作上；最后一步落在4.7秒。\n## audio_event_timeline3\naudio_event_identifier:audio_coat_creak\nevent_type:foley\ntime_range_seconds:5.4 | 8.0\nsource_reference_identifier:ref_keeper\naudio_caption:上蜡油布硬挺的吱嘎声和摩擦声，以及羊毛轻柔的拖拽声。\nsynchronization_note:跟随他5.4秒时拉外套的双手、6.0秒时拉帽子的手和6.6秒时的转身。\n## audio_event_timeline4\naudio_event_identifier:audio_breath_close\nevent_type:foley\ntime_range_seconds:9.3 | 12.0\nsource_reference_identifier:ref_keeper\naudio_caption:贴近麦克风的老人呼吸声：一次缓慢的呼气，一次受惊的急促吸气，然后是粗重而平稳的呼吸。\nsynchronization_note:呼气落在9.3秒，急促吸气落在10.0秒，从11.2秒起是平稳的呼吸。\n## audio_event_timeline5\naudio_event_identifier:audio_boots_run\nevent_type:foley\ntime_range_seconds:12.2 | 15.0\nsource_reference_identifier:ref_keeper\naudio_caption:厚重的橡胶靴在哑光地面上砰砰地跑起来，三步放慢的脚步和粗重的喘息。\nsynchronization_note:每一步都落在ref_keeper脚部可见的着地动作上；脚步在14.3秒结束，喘息声持续到结尾。\ngeneration_requirements:参考锁定：ref_keeper的胡须、帽子、外套和靴子与Image 1一致，面孔以这段文字为准 | 剪辑点：3个，分别位于5.0秒、9.0秒和12.0秒 | 台词：0句。音乐：无：全程没有背景音乐，没有配乐，没有旋律，没有乐器，没有歌声，没有对白；只保留画面中事物发出的同期声 | 画面可见文字：0处；不出现字幕、标志、水印或任何可读文字 | 画面中只有一个人，双手空着 | 面部皮肤干净，没有疤痕、伤口或痣 | 写实真人实拍 | 结尾停在他仍在呼吸的脸上，不淡出，不切黑",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "dialogue"
+    },
+    "preview": {
+      "path": "assets/examples/cms-95624f4c/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 老灯塔看守人的四镜头角色设定片 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《老灯塔看守人的四镜头角色设定片》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/1363e548-fd70-4803-8115-658699799164.mp4",
+    "source": {
+      "url": "https://x.com/maxescu/status/2125982339696099331",
+      "author": "@maxescu",
+      "author_url": "https://x.com/maxescu",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@maxescu",
+      "license_url": null
+    },
+    "added_at": "2026-12-11",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者在关联讨论中的自述，未经独立核实。完整提示词来自同一作者的关联回复：https://x.com/maxescu/status/2126019685560844784 。模型说明见 https://x.com/maxescu/status/2125963466670260487 。",
+      "zh-CN": "MAGI-2 为作者在关联讨论中的自述，未经独立核实。完整提示词来自同一作者的关联回复：https://x.com/maxescu/status/2126019685560844784 。模型说明见 https://x.com/maxescu/status/2125963466670260487 。"
+    }
+  },
+  {
+    "id": "cms-1e3de6a6",
+    "status": "published",
+    "title": {
+      "en": "隔离区巨兽失控（三模型对照）",
+      "zh-CN": "隔离区巨兽失控（三模型对照）"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@caravfxaigc): 隔离区巨兽失控（三模型对照）.",
+      "zh-CN": "社区 MAGI-2 视频案例（@caravfxaigc）：隔离区巨兽失控（三模型对照）。"
+    },
+    "category": "sfx-ambience",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "院线怪兽大片 35mm 变形宽银幕电影实拍质感，顶级院线级高动态范围光影、细腻胶片颗粒、厚重体积烟尘，满屏高饱和橙红烈火与冷蓝神秘宇宙能源的极致冷暖对撞，全程极度真实的贴身手持第一人称视角（POV），严禁切第三人称拍主角脸，严禁任何背景音乐或交响乐，绝无廉价塑料 CG 感。全片 45 秒采用极度凌厉的好莱坞惊悚灾难片剪辑节奏：前段高频短促快切堆叠失守混乱，中段爆发硬切甩飞大爆炸，后段骤然放慢仰拍巨物吸能变异，结尾高频快切至核爆级纯白闪白收尾。开场 0 到 13 秒急促快切（1.5 秒一镜）：深夜被铁丝网、探照灯塔、军用装甲车与科研设施严密封锁的秘密研究隔离区已彻底失守，红蓝警示灯疯狂旋转、大批科研人员与士兵在火光浓烟中尖叫后撤，装甲车炮火密集扫射；手持电影镜头在炮火碎石中贴身狂奔并急促变焦拉向基地中央收容装置——里面一块神秘宇宙能源核心正剧烈脉动并炸出刺眼冷蓝高压电弧；硬切近景，一头几十米高、覆盖焦黑龟裂重甲与森冷骨刺的变异巨型毒蝎怪兽顶着密集炮火步步逼近能源，锯齿巨螯硬生生将阻挡的军用油罐车凌空夹爆掀起冲天火球，燃烧碎片与火星狠狠冲向镜头，毒蝎击退一切阻拦正伸出巨螯抓向宇宙能源。13 到 26 秒进入终极反转爆发硬切：千钧一发之际大地剧震，毒蝎身后滚滚浓烟中猛然探出一只体型庞大数倍、布满焦黑粗粝重甲与狰狞巨爪的终极巨兽大手，闪电般一把死死攥住巨型毒蝎的整个头部；高频凌厉快切（约 1 秒连切）：巨手猛然发力将拼命挣扎的毒蝎像玩具般凌空提起狠狠甩飞 → 远景跟拍巨型毒蝎划破夜空重重砸进远处林立的科研塔架与重型设备群，瞬间引发毁天灭地的连环超级大爆炸，遮天蔽日的高饱和橙红火球照亮黑夜，滚烫气浪与碎石扑脸冲镜将拍摄者震倒。26 到 37 秒剪辑节奏骤然放慢形成极致窒息压迫：拍摄者躲在燃烧残骸后急促喘息，颤抖的镜头缓慢仰拍——漫天浓烟与冲天火海逆光中，那头比毒蝎庞大数倍的终极泰坦巨兽（绝无发光卡通眼，仅见遮天蔽日的漆黑狰狞轮廓与压迫感巨躯）缓缓破烟显现，迈步逼近中央装置；特写镜头里巨兽俯身将巨爪按向神秘宇宙能源，狂暴刺眼的冷蓝白炽能量洪流与密集电弧瞬间顺着巨爪狂涌进巨兽全身，它漆黑龟裂的体表裂纹疯狂亮起耀眼蓝白强光、装甲与骨刺在剧烈抽搐中撕裂增生继续恐怖变异，周围碎石失重悬浮。37 到 45 秒能源过载高频凌厉快切（0.8 秒连切）：能源骤然过载失控 → 巨兽发觉不对劲仰天发出震碎耳膜的痛苦惊恐咆哮、剧烈挣扎试图甩开狂暴能量，全身裂纹爆射出刺眼白炽光束 → 能量彻底过载大爆炸，一道毁天灭地、极致耀眼的纯白强光冲击波瞬间从巨兽体内轰然爆发，如海啸般极速吞噬整个基地与镜头，最终整个画面彻底陷入极致刺眼的纯白闪白收尾。全程杜比院线级纯现场真实音效（无任何配乐），在画面彻底闪白的刹那骤然归于死寂：急促喘息、人群尖叫、警报声、密集炮火、巨甲撕裂、连环超级爆炸轰鸣、高压能源过载尖啸与毁天灭地的白光爆裂声。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 98.2,
+      "fps": 30,
+      "resolution": "720p",
+      "aspect_ratio": "3:4",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-1e3de6a6/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 隔离区巨兽失控（三模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《隔离区巨兽失控（三模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/22015349-a265-49aa-b4aa-42e7ee61533a.mp4",
+    "source": {
+      "url": "https://x.com/caravfxaigc/status/2130004360344293686",
+      "author": "@caravfxaigc",
+      "author_url": "https://x.com/caravfxaigc",
+      "platform": "X",
+      "published_at": "2026-12-07"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@caravfxaigc",
+      "license_url": null
+    },
+    "added_at": "2026-12-11",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2，模型未经独立核实。原帖视频为 HappyWan、Seedance 2.5 与 MAGI-2 的同提示词对照；保留 X 发布的完整对照视频。最高画质 MP4 超过 50 MB，采用限制内画质最高的 720 × 960 原始 MP4。完整提示词取自作者回复：https://x.com/caravfxaigc/status/2130005063720653127",
+      "zh-CN": "作者自述使用 MAGI-2，模型未经独立核实。原帖视频为 HappyWan、Seedance 2.5 与 MAGI-2 的同提示词对照；保留 X 发布的完整对照视频。最高画质 MP4 超过 50 MB，采用限制内画质最高的 720 × 960 原始 MP4。完整提示词取自作者回复：https://x.com/caravfxaigc/status/2130005063720653127"
+    }
+  },
+  {
+    "id": "cms-cb7cfa17",
+    "status": "published",
+    "title": {
+      "en": "赛博雨夜的摩托追击（三模型对照）",
+      "zh-CN": "赛博雨夜的摩托追击（三模型对照）"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@liyue_ai): 赛博雨夜的摩托追击（三模型对照）.",
+      "zh-CN": "社区 MAGI-2 视频案例（@liyue_ai）：赛博雨夜的摩托追击（三模型对照）。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "【全局拍摄设定】\n16:9横版，30秒，IMAX级超写实赛博朋克科幻动作电影，Photorealistic Cyberpunk Cinematography，High-Speed Tracking Shot，Seamless Camera Movement，Bullet Time，Physically Based Rendering，Volumetric Lighting。\n\n全程采用伪一镜到底的连续虚拟摄影，禁止明显切镜、跳帧、空间重置。镜头速度随剧情变化，形成极速运动、极慢动作、极速拉远的强烈节奏反差。\n\n【人物与核心资产】\n车手为一名28岁成年东方男性，五官硬朗，眼神冷静锐利，身穿黑色防水机车战术服、黑色皮质手套，佩戴带透明深色面罩的全包式机械头盔。参考[雨夜追击5]\n\n机车为重型黑色赛博朋克摩托，宽厚轮胎、低重心车身、哑光碳纤维外壳、裸露金属机械结构、红色贯穿式尾灯。全程保持车身结构、轮胎尺寸、机械部件及车手服装一致。\n\n警用无人机采用黑色三旋翼重型机械结构，底部配备红色扫描装置。\n\n【场景与光影】\n未来赛博朋克都市，深夜暴雨，高架公路穿梭于密集摩天建筑之间。湿润柏油路面具有真实镜面反射，红蓝霓虹灯、车辆灯光、全息广告与建筑窗光相互交织。\n\n雨夜画面具有丰富暗部细节，避免过暗和单一蓝色罩染。雨滴、水花、金属、玻璃、湿润皮革均具有真实物理材质表现。\n\n00:00–00:05｜极速入场，参考[雨夜追击1]\n18mm超广角，镜头距离湿润路面仅20厘米，沿高架公路高速向前飞驰。参考\n\n一辆重型黑色机车从镜头左后方呼啸而过，宽厚轮胎碾压积水，掀起具有透明折射效果的大量水花。\n\n镜头立即加速追赶机车，贴近后轮右侧同步前进。路面红蓝霓虹倒影快速向后掠过，城市灯光形成自然方向性运动模糊，机车主体保持清晰。\n\n音效：低沉引擎轰鸣、暴雨冲刷、轮胎破水声、高速空气呼啸声。\n\n00:05–00:10｜连续升降环绕，参考[雨夜追击2]\n镜头保持追踪同一辆机车，从后轮低机位平滑升高，沿机车右侧完成连续180度弧形环绕，最终抵达机车正前方，倒退式跟拍。参考\n\n车手身体压低，双手紧握车把，在高架桥车流之间高速穿梭，完成连续S形变道。车身倾斜方向、车轮转向与实际运动轨迹一致。\n\n两架警用无人机从后方雨幕中迅速逼近，红色警示灯透过雨雾闪烁。\n\n00:10–00:14｜极限追击，参考[雨夜追击3]\n镜头由正面跟拍平滑移动至机车右前方，保持低角度运动。参考\n\n两架无人机降低飞行高度，底部投射红色网格扫描激光，从后向前扫过机车、车辆和湿滑路面。\n\n车手迅速避开前方车辆，抬眼发现远处道路中断，瞳孔骤然收缩，眉头压低，下颌绷紧，神情由冷静转为高度警觉。\n\n高架桥尽头的断裂护栏逐渐进入画面。\n\n音效：无人机旋翼高速转动、电子扫描声、引擎转速急剧升高。\n\n00:14–00:18｜极限侧滑甩尾，参考[雨夜追击4]\n车手突然压低身体，紧急制动并操控机车横向侧滑。参考\n\n机车后轮向侧方甩出，整台机车形成大幅度倾斜滑行姿态，完成经典科幻机车式紧急甩尾。\n\n轮胎在湿润路面留下连续弧形摩擦痕迹，大量水雾从后轮迸发。底部金属护板短暂接触地面，迸射出密集的橙金色火星。\n\n镜头顺着机车滑行方向同步横移，运动速度由正常速度迅速降低至子弹时间。\n\n雨滴、水花和火星同时呈现清晰独立的空间层次。\n\n00:18–00:22｜子弹时间·人物特写，参考[雨夜追击5]\n\n时间进入约10%速度的极慢动作状态。\n\n镜头沿机车前方连续推进，从车辆中景过渡至车手头部近景。\n\n机车完成制动并恢复直立，车手一只脚稳稳支撑地面，左手保持握住车把，右手推起头盔透明面罩。\n\n面罩逐渐露出车手真实面容，眼睛直视前方，呼吸沉重，眉头紧锁，嘴唇紧闭，表现出高度警觉但没有慌乱的情绪。参考\n\n数颗透明雨滴悬浮于车手面前，橙色火星在背景缓慢划过，红蓝霓虹映照在湿润的面部与头盔表面。\n\n音效逐渐低沉拉长，突出心跳、呼吸和低频机械震动。\n\n00:22–00:26｜穿越雨滴·极速拉远，参考[雨夜追击6]\n\n镜头继续向前推进，一颗悬浮在车手面前的大雨滴逐渐充满整个画面。\n\n利用水滴内部的折射、变形与短暂遮挡完成无感转场。\n\n镜头从水滴中穿出，时间恢复正常速度，摄影机迅速向后、向上拉远，展现机车停在高架断桥边缘的完整空间。\n\n机车前轮距离断桥边缘约一米，桥下是深不见底的未来都市街区。远处第三架警用无人机从建筑之间飞来。参考\n\n00:26–00:30｜巨物压迫·终局对峙，参考[雨夜追击7]\n\n镜头继续拉远至超广角全景，最终形成具有强烈尺度反差的电影级构图。\n\n车手与黑色机车位于画面下方，暴雨中的断桥前方矗立一幅百米高的巨型全息广告影像，蓝白色光芒透过雨幕照亮整个空间。\n\n三架警用无人机从不同方向汇聚，在车手头顶形成三角形包围阵列，红色扫描光束投射在机车周围。\n\n车手缓缓抬头，眼神坚定，毫无退缩。\n\n镜头逐渐停止运动，定格于渺小车手、悬空无人机、断裂高架桥与巨大全息影像构成的压迫性对峙画面。参考\n\n音效：暴雨、无人机低频轰鸣、电流杂音、远处城市雷鸣。\n\n【全局负面约束】\n\n禁止切镜跳轴、场景瞬移、道路结构突变、机车变形、车轮几何结构扭曲、机械零件消失、无人机无故增减、人物换脸、头盔穿模、肢体畸形、手指错误、水花反重力、火星与雨滴融合成噪点、霓虹严重过曝、背景过度模糊、廉价游戏CG质感。无字幕、无水印。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-cb7cfa17/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 赛博雨夜的摩托追击（三模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《赛博雨夜的摩托追击（三模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/ee942476-97f9-47d2-bd34-d295a932a792.mp4",
+    "source": {
+      "url": "https://x.com/liyue_ai/status/2130283000298697092",
+      "author": "@liyue_ai",
+      "author_url": "https://x.com/liyue_ai",
+      "platform": "X",
+      "published_at": "2026-12-08"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@liyue_ai",
+      "license_url": null
+    },
+    "added_at": "2026-12-10",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 型号为作者自述，未经独立核实。原帖视频为三模型同提示词对照，最下方明确标注为 MAGI-2，保留 X 发布的完整对照视频。完整提示词来自作者回复 https://x.com/liyue_ai/status/2130283005537292636",
+      "zh-CN": "MAGI-2 型号为作者自述，未经独立核实。原帖视频为三模型同提示词对照，最下方明确标注为 MAGI-2，保留 X 发布的完整对照视频。完整提示词来自作者回复 https://x.com/liyue_ai/status/2130283005537292636"
+    }
+  },
+  {
+    "id": "cms-db19eea5",
+    "status": "published",
+    "title": {
+      "en": "出差归来时的门口迎接",
+      "zh-CN": "出差归来时的门口迎接"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@nicebabycat): 出差归来时的门口迎接.",
+      "zh-CN": "社区 MAGI-2 视频案例（@nicebabycat）：出差归来时的门口迎接。"
+    },
+    "category": "dialogue-lip-sync",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "竖屏 9:16，写实手机实拍质感，单个连续镜头，不切镜头，机位全程固定。\n\n人物：@Image1 里的成年女性，脸、深棕色披肩长发和空气刘海与照片完全一致，不戴眼镜，瞳色为自然的深棕色，穿照片里的白色罗纹针织开衫短上衣。\n\n机位与构图：男友第一视角的高角度俯拍，中近景。她跪坐在地面上，双手自然交叠放在两膝之间，仰头直视上方的镜头，脸位于画面中上部，肩膀和手臂在画面中下部。\n\n场景与光线：室内，深色近乎全黑的背景，地面是深色地毯；一束柔和的正面顶光照亮她的脸和上半身，周围自然暗下去。\n\n时间线（共 7 秒）：\n0–1 秒：她仰头看着镜头，表情平静，眼神专注。\n1–3 秒：她跟着音乐节拍闭上眼睛，微微一笑，头轻轻左右晃动。\n3–7 秒：她重新睁开眼仰视镜头，嘴角保持浅浅的微笑，姿势基本不动，只有自然的呼吸和眨眼。\n\n声音：轻快的电子节拍背景音乐，没有对白，没有人声。\n画面里不要出现任何字幕、文字或水印。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 7.2,
+      "fps": 24,
+      "resolution": "1080p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "dialogue"
+    },
+    "preview": {
+      "path": "assets/examples/cms-db19eea5/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 出差归来时的门口迎接 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《出差归来时的门口迎接》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/28ed7ed5-58ba-41f7-8187-645a9feb7430.mp4",
+    "source": {
+      "url": "https://x.com/nicebabycat/status/2128405984808935862",
+      "author": "@nicebabycat",
+      "author_url": "https://x.com/nicebabycat",
+      "platform": "X",
+      "published_at": "2026-12-03"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@nicebabycat",
+      "license_url": null
+    },
+    "added_at": "2026-12-10",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自作者原帖，已保留原文及换行。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自作者原帖，已保留原文及换行。"
+    }
   }
 ]

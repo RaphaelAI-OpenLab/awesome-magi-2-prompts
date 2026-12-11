@@ -125,6 +125,30 @@ class CollectionTests(unittest.TestCase):
             with patch("build_readme.ROOT", root):
                 self.assertEqual(stale_case_pages({}), [stale_file])
 
+    def test_root_readmes_and_paginated_catalogs_stay_under_96kb_and_cover_all_cases(self):
+        from build_readme import MAX_SSR_BYTES
+        expected = outputs(self.config, self.prompts)
+        for lang, prefix, suffix in (("en", "ALL_CASES", ".md"), ("zh-CN", "ALL_CASES", ".zh-CN.md")):
+            root_text = expected[ROOT / ("README.zh-CN.md" if lang == "zh-CN" else "README.md")]
+            self.assertLessEqual(len(root_text.encode("utf-8")), MAX_SSR_BYTES, lang)
+            archive_pages = [
+                text for path, text in expected.items()
+                if path.parent == ROOT / "docs"
+                and path.name.startswith(prefix)
+                and path.name.endswith(suffix)
+                and (lang == "zh-CN") == path.name.endswith(".zh-CN.md")
+            ]
+            self.assertTrue(archive_pages)
+            combined = "\n".join(archive_pages)
+            for text in archive_pages:
+                self.assertLessEqual(len(text.encode("utf-8")), MAX_SSR_BYTES)
+            for item in self.prompts:
+                if item["status"] == "published":
+                    self.assertIn(f"cases/{item['id']}/", combined)
+        for path, text in expected.items():
+            if path.parent == ROOT / "categories":
+                self.assertLessEqual(len(text.encode("utf-8")), MAX_SSR_BYTES, str(path))
+
 
 if __name__ == "__main__":
     unittest.main()

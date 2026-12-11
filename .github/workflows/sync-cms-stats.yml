@@ -54,7 +54,7 @@ jobs:
           python3 -m unittest discover -s tests -v
       - name: Commit synced MAGI-2 materials and READMEs
         run: |
-          git add -- content/prompts.json content/cms-sync-state.json assets/examples/ cases/ README.md README.zh-CN.md
+          git add -- content/prompts.json content/cms-sync-state.json assets/examples/ cases/ categories/ docs/ README.md README.zh-CN.md
           if git diff --cached --quiet; then
             echo "No MAGI-2 CMS material changes to commit."
             exit 0

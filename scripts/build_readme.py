@@ -17,6 +17,248 @@ from i18n import DETAIL_LANGUAGES, LANGUAGES, filename, ui
 from presentation import asset_outputs, language_nav, repo_badges
 from sync_cms_stats import CmsStats, cms_rows, read_cms_stats, stats_marker
 
+MAX_SSR_BYTES = 96_000
+HOME_LATEST_LIMIT = 20
+ARCHIVE_PAGE_SIZE = 80
+UTC_PLUS_8 = dt.timezone(dt.timedelta(hours=8))
+
+
+def utf8_bytes(text: str) -> int:
+    """Return UTF-8 byte length used to guard GitHub Markdown SSR and truncation limits."""
+    return len(text.encode("utf-8"))
+
+
+def all_cases_doc_path(language: str, page: int = 1) -> str:
+    """Return repository-relative path for the paginated all-cases Markdown archive."""
+    suffix = ".zh-CN.md" if language == "zh-CN" else ".md"
+    stem = "ALL_CASES" if page == 1 else f"ALL_CASES-page-{page}"
+    return f"docs/{stem}{suffix}"
+
+
+def category_doc_path(category_id: str, language: str, page: int = 1) -> str:
+    """Return repository-relative path for a paginated category Markdown catalog."""
+    suffix = ".zh-CN.md" if language == "zh-CN" else ".md"
+    stem = category_id if page == 1 else f"{category_id}-page-{page}"
+    return f"categories/{stem}{suffix}"
+
+
+def sort_newest_first(items: list[dict]) -> list[dict]:
+    """Order published cases newest-first with deterministic ID tie-breaking."""
+    return sorted(items, key=lambda item: (item.get("added_at") or "", item.get("id") or ""), reverse=True)
+
+
+def render_pager(page: int, total_pages: int, path_fn, language: str) -> str:
+    """Render compact sibling-file prev/next pagination navigation."""
+    if total_pages <= 1:
+        return ""
+    zh = language == "zh-CN"
+    bits: list[str] = []
+    if page > 1:
+        bits.append(md_link("← 上一页" if zh else "← Previous", Path(path_fn(page - 1)).name))
+    bits.append(f"第 {page} / {total_pages} 页" if zh else f"Page {page} of {total_pages}")
+    if page < total_pages:
+        bits.append(md_link("下一页 →" if zh else "Next →", Path(path_fn(page + 1)).name))
+    return " · ".join(bits)
+
+
+def paginate_by_bytes(items: list[dict], max_per_page: int, render_fn, limit_bytes: int = MAX_SSR_BYTES) -> list[str]:
+    """Split items across Markdown pages so every rendered chunk stays within limit_bytes."""
+    if not items:
+        rendered = render_fn([], 1, 1, 1)
+        if utf8_bytes(rendered) > limit_bytes:
+            raise RuntimeError(f"Empty catalog page exceeded {limit_bytes} UTF-8 bytes.")
+        return [rendered]
+    chunks: list[list[dict]] = []
+    idx = 0
+    total = len(items)
+    while idx < total:
+        size = min(max_per_page, total - idx)
+        while size >= 1:
+            candidate = render_fn(items[idx:idx + size], len(chunks) + 1, max(len(chunks) + 2, 99), idx + 1)
+            if utf8_bytes(candidate) <= limit_bytes:
+                break
+            size -= 1
+        if size < 1:
+            raise RuntimeError(f"Single catalog row at index {idx} exceeded {limit_bytes} UTF-8 bytes.")
+        chunks.append(items[idx:idx + size])
+        idx += size
+    total_pages = len(chunks)
+    pages: list[str] = []
+    cursor = 1
+    for pno, chunk in enumerate(chunks, 1):
+        rendered = render_fn(chunk, pno, total_pages, cursor)
+        if utf8_bytes(rendered) > limit_bytes:
+            raise RuntimeError(f"Paginated catalog page {pno} exceeded {limit_bytes} UTF-8 bytes.")
+        pages.append(rendered)
+        cursor += len(chunk)
+    return pages
+
+
+def render_case_table(
+    items: list[dict],
+    config: dict,
+    language: str,
+    *,
+    path_prefix: str = "",
+    start_idx: int = 1,
+    include_category: bool = True,
+) -> list[str]:
+    """Render a compact Markdown index table linking every row to its full case page."""
+    c = lambda en, cn: ui(en, cn, language)
+    cat_labels = {cat["id"]: localized(cat["label"], language) for cat in config["categories"]}
+    if include_category:
+        headers = ["#", c("Added", "收录日期"), c("Case", "案例"), c("Category", "分类"), c("Task", "任务"), c("Audio", "音画"), c("Video", "视频"), c("Source", "来源")]
+        align = ["---:", "---", "---", "---", "---", "---", "---", "---"]
+    else:
+        headers = ["#", c("Added", "收录日期"), c("Case", "案例"), c("Task", "任务"), c("Duration", "时长"), c("Audio", "音画"), c("Video", "视频"), c("Source", "来源")]
+        align = ["---:", "---", "---", "---", "---:", "---", "---", "---"]
+    lines = ["| " + " | ".join(headers) + " |", "| " + " | ".join(align) + " |"]
+    for idx, item in enumerate(items, start_idx):
+        title = localized(item["title"], language)
+        case_link = md_link(title, path_prefix + case_page_path(item, language))
+        params = item["parameters"]
+        task = f"`{params['task_type'].upper()}`"
+        audio = c("Yes", "有声") if params.get("has_audio") else c("Silent", "静音")
+        video_url = item.get("video_url")
+        video_cell = md_link("MP4", video_url) if video_url else "—"
+        source = item.get("source") or {}
+        author_label = source.get("author") or c("Post", "原帖")
+        source_cell = md_link(author_label, source["url"]) if source.get("url") else md_text(author_label)
+        added = item.get("added_at") or "—"
+        if include_category:
+            cat_cell = md_text(cat_labels.get(item["category"], item["category"]))
+            row = [str(idx), added, case_link, cat_cell, task, audio, video_cell, source_cell]
+        else:
+            dur = f"{params['duration_sec']}s" if params.get("duration_sec") else "—"
+            row = [str(idx), added, case_link, task, dur, audio, video_cell, source_cell]
+        lines.append("| " + " | ".join(row) + " |")
+    return lines
+
+
+def render_featured_compact_card(item: dict, config: dict, language: str, number: int) -> str:
+    """Render a lightweight featured preview card for root README without huge inline prompts."""
+    c = lambda en, cn: ui(en, cn, language)
+    title = localized(item["title"], language)
+    params = item["parameters"]
+    lines = [
+        f'<a id="featured-{item["id"]}"></a>',
+        "",
+        f"#### {md_text(f'{number}. {title}')}",
+        "",
+        " · ".join([
+            f"`{params['task_type'].upper()}`",
+            f"`{params['duration_sec'] or '—'}s · {params['resolution'] or '—'} · {params['aspect_ratio'] or '—'}`",
+            f"`{c('Audio', '有声') if params.get('has_audio') else c('Silent', '静音')}`",
+            md_text(item["source"].get("author") or "Community"),
+        ]),
+        "",
+    ]
+    summary = localized(item.get("summary", {}), language)
+    if summary:
+        lines.extend([summary, ""])
+    preview_path = item["preview"].get("path", "")
+    video_url = item.get("video_url")
+    if preview_path:
+        alt = html_attr(localized(item["preview"]["alt"], language) or title)
+        src = html_attr(asset_path(preview_path, ""))
+        img_width = "240" if params.get("aspect_ratio") == "9:16" else "520"
+        img_tag = f'<img src="{src}" alt="{alt}" width="{img_width}" />'
+        lines.extend([f'<a href="{html_attr(video_url)}">{img_tag}</a>' if video_url else img_tag, ""])
+    action_bits: list[str] = []
+    if video_url:
+        action_bits.append("▶ " + md_link(c("Watch MP4", "播放 MP4"), video_url))
+    if config["presentation"]["generate_case_pages"]:
+        action_bits.append(md_link(c("Read full prompt & case page", "查看完整提示词与详情页"), case_page_path(item, language)))
+    cta_url = item["links"].get("generate_url") or config["brand"]["gallery_url"]
+    action_bits.append("**" + md_link(c("Generate similar on Raphael →", "在 Raphael 生成同类视频 →"), tracked_url(cta_url, f"case_{item['id']}", language, config)) + "**")
+    lines.extend([" · ".join(action_bits), ""])
+    return "\n".join(lines).rstrip() + "\n"
+
+
+def render_archive_pages(config: dict, items: list[dict], language: str, cms_stats: CmsStats | None) -> dict[Path, str]:
+    """Generate paginated docs/ALL_CASES*.md and categories/*.md archives within MAX_SSR_BYTES."""
+    c = lambda en, cn: ui(en, cn, language)
+    ordered = sort_newest_first(items)
+    home_file = filename(language)
+    updated_dt = (cms_stats.synced_at if cms_stats else dt.datetime.fromisoformat(config["presentation"]["updated_at"])).astimezone(dt.timezone.utc)
+    updated_str = f"`{updated_dt:%Y-%m-%d %H:%M:%S} UTC`"
+    updated_bj = f"`{updated_dt.astimezone(UTC_PLUS_8):%Y-%m-%d %H:%M:%S} UTC+8`"
+    cms_note = ""
+    if cms_stats is not None:
+        merged = max(0, cms_stats.count - len(ordered))
+        cms_note = c(
+            f" · Synced CMS rows: **{cms_stats.count}**" + (f" ({merged} same-post duplicates merged)" if merged else ""),
+            f" · CMS 同步记录：**{cms_stats.count}**" + (f"（含 {merged} 条同原帖合并去重）" if merged else ""),
+        )
+    generated: dict[Path, str] = {}
+
+    def _render_all(chunk: list[dict], page: int, total_pages: int, start_idx: int) -> str:
+        pager = render_pager(page, total_pages, lambda p: all_cases_doc_path(language, p), language)
+        alt_lang = "en" if language == "zh-CN" else "zh-CN"
+        alt_label = "English" if alt_lang == "en" else "简体中文"
+        lines = [
+            GENERATED_MARKER,
+            "",
+            f"# 🎬 {c('All MAGI-2 Video Cases', 'MAGI-2 全部视频案例索引')} ({len(ordered)})",
+            "",
+            md_link(c("← Back to README", "← 返回首页 README"), f"../{home_file}") + " · " + md_link(alt_label, Path(all_cases_doc_path(alt_lang, 1)).name),
+            "",
+            c("Unique cases", "去重案例总数") + f": **{len(ordered)}**{cms_note} · " + c("Last sync", "最后同步") + f": {updated_str} / {updated_bj}",
+            "",
+        ]
+        if pager:
+            lines.extend([pager, ""])
+        if chunk:
+            lines.extend(render_case_table(chunk, config, language, path_prefix="../", start_idx=start_idx, include_category=True))
+        else:
+            lines.append(c("No published entries yet.", "暂未发布案例。"))
+        if pager:
+            lines.extend(["", pager])
+        lines.append("")
+        return "\n".join(lines)
+
+    for pno, content in enumerate(paginate_by_bytes(ordered, ARCHIVE_PAGE_SIZE, _render_all), 1):
+        generated[ROOT / all_cases_doc_path(language, pno)] = content
+
+    for cat in config["categories"]:
+        cid = cat["id"]
+        label = localized(cat["label"], language)
+        group = [item for item in ordered if item["category"] == cid]
+
+        def _render_cat(chunk: list[dict], page: int, total_pages: int, start_idx: int, _cid: str = cid, _label: str = label, _count: int = len(group)) -> str:
+            pager = render_pager(page, total_pages, lambda p: category_doc_path(_cid, language, p), language)
+            alt_lang = "en" if language == "zh-CN" else "zh-CN"
+            alt_label = "English" if alt_lang == "en" else "简体中文"
+            lines = [
+                GENERATED_MARKER,
+                "",
+                f"# {md_text(_label)} ({_count})",
+                "",
+                " · ".join([
+                    md_link(c("← Back to README", "← 返回首页 README"), f"../{home_file}"),
+                    md_link(c("All cases", "全部案例索引"), f"../{all_cases_doc_path(language, 1)}"),
+                    md_link(alt_label, Path(category_doc_path(_cid, alt_lang, 1)).name),
+                ]),
+                "",
+                c("Cases in category", "本分类案例数") + f": **{_count}** · " + c("Last sync", "最后同步") + f": {updated_str} / {updated_bj}",
+                "",
+            ]
+            if pager:
+                lines.extend([pager, ""])
+            if chunk:
+                lines.extend(render_case_table(chunk, config, language, path_prefix="../", start_idx=start_idx, include_category=False))
+            else:
+                lines.append(c("No published entries in this category yet.", "该分类暂未发布案例。"))
+            if pager:
+                lines.extend(["", pager])
+            lines.append("")
+            return "\n".join(lines)
+
+        for pno, content in enumerate(paginate_by_bytes(group, ARCHIVE_PAGE_SIZE, _render_cat), 1):
+            generated[ROOT / category_doc_path(cid, language, pno)] = content
+
+    return generated
+
 LOCAL_QUICKSTART_SNIPPET = """```bash
 # 1) Clone SandAI-org/MAGI-2-preview and download Apache 2.0 weights (~307 GB)
 git clone https://github.com/SandAI-org/MAGI-2-preview.git && cd MAGI-2-preview
@@ -210,9 +452,26 @@ def render_case_card(
 
 
 def render_home(config: dict, prompts: list[dict], language: str, cms_stats: CmsStats | None) -> str:
-    """Render root README.md or README.zh-CN.md from config and prompts dataset."""
+    """Render root README.md or README.zh-CN.md kept strictly within MAX_SSR_BYTES."""
+    for latest_limit in (HOME_LATEST_LIMIT, 12, 8, 5, 0):
+        rendered = _render_home_with_limit(config, prompts, language, cms_stats, latest_limit=latest_limit)
+        if utf8_bytes(rendered) <= MAX_SSR_BYTES:
+            return rendered
+    raise RuntimeError(f"Unable to fit {filename(language)} under {MAX_SSR_BYTES} UTF-8 bytes.")
+
+
+def _render_home_with_limit(
+    config: dict,
+    prompts: list[dict],
+    language: str,
+    cms_stats: CmsStats | None,
+    *,
+    latest_limit: int,
+) -> str:
+    """Build root README Markdown with featured compact cards, category links, and latest index."""
     c = lambda en, cn: ui(en, cn, language)
     items = published(prompts)
+    ordered_items = sort_newest_first(items)
     featured_ids = config["presentation"]["featured_case_ids"]
     by_id = {item["id"]: item for item in items}
     if featured_ids:
@@ -227,6 +486,11 @@ def render_home(config: dict, prompts: list[dict], language: str, cms_stats: Cms
     gallery_url = brand.get("gallery_url") or brand["home_url"]
     title = c("Awesome MAGI-2 Prompts", "MAGI-2 提示词大全")
     updated = dt.datetime.fromisoformat(config["presentation"]["updated_at"])
+    effective_updated = (cms_stats.synced_at if cms_stats else updated).astimezone(dt.timezone.utc)
+    updated_bj = effective_updated.astimezone(UTC_PLUS_8)
+    all_doc = all_cases_doc_path(language, 1)
+    cms_count_cell = f"**{cms_stats.count}**" if cms_stats is not None else "—"
+    merged_count = max(0, cms_stats.count - len(items)) if cms_stats is not None else 0
 
     def heading(anchor: str, en: str, cn: str) -> list[str]:
         return [f'<a id="{anchor}"></a>', "", "## " + c(en, cn), ""]
@@ -261,6 +525,10 @@ def render_home(config: dict, prompts: list[dict], language: str, cms_stats: Cms
         "---",
         "",
         language_nav(language),
+        "",
+        f"| {c('Unique cases', '去重案例总数')} | {c('Synced CMS rows', 'CMS 同步记录')} | {c('Last sync (UTC)', '最后同步（UTC）')} | {c('Last sync (UTC+8)', '最后同步（北京时间）')} | {c('Full archive', '完整索引')} |",
+        "| ---: | ---: | --- | --- | --- |",
+        f"| **{len(items)}** | {cms_count_cell} | `{effective_updated:%Y-%m-%d %H:%M:%S}` | `{updated_bj:%Y-%m-%d %H:%M:%S}` | {md_link(c(f'Browse all {len(items)} cases →', f'浏览全部 {len(items)} 个案例 →'), all_doc)} |",
         "",
         "---",
         "",
@@ -344,13 +612,24 @@ def render_home(config: dict, prompts: list[dict], language: str, cms_stats: Cms
         "",
     ]
 
+    cms_summary_row = ()
+    if cms_stats is not None:
+        merged_note = (
+            c(f" ({merged_count} same-post duplicates merged)", f"（含 {merged_count} 条同原帖合并去重）")
+            if merged_count
+            else ""
+        )
+        cms_summary_row = (f"| 📦 {c('Synced CMS rows', 'CMS 同步记录')} | **{cms_stats.count}**{merged_note} |",)
+
     lines += heading("statistics", "📊 Statistics", "📊 统计数据")
     lines += [
         "| **" + c("Metric", "指标") + "** | **" + c("Count", "数量") + "** |",
         "| --- | --- |",
         "| 🎬 " + c("Total cases", "素材总数") + f" | **{len(items)}** |",
+        *cms_summary_row,
         "| ⭐ " + c("Featured cases", "精选案例") + f" | **{len(featured_items)}** |",
         *cms_rows(language, cms_stats, updated),
+        "| 📂 " + c("Complete archive", "完整分页目录") + f" | {md_link(c(f'All {len(items)} cases (paginated, <=96 KB)', f'全部 {len(items)} 个案例（分页直出，<=96 KB）'), all_doc)} |",
         "",
         stats_marker(cms_stats),
         "",
@@ -359,7 +638,7 @@ def render_home(config: dict, prompts: list[dict], language: str, cms_stats: Cms
     lines += heading("featured", "🔥 Featured cases", "🔥 精选案例")
     if featured_items:
         for idx, item in enumerate(featured_items, 1):
-            lines += [render_case_card(item, config, language, number=idx, featured=True), "---", ""]
+            lines += [render_featured_compact_card(item, config, language, number=idx), "---", ""]
     else:
         lines += [
             f"![{c('Reserved video preview slots; placeholders only, not generated outputs', '预留视频展示槽位；当前仅作占位示意，非模型生成输出')}](assets/gallery-placeholder.svg)",
@@ -372,16 +651,36 @@ def render_home(config: dict, prompts: list[dict], language: str, cms_stats: Cms
         ]
 
     lines += heading("all-cases", "📋 All cases", "📋 全部案例")
-    number = 0
+    lines += [
+        c(
+            f"To keep GitHub server-side rendering (SSR) fast and prevent GitHub's 512 KiB README truncation limit, full category indexes and complete structured prompts live in paginated catalogs (`<= 96 KB` per page) and standalone pages under `cases/<id>/`.",
+            f"为保证 GitHub 首页完整直出并彻底避免超 512 KiB 被静默截断，全量分类目录与超长结构化提示词拆分为分页索引（每页 `<= 96 KB`）和 `cases/<id>/` 独立详情页。",
+        ),
+        "",
+        f"| {c('Category', '分类')} | {c('Cases', '案例数')} | {c('Catalog', '分类目录')} |",
+        "| --- | ---: | --- |",
+    ]
     for cat in config["categories"]:
-        lines += [f'<a id="category-{cat["id"]}"></a>', "", f"### {localized(cat['label'], language)}", ""]
-        group = [item for item in items if item["category"] == cat["id"]]
-        if group:
-            for item in group:
-                number += 1
-                lines += [render_case_card(item, config, language, number=number), "---", ""]
-        else:
-            lines += [c("No published entries in this category yet.", "该分类暂未发布案例。"), ""]
+        cid = cat["id"]
+        label = localized(cat["label"], language)
+        count = sum(1 for item in items if item["category"] == cid)
+        cat_path = category_doc_path(cid, language, 1)
+        lines.append(
+            f'| <a id="category-{cid}"></a>{md_text(label)} | **{count}** | {md_link(c("Open catalog →", "查看分类 →"), cat_path)} |'
+        )
+    lines.append("")
+    if ordered_items and latest_limit > 0:
+        shown = ordered_items[:latest_limit]
+        lines += [
+            f"### {c(f'Latest {len(shown)} of {len(ordered_items)} cases', f'最新收录（展示 {len(shown)} / {len(ordered_items)} 条）')}",
+            "",
+            *render_case_table(shown, config, language, path_prefix="", start_idx=1, include_category=True),
+            "",
+        ]
+    lines += [
+        "**" + md_link(c(f"👉 Browse all {len(ordered_items)} cases (paginated archive) →", f"👉 浏览全部 {len(ordered_items)} 个案例（完整分页目录）→"), all_doc) + "**",
+        "",
+    ]
 
     lines += heading("using", "📚 How to use", "📚 如何使用")
     lines += [
@@ -432,12 +731,13 @@ def render_home(config: dict, prompts: list[dict], language: str, cms_stats: Cms
 def outputs(config: dict, prompts: list[dict]) -> dict[Path, str]:
     """Compute all deterministic generated Markdown and SVG badge outputs."""
     cms_stats = read_cms_stats()
-    result: dict[Path, str] = {
-        ROOT / filename(lang): render_home(config, prompts, lang, cms_stats)
-        for lang in LANGUAGES
-    }
+    published_items = published(prompts)
+    result: dict[Path, str] = {}
+    for lang in LANGUAGES:
+        result[ROOT / filename(lang)] = render_home(config, prompts, lang, cms_stats)
+        result.update(render_archive_pages(config, published_items, lang, cms_stats))
     if config["presentation"]["generate_case_pages"]:
-        for item in published(prompts):
+        for item in published_items:
             for lang in DETAIL_LANGUAGES:
                 result[ROOT / case_page_path(item, lang)] = (
                     GENERATED_MARKER + "\n\n" + render_case_card(item, config, lang, standalone=True)
@@ -447,13 +747,15 @@ def outputs(config: dict, prompts: list[dict]) -> dict[Path, str]:
 
 
 def stale_case_pages(expected: dict[Path, str]) -> list[Path]:
-    """Find previously generated case pages that no longer correspond to published entries."""
-    cases_dir = ROOT / "cases"
-    if not cases_dir.exists():
-        return []
+    """Find previously generated case and paginated catalog pages no longer in expected outputs."""
+    candidates: list[Path] = []
+    for folder, pattern in (("cases", "*/README*.md"), ("docs", "*.md"), ("categories", "*.md")):
+        base = ROOT / folder
+        if base.exists():
+            candidates.extend(base.glob(pattern))
     return [
         path
-        for path in cases_dir.glob("*/README*.md")
+        for path in candidates
         if path not in expected and path.read_text(encoding="utf-8").startswith(GENERATED_MARKER)
     ]
 

@@ -15,6 +15,7 @@ from urllib.parse import unquote, urlsplit
 from common import ROOT, has_copyable_prompt, is_brand_url, load_data, published, read_json
 
 MAX_LOCAL_IMAGE_BYTES = 500 * 1024
+MAX_CATALOG_MARKDOWN_BYTES = 96_000
 DISALLOWED_GIT_MEDIA_SUFFIXES = {".mp4", ".mov", ".webm", ".mkv", ".avi", ".wav", ".mp3", ".m4a", ".flac"}
 ALLOWED_IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
 
@@ -392,6 +393,7 @@ def markdown_link_errors() -> list[str]:
     paths = (
         list(ROOT.glob("*.md"))
         + list((ROOT / "docs").glob("*.md"))
+        + list((ROOT / "categories").glob("*.md"))
         + list((ROOT / "templates").glob("*.md"))
         + list((ROOT / "cases").glob("*/README*.md"))
     )
@@ -464,6 +466,14 @@ def validate(*, release: bool = False, check_links: bool = True) -> tuple[list[s
     if release and not published(prompts):
         errors.append("Release: at least one published MAGI-2 prompt entry is required")
     if check_links:
+        for md_path in (
+            list(ROOT.glob("README*.md"))
+            + list((ROOT / "docs").glob("ALL_CASES*.md"))
+            + list((ROOT / "categories").glob("*.md"))
+        ):
+            size = md_path.stat().st_size
+            if size > MAX_CATALOG_MARKDOWN_BYTES:
+                errors.append(f"{md_path.relative_to(ROOT)}: exceeds {MAX_CATALOG_MARKDOWN_BYTES} UTF-8 byte SSR cap ({size} bytes)")
         errors.extend(markdown_link_errors())
     return errors, warnings
 

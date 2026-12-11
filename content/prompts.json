@@ -15344,5 +15344,84 @@
       "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自作者原帖，已保留原文及换行。",
       "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自作者原帖，已保留原文及换行。"
     }
+  },
+  {
+    "id": "cms-096b8095",
+    "status": "published",
+    "title": {
+      "en": "咖啡馆里的韩语直球告白",
+      "zh-CN": "咖啡馆里的韩语直球告白"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@johnAGI168): 咖啡馆里的韩语直球告白.",
+      "zh-CN": "社区 MAGI-2 视频案例（@johnAGI168）：咖啡馆里的韩语直球告白。"
+    },
+    "category": "dialogue-lip-sync",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "韩剧浪漫约会直球告白 导演提示词\nDuration：24秒\nAspect ratio：16:9横屏\nOverall style：经典高质感韩剧实拍美学，柔暖通透自然日光（5400K），85mm浅景深奶油虚化，细腻自然皮肤质感与眼神光；细腻微表情驱动节奏，每镜开场已在呼吸与眼神互动中；严禁静止发呆、字幕、花字和水印。\n\nSUBJECT / 角色与约会穿搭绑定：\n@图片1 命名为【男主】，面容、发型、体型严格以角色卡为准。约会着装：深咖棕色修身纹理西装外套、浅蓝色挺括衬衫、酒红棕色针织领带，儒雅克制。\n@图片2 命名为【女主】，面容、发型、体型严格以角色卡为准。约会着装：修身黑色小西装外套、内搭米白色轻盈飘带真丝衬衫、佩戴细长银色流苏耳线，知性明艳。\n（@只在此处声明一次，正文一律使用中文角色名指代）\n\nENVIRONMENT / 空间轴线：\n阳光明媚的现代韩式玻璃落地窗咖啡馆。窗外绿意柔焦，室内红砖柱与浅木色双人方桌（桌放两杯红杯套咖啡与一盘可颂甜点）。女主坐画左面朝画右，男主坐画右面朝画左，全程严格保持180度对话轴线。\n\nAUDIO / 韩语对白与声音位置，严格按时间：\n- 0.6s：【女主】（自然好奇、轻柔）\"우빈 씨 뭐 좋아하세요?\"\n- 2.6s：【男主】（低沉认真、毫无犹豫）\"써니 씨요.\"\n- 5.8s：【女主】（心动轻笑、气声呢喃）\"미치겠다...\"\n- 8.2s：【女主】（眨眼故作镇定）\"말구요... 취미 뭐 그런 거요.\"\n- 11.0s：【男主】（一本正经秒答）\"써니 씨요.\"\n- 14.8s：【女主】（略显慌乱轻叹）\"알겠는데요...\"\n- 16.2s：【男主】（真诚低缓告白）\"어디로 튈지 모르는 써니 씨의 행동에, 드라마만큼 맹목적으로 끌립니다.\"\n配乐：温暖轻快的韩剧浪漫钢琴与清脆木吉他纯器乐（无人声歌词），前段留白轻柔，05.8s心动轻笑后旋律渐暖，18.8s告白处柔和弦乐推升浪漫氛围。\n\n--------------------------------------------------------------------------------\n\nSHOT 1（0.0s-2.4s）| 女主发问\nSubject：女主（前景虚化男主右肩）\nAction：0.0s 女主已微笑注视对面，眼神灵动；0.6s 轻启双唇发问，尾音略微上扬，耳线轻晃。\nEnvironment：明亮咖啡馆暖色柔焦背景。\nCamera：85mm 过肩近景，稳定微推。\nPerformance / Dialogue：0.6s 韩语自然说出 \"우빈 씨 뭐 좋아하세요?\"。\nConstraints：禁止静止开场，面容服装一致，口型贴合韩语。\n\nSHOT 2（2.4s-3.8s）| 男主直球秒答\nSubject：男主（前景虚化女主左肩）\nAction：2.4s 男主直视女主双眸不闪躲，嘴角微动，干脆吐出回答，神情认真到可爱。\nEnvironment：柔和红砖与窗光焦外。\nCamera：85mm 反打过肩近景。\nPerformance / Dialogue：2.6s 低沉认真回答 \"써니 씨요.\"。\nConstraints：眼神真诚不呆滞，西装衬衫领带一致。\n\nSHOT 3（3.8s-7.4s）| 女主心动暗笑\nSubject：女主\nAction：3.8s 女主微怔后眼神亮起，嘴角克制不住地微微上扬；5.5s 轻轻抿唇偏眸，发出藏不住心动的低声轻笑。\nEnvironment：窗边柔和侧光勾勒发丝与侧脸轮廓。\nCamera：85mm 侧面近景特写，极缓前推。\nPerformance / Dialogue：5.8s 气声轻喃 \"미치겠다...\"。\nConstraints：微表情自然细腻，严禁夸张做作。\n\nSHOT 4（7.4s-10.8s）| 女主故作镇定追问\nSubject：女主（前景虚化男主右肩）\nAction：7.4s 女主深吸一口气整理表情，眨了眨眼略带嗔怪地摇了下头，认真补充提问。\nEnvironment：咖啡馆柔和室内光。\nCamera：85mm 过肩近景，稳定定机位。\nPerformance / Dialogue：8.2s 说出 \"말구요... 취미 뭐 그런 거요.\"。\nConstraints：口型与呼吸节奏自然，服装配饰连贯。\n\nSHOT 5（10.8s-12.0s）| 男主再次秒答\nSubject：男主（前景虚化女主左肩）\nAction：10.8s 男主眉头微挑、眼神愈发笃定，毫不迟疑再次给出同一答案。\nEnvironment：暖调咖啡馆虚化背景。\nCamera：85mm 反打过肩近景。\nPerformance / Dialogue：11.0s 秒答 \"써니 씨요.\"。\nConstraints：情绪连贯，面容稳定。\n\nSHOT 6（12.0s-14.5s）| 女主语塞心动\nSubject：女主\nAction：12.0s 女主瞬间被直球击中，微微一愣后长睫轻颤，抿紧嘴唇努力克制笑意。\nEnvironment：明亮柔光，眼神清澈透亮。\nCamera：85mm 近景特写。\nPerformance / Dialogue：无台词，纯微表情反应。\nConstraints：面部严格贴合角色卡，无变形。\n\nSHOT 7（14.5s-18.8s）| 窗边双人对坐全景\nSubject：女主、男主\nAction：14.5s 两人隔木桌正襟对坐，女主略显慌乱地轻点头回应；16.2s 男主身体微微前倾，神情无比郑重地开口阐述心意。\nEnvironment：通透落地大窗、窗外日光绿树、桌上两杯咖啡与甜点。\nCamera：50mm 侧面双人中全景，极缓平移。\nPerformance / Dialogue：14.8s 女主 \"알겠는데요...\"；16.2s 男主起句 \"어디로 튈지 모르는 써니 씨의 행동에...\"。\nConstraints：双人坐姿比例自然，桌面道具与轴线严格固定。\n\nSHOT 8（18.8s-22.5s）| 男主深情告白\nSubject：男主（前景虚化女主左肩）\nAction：18.8s 男主目光专注炽热地锁定女主双眼，语气诚挚温柔地吐露真心，眼底泛起温柔笑意。\nEnvironment：暖光勾勒男主轮廓与清晰眼神光。\nCamera：85mm 过肩近景缓慢前推5厘米。\nPerformance / Dialogue：18.8s 接续告白 \"드라마만큼 맹목적으로 끌립니다.\"。\nConstraints：口型自然，情绪真挚不僵硬。\n\nSHOT 9（22.5s-24.3s）| 女主心动定格\nSubject：女主（前景虚化男主右肩）\nAction：22.5s 女主双眸微睁、呼吸轻滞，脸颊泛起极淡红晕，在暖阳柔光中静静凝望男主，空气仿佛静止。\nEnvironment：梦幻韩剧柔暖逆光背景。\nCamera：85mm 极近景特写，缓缓微推收尾。\nPerformance / Dialogue：无台词，眼波盈盈满是心动。\nConstraints：面容服装严格一致，自然柔光收尾。\n\n--------------------------------------------------------------------------------\n\nNEGATIVE / 全片负面约束：\n静止发呆开场，任何字幕、花字、水印、Logo，塑料CG皮肤，过度磨皮，跨镜头换脸，服装发型漂移，180度轴线跳反，桌面咖啡杯瞬移消失，口型与韩语严重错位，多手多指。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 24.1,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-096b8095/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 咖啡馆里的韩语直球告白 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《咖啡馆里的韩语直球告白》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/4df4f13e-5c25-44ea-a5fd-02abb32c09c1.mp4",
+    "source": {
+      "url": "https://x.com/johnAGI168/status/2126160530729771248",
+      "author": "@johnAGI168",
+      "author_url": "https://x.com/johnAGI168",
+      "platform": "X",
+      "published_at": "2026-11-27"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@johnAGI168",
+      "license_url": null
+    },
+    "added_at": "2026-12-11",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。原帖视频与作者标注为 MAGI-2 的对照片上方画面一致。模型标注见 https://x.com/johnAGI168/status/2126289304423145928 。完整提示词来自同一作者的回复 https://x.com/johnAGI168/status/2126160694651335110 。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。原帖视频与作者标注为 MAGI-2 的对照片上方画面一致。模型标注见 https://x.com/johnAGI168/status/2126289304423145928 。完整提示词来自同一作者的回复 https://x.com/johnAGI168/status/2126160694651335110 。"
+    }
   }
 ]

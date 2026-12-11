@@ -15423,5 +15423,84 @@
       "en": "MAGI-2 为作者自述，未经独立核实。原帖视频与作者标注为 MAGI-2 的对照片上方画面一致。模型标注见 https://x.com/johnAGI168/status/2126289304423145928 。完整提示词来自同一作者的回复 https://x.com/johnAGI168/status/2126160694651335110 。",
       "zh-CN": "MAGI-2 为作者自述，未经独立核实。原帖视频与作者标注为 MAGI-2 的对照片上方画面一致。模型标注见 https://x.com/johnAGI168/status/2126289304423145928 。完整提示词来自同一作者的回复 https://x.com/johnAGI168/status/2126160694651335110 。"
     }
+  },
+  {
+    "id": "cms-4f52b6d0",
+    "status": "published",
+    "title": {
+      "en": "火星餐馆的机器人与奶昔（模型对照）",
+      "zh-CN": "火星餐馆的机器人与奶昔（模型对照）"
+    },
+    "summary": {
+      "en": "A bustling 1950s retro-futuristic diner on Mars at golden dusk, vibrant pastel colors, chrome and neon signage, a round-shaped rob…",
+      "zh-CN": "社区 MAGI-2 视频案例（@nicravesh）：火星餐馆的机器人与奶昔（模型对照）。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "A bustling 1950s retro-futuristic diner on Mars at golden dusk, vibrant pastel colors, chrome and neon signage, a round-shaped robot waitress on roller skates glides between booths carrying a tray of glowing milkshakes, a red dust storm swirls outside the panoramic window, two Earth tourists in vintage space suits laugh at the counter, the camera slowly pushes in from the entrance toward the counter, a milkshake glass slides off the tray and the robot catches it in the last second, warm atmospheric lighting, cinematic, rich detail",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 6.1,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "3:4",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-4f52b6d0/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 火星餐馆的机器人与奶昔（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《火星餐馆的机器人与奶昔（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/dfe00ff2-3d17-4df8-8f00-8fb2af5133ab.mp4",
+    "source": {
+      "url": "https://x.com/nicravesh/status/2126390543139692989",
+      "author": "@nicravesh",
+      "author_url": "https://x.com/nicravesh",
+      "platform": "X",
+      "published_at": "2026-11-27"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@nicravesh",
+      "license_url": null
+    },
+    "added_at": "2026-12-11",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述为 MAGI-2 与 Wan 3.0 的同提示词对照，模型归属未经独立核实。收录 X 原帖发布的完整对照视频。完整提示词来自作者回复：https://x.com/nicravesh/status/2126390628812488742",
+      "zh-CN": "作者自述为 MAGI-2 与 Wan 3.0 的同提示词对照，模型归属未经独立核实。收录 X 原帖发布的完整对照视频。完整提示词来自作者回复：https://x.com/nicravesh/status/2126390628812488742"
+    }
   }
 ]

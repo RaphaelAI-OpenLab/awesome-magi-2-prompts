@@ -2,8 +2,8 @@
   "collection": "magi2_materials",
   "cms_base_url": "https://raphael-cms.colorepistle.com",
   "media_base_url": "https://awesome.raphael.app/materials/",
-  "synced_at": "2026-12-12T01:42:36Z",
-  "total_cms_records": 207,
+  "synced_at": "2026-12-12T08:01:54Z",
+  "total_cms_records": 208,
   "id_map": {
     "0120c340-e983-4bd3-af91-0664f309b4e1": "cms-0120c340",
     "014fb4e5-3d96-4838-b822-02dd9a0c5c5b": "cms-014fb4e5",
@@ -20,6 +20,7 @@
     "0f2d8156-b22f-4628-af5c-a8f78695c15a": "rococo-garden-three-room-oner",
     "104c29a3-abb7-4831-a8c1-7a74ce9425d2": "cms-104c29a3",
     "12725593-8d80-411e-8fb0-60401cbf79a3": "cms-12725593",
+    "130dda2d-2d52-4644-8f58-5bf61cdf7750": "cms-130dda2d",
     "14d99ace-89d3-485e-8be9-65dcdc396d54": "cms-14d99ace",
     "16b7f575-71cb-4aa9-9701-2c984495b329": "cms-16b7f575",
     "17ddf808-7491-4461-a707-a918dece2e4a": "cms-17ddf808",

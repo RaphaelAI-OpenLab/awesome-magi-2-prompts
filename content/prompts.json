@@ -15742,5 +15742,84 @@
       "en": "作者在原帖标注使用 MAGI-2，型号为作者自述、未经独立核实。",
       "zh-CN": "作者在原帖标注使用 MAGI-2，型号为作者自述、未经独立核实。"
     }
+  },
+  {
+    "id": "cms-130dda2d",
+    "status": "published",
+    "title": {
+      "en": "三维动画女孩跳出显示器",
+      "zh-CN": "三维动画女孩跳出显示器"
+    },
+    "summary": {
+      "en": "30-second comedy scene, 16:9. A photorealistic live-action room with one stylized 3D toon character. Crisp, clean image with deep…",
+      "zh-CN": "社区 MAGI-2 视频案例（@seiiiiiiiiiiru）：三维动画女孩跳出显示器。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "30-second comedy scene, 16:9. A photorealistic live-action room with one stylized 3D toon character. Crisp, clean image with deep focus; the air in the room is clear, and the only light sources are the monitor and one desk lamp.\n\nReferences: Image 1, Video 1 and Video 2 show THE GIRL, a small 3D anime-style toon character (cel-shaded, clean dark outlines, flat pastel shading). Image 2, Video 3 and Video 4 show THE MAN, a real person. Use the references only for appearance. Do not copy their plain gray background, their rotation or their framing.\n\nSetting: a dim home studio at night. A wooden desk with one large computer monitor, a mechanical keyboard and a mouse. The monitor shows a dark-gray 3D modeling application: a viewport with a grid floor, side panels, a top toolbar and a timeline, with no logos and no readable text. Light comes from the cool monitor glow and one warm desk lamp.\n\n0-6s, Shot 1, over-the-shoulder from behind THE MAN's right shoulder, slow push-in toward the screen: THE MAN clicks the mouse a few last times. On the screen, THE GIRL stands in a T-pose on the viewport grid as a toon 3D model. He leans back, stretches his arms with a satisfied sigh and says \"よし、完成。\"\n\n6-18s, Shot 2, the monitor screen fills the frame: THE GIRL drops her arms out of the T-pose and gives a flat, unimpressed half-lidded stare straight at the camera. THE MAN, off-screen: \"え？\" Then a fast, frantic chase across the whole interface. A large white mouse cursor arrow, always clearly visible, darts after her in quick zigzags. It drags a blue selection rectangle toward her, and she slips out of the box just before it closes. It double-clicks right where she stands, and she sidesteps at the last instant. She sprints along the timeline with the cursor one step behind her, the cursor slams down where she stood a split second earlier, she hops over the cursor, bounces off a toolbar button and runs up the side panel. The clicking gets faster and louder. THE MAN, off-screen, panicking: \"ちょっ、待て待て待て！\"\n\n18-30s, Shot 3, a slightly high side view of the desk, the monitor on the left and THE MAN on the right: THE GIRL reaches up from inside the screen, grabs the top edge of the monitor's frame with both hands, pulls herself up and climbs over the frame, and is now sitting on top of the monitor as a solid 3D toon figure lit by the real room light. The screen itself stays flat and normal. She hops down from the top of the monitor and lands on the desk next to the keyboard with a light tap. THE MAN freezes without a word: his jaw drops, his eyes go wide behind the 3D glasses, and he slowly leans back in his chair with both hands raised. She runs a few steps along the desk, launches a clean side-on flying kick, and the sole of her sneaker lands on his cheek with a light comedic impact. His 3D glasses fly off and he topples backward in his rolling chair out of frame. She lands back on the desk, dusts off her hands, then looks into the camera and gives a tiny smug nod.\n\nCharacter details: THE GIRL keeps the blunt bob split vertically (pink on her right side, cyan on her left side), white short-sleeve shirt, navy pleated skirt with black bike shorts underneath, navy backpack, cyan slouchy leg warmers and pink-soled sneakers. She never speaks. THE MAN keeps the big curly green afro, the 3D glasses with a cyan lens over his right eye and a red lens over his left eye, the navy suit with a colorful swirl pattern, the light green shirt and the pink bow tie.\n\nFeel: slapstick comedy timing with big, readable reactions, no injury, no blood. THE GIRL is always framed at eye level or from the side, never from a low angle. Smooth camera, one camera move per shot.\n\nSound: quiet room tone, mechanical keyboard clacks and rapid mouse clicks, the tiny patter of the girl's footsteps on the interface and on the desk, a light tap as she lands, a light comedic impact on the kick, the chair rolling and a thud. THE MAN speaks only the three short Japanese lines above, all in Shot 1 and Shot 2; in Shot 3 he says nothing at all. No music. No subtitles, no on-screen text, no logos.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 25,
+      "resolution": "720p",
+      "aspect_ratio": "180:161",
+      "has_audio": true,
+      "audio_mode": "dialogue"
+    },
+    "preview": {
+      "path": "assets/examples/cms-130dda2d/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 三维动画女孩跳出显示器 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《三维动画女孩跳出显示器》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/04f52c18-f3e7-45e9-b41f-32b4cf678bb3.mp4",
+    "source": {
+      "url": "https://x.com/seiiiiiiiiiiru/status/2125698035732943191",
+      "author": "@seiiiiiiiiiiru",
+      "author_url": "https://x.com/seiiiiiiiiiiru",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@seiiiiiiiiiiru",
+      "license_url": null
+    },
+    "added_at": "2026-12-12",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型 MAGI-2（创作平台 Higgsfield）为作者自述，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/seiiiiiiiiiiru/status/2125698038329118813",
+      "zh-CN": "模型 MAGI-2（创作平台 Higgsfield）为作者自述，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/seiiiiiiiiiiru/status/2125698038329118813"
+    }
   }
 ]

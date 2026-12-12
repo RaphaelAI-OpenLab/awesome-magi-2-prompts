@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) · [All cases](../docs/ALL_CASES.md) · [简体中文](product-commercials.zh-CN.md)
 
-Cases in category: **99** · Last sync: `2026-12-12 00:01:51 UTC` / `2026-12-12 08:01:51 UTC+8`
+Cases in category: **99** · Last sync: `2026-12-12 01:42:36 UTC` / `2026-12-12 09:42:36 UTC+8`
 
 Page 1 of 2 · [Next →](product-commercials-page-2.md)
 

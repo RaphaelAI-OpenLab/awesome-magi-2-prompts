@@ -15663,5 +15663,84 @@
       "en": "MAGI-2 为作者自述，未经独立核实。保留 X 原帖发布的完整同提示词对照视频：上方为 HappyWan，下方标为 MAGI-2。",
       "zh-CN": "MAGI-2 为作者自述，未经独立核实。保留 X 原帖发布的完整同提示词对照视频：上方为 HappyWan，下方标为 MAGI-2。"
     }
+  },
+  {
+    "id": "cms-0120c340",
+    "status": "published",
+    "title": {
+      "en": "耗时七十年的圣诞魔术",
+      "zh-CN": "耗时七十年的圣诞魔术"
+    },
+    "summary": {
+      "en": "15 seconds, 16:9, ultra-photorealistic cinematic film look, fine grain, shallow depth of field, emotional and nostalgic. Warm ambe…",
+      "zh-CN": "社区 MAGI-2 视频案例（@NexlowX）：耗时七十年的圣诞魔术。"
+    },
+    "category": "dialogue-lip-sync",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "15 seconds, 16:9, ultra-photorealistic cinematic film look, fine grain, shallow depth of field, emotional and nostalgic. Warm amber Christmas lamplight in the first half, then cold blue-grey desaturated light in the second half. Multi-shot sequence with hard cuts, real-time speed. Natural synced dialogue in English, lips match the words. No on-screen text, no subtitles, no watermark.\n\nTHE GIRL — the girl from @image1: her exact face and long straight black hair with bangs, the same in every frame. She wears a red knitted Fair Isle sweater with cream reindeer and snowflake patterns, wide-leg blue jeans, white sneakers, and a thin red string bracelet on her right wrist. Cheerful and trusting.\n\nTHE OLD WOMAN — the elderly woman from @image2: she is the same girl, 70 years later. Her exact face, lined and gentle, her long grey hair, the same red knitted Fair Isle sweater with reindeer and snowflakes, and the same thin red string bracelet on her right wrist.\n\nTHE BOY — a thin boy of about 12 with short dark brown hair, wearing a dark red knitted sweater. He is her brother, a mischievous young magician.\n\nTHE FAMILY — seven relatives in maroon, plaid and navy sweaters sitting on a sofa, all laughing warmly: a teenage boy in a maroon plaid shirt, a dark-haired man in a maroon sweater laughing with his head down and hands clasped, a young woman with light hair peeking out from behind, a curly grey-haired grandmother in a red top resting her head on a shoulder, a white-haired grandfather in a navy sweater laughing out loud, a man in a plaid shirt holding a white mug, and a small blond boy at the front covering his mouth as he giggles. In the foreground, the blurred backs of the heads of two elderly spectators: a white-haired man on the left and a curly grey-haired woman on the right.\n\nTHE BLANKET — a large vintage crocheted granny-square blanket with dark maroon, cream and dark green snowflake-pattern squares and a cream fringe. The same blanket appears in every scene.\n\nTHE PLACE — a cosy family living room at Christmas: warm lamps with cream shades, a brown wooden armchair in a hallway doorway, framed pictures on the walls, a coffee table with a Christmas centrepiece and a glass bowl. In the second half, the same room decades later: dim, silent and worn, with peeling wallpaper, a stained ceiling, a green-and-navy tartan sofa with the same blanket draped on its back, a bookcase, a lamp with a cream shade, a pale window with golden curtains, and a dark navy recliner in the same spot where the brown armchair stood.\n\nTHE STORY — at a family Christmas gathering, a boy performs a magic trick on his sister: he will make her disappear behind a blanket. She does. And in the same room seventy years later, she is an old woman sitting under the same blanket, smiling softly, as if the trick took a whole lifetime.\n\nSHOT 1 (0–2 s) Static medium-wide shot from behind the two blurred elderly spectators, in the foreground at the left and right edges. In the centre, the girl sits in the brown wooden armchair in the hallway doorway, smiling, her hands on her knees. Behind her the boy stands, holding the crocheted blanket stretched wide with both arms like a stage curtain. A warm lamp glows on the right. The boy announces in a playful showman voice: \"I'm going to make her disappear.\"\nSHOT 2 (2–4 s) Reverse wide shot of the sofa: the whole family laughing and watching, the little boy giggling behind his hands, the coffee table with the Christmas centrepiece in the foreground. The boy's voice off-screen counts down: \"In three... two...\"\nSHOT 3 (4–4.5 s) Low close-up of the girl in the armchair, smiling and looking up, her hand on the armrest with the red bracelet, the blanket swinging into frame at the upper right.\nSHOT 4 (4.5–6.5 s) Low close-up on her hand on the armrest: the blanket falls down over her and she vanishes beneath it, the fringe swinging and settling. The boy's voice: \"One...\"\nSHOT 5 (6.5–9 s) Extreme close-up of the blanket from the other side, backlit by the warm lamp: the crocheted snowflake squares glow orange against the dark gaps, a slow dreamy drift of the camera across the pattern, the light flickering softly.\nSHOT 6 (9–10.5 s) Hard cut: the blanket is whipped away to the left foreground as a red blur, revealing the same room, decades later: cold, dim and silent, blue-grey light, empty, with the tartan sofa, the bookcase, the lamp and the peeling wallpaper, dust hanging in the air.\nSHOT 7 (10.5–15 s) Static medium shot: the old woman sits in the dark navy recliner, wearing the red reindeer sweater, with the same crocheted blanket across her lap, her hands folded on it. Peeling wallpaper behind her, pale cold light from the window. She looks up and slightly to the left, calm and moved, her eyes soft. Slowly a gentle, peaceful smile forms. Very slow push-in on her face until the last frame.\n\nSOUND — warm room ambience: soft family laughter, a creak of the armchair, the whoosh of the blanket, the crackle of lamp light. At shot 6 the sound drops into a hush with a slow clock tick and faint wind, then a single soft, sentimental piano melody enters under shot 7 and holds to the end.\n\nNEGATIVE — no text, no subtitles, no logos, no watermark, no changing faces or outfits, no extra people next to the girl, no extra or fused fingers, no distorted hands, no cartoon look, no flicker, no out-of-sync lips.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.1,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-0120c340/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 耗时七十年的圣诞魔术 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《耗时七十年的圣诞魔术》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/f4063e4e-2839-4ead-bacc-9f2e883cc942.mp4",
+    "source": {
+      "url": "https://x.com/NexlowX/status/2130600290554380560",
+      "author": "@NexlowX",
+      "author_url": "https://x.com/NexlowX",
+      "platform": "X",
+      "published_at": "2026-12-09"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@NexlowX",
+      "license_url": null
+    },
+    "added_at": "2026-12-12",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者在原帖标注使用 MAGI-2，型号为作者自述、未经独立核实。",
+      "zh-CN": "作者在原帖标注使用 MAGI-2，型号为作者自述、未经独立核实。"
+    }
   }
 ]

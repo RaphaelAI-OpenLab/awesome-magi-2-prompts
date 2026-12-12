@@ -2,8 +2,8 @@
   "collection": "magi2_materials",
   "cms_base_url": "https://raphael-cms.colorepistle.com",
   "media_base_url": "https://awesome.raphael.app/materials/",
-  "synced_at": "2026-12-11T20:01:57Z",
-  "total_cms_records": 205,
+  "synced_at": "2026-12-12T00:01:51Z",
+  "total_cms_records": 206,
   "id_map": {
     "014fb4e5-3d96-4838-b822-02dd9a0c5c5b": "cms-014fb4e5",
     "01ab7bf0-2858-48db-8bf9-e59a54e84bac": "cms-01ab7bf0",
@@ -184,6 +184,7 @@
     "dfdf12b6-d2bc-43c6-83be-3a0fc10c5348": "cms-dfdf12b6",
     "e3258047-c56b-4d7f-a0e1-e59b2c235a98": "cms-e3258047",
     "e432bfdb-1d2c-4e96-ba72-f109a5b45e30": "cms-e432bfdb",
+    "e48a6816-d32c-400d-aa11-7329db84e5f0": "cms-e48a6816",
     "e4f16f6e-95fb-4d05-9c35-d0b12f7a5850": "cms-e4f16f6e",
     "e5251a4a-05fd-49f1-979e-8b674364849c": "cms-e5251a4a",
     "e570a4c9-2439-4a14-a90c-925925edf9c0": "cms-e570a4c9",

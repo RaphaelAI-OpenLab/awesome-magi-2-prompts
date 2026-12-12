@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) · [All cases](../docs/ALL_CASES.md) · [简体中文](cinematic-animation.zh-CN.md)
 
-Cases in category: **11** · Last sync: `2026-12-12 08:01:54 UTC` / `2026-12-12 16:01:54 UTC+8`
+Cases in category: **11** · Last sync: `2026-12-12 12:01:50 UTC` / `2026-12-12 20:01:50 UTC+8`
 
 | # | Added | Case | Task | Duration | Audio | Video | Source |
 | ---: | --- | --- | --- | ---: | --- | --- | --- |

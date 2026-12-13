@@ -16058,5 +16058,87 @@
       "en": "作者自述该视频使用 MAGI-2 生成，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/sloosh_ai/status/2126334675333546491",
       "zh-CN": "作者自述该视频使用 MAGI-2 生成，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/sloosh_ai/status/2126334675333546491"
     }
+  },
+  {
+    "id": "cms-fb2d24bc",
+    "status": "published",
+    "title": {
+      "en": "无毛猫唱韩语生日歌",
+      "zh-CN": "无毛猫唱韩语生日歌"
+    },
+    "summary": {
+      "en": "18-second vertical 9:16 photoreal clip, warm home video look. ONE CONTINUOUS static shot: the camera never moves, no cuts, no zoom…",
+      "zh-CN": "社区 MAGI-2 视频案例（@hype_boyo）：无毛猫唱韩语生日歌。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "宠物",
+      "生日"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "18-second vertical 9:16 photoreal clip, warm home video look. ONE CONTINUOUS static shot: the camera never moves, no cuts, no zoom. Sound and the singing voice are generated with the picture.\n\n[Character] Image 1 and Image 2 are Horu, a hairless sphynx cat: wrinkled pale pink-beige skin, very large upright ears, big round pale green eyes, the same collar as in the reference. Keep his face, ears, skin and collar exactly as in the references. Use only the cat from the references, not their grey background or panel layout.\n\n[Place and light] A cozy living room at night. Warm string lights and one warm table lamp behind him, softly out of focus. The lamp and the candle flames are the only light; the cat's face is lit warm from below by the candles.\n\n[Composition] Front-facing medium shot at the cat's eye level, Horu centred and looking straight into the lens. He stands upright on his hind legs behind a small wooden table and holds a small round white birthday cake with three lit candles in both front paws at chest height.\n\n[Action and singing, 0-15s] Horu sings the whole Korean birthday song straight to the viewer, sincere and a little proud, mouth opening and closing clearly on every syllable, ears twitching on the beat, gently swaying the cake left and right. \nLyrics, Korean, sung exactly:\n0.5-3.8s: \"생일 축하합니다\"\n3.8-7.2s: \"생일 축하합니다\"\n7.2-11.0s: \"사랑하는 당신의\"\n11.0-15.0s: \"생일 축하합니다\"\n\n[Ending, 15-18s] He leans in and blows out the candles with one big puff; the flames go out with thin smoke; he looks up at the lens with a dab of white cream on the tip of his nose and blinks once.\n\n[Sound] A soft warm piano accompaniment under the singing, the cat's clear sweet singing voice, a short puff of breath and a tiny candle hiss at 15.6s, quiet room tone. No other voices.\n\n[Avoid] No readable text. No extra cats or people. The camera does not move.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 18.1,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-fb2d24bc/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 无毛猫唱韩语生日歌 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《无毛猫唱韩语生日歌》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/844a4bce-9636-4b82-ae13-9f37ebb137dd.mp4",
+    "source": {
+      "url": "https://x.com/hype_boyo/status/2125479042761789699",
+      "author": "@hype_boyo",
+      "author_url": "https://x.com/hype_boyo",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@hype_boyo",
+      "license_url": null
+    },
+    "added_at": "2026-12-13",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/hype_boyo/status/2125479849368474030",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/hype_boyo/status/2125479849368474030"
+    }
   }
 ]

@@ -2,8 +2,8 @@
   "collection": "magi2_materials",
   "cms_base_url": "https://raphael-cms.colorepistle.com",
   "media_base_url": "https://awesome.raphael.app/materials/",
-  "synced_at": "2026-12-13T08:01:55Z",
-  "total_cms_records": 211,
+  "synced_at": "2026-12-13T08:47:15Z",
+  "total_cms_records": 212,
   "id_map": {
     "0120c340-e983-4bd3-af91-0664f309b4e1": "cms-0120c340",
     "014fb4e5-3d96-4838-b822-02dd9a0c5c5b": "cms-014fb4e5",
@@ -211,6 +211,7 @@
     "f7ba0d44-87a9-4403-a694-eb7330a08137": "cms-f7ba0d44",
     "f93e976b-1ba9-4dae-85a3-e88a8066646d": "red-paper-kite-five-styles",
     "fa134f7b-1cb5-4dd6-9f67-1898d63a5562": "cms-fa134f7b",
+    "fb2d24bc-af25-4e96-b384-59362240d2db": "cms-fb2d24bc",
     "fb4c34de-1b17-45d7-ba1b-1045b5b66553": "cms-fb4c34de",
     "fb91acf1-a0e3-4884-97a5-19d4ae3bdfb8": "cms-fb91acf1",
     "fbd168f7-df00-4f7a-a434-5fcb40dd1fee": "cms-fbd168f7",

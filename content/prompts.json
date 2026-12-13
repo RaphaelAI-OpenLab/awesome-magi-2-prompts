@@ -16140,5 +16140,84 @@
       "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/hype_boyo/status/2125479849368474030",
       "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/hype_boyo/status/2125479849368474030"
     }
+  },
+  {
+    "id": "cms-0656a91c",
+    "status": "published",
+    "title": {
+      "en": "午夜后的圣诞独舞",
+      "zh-CN": "午夜后的圣诞独舞"
+    },
+    "summary": {
+      "en": "Create a 30-second cinematic Christmas music video titled in concept “The Party Starts After Midnight.” No on-screen titles or sub…",
+      "zh-CN": "社区 MAGI-2 视频案例（@harboriis）：午夜后的圣诞独舞。"
+    },
+    "category": "sfx-ambience",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Create a 30-second cinematic Christmas music video titled in concept “The Party Starts After Midnight.” No on-screen titles or subtitles.\n\nCHARACTER & WARDROBE\nUse the supplied character reference for consistent facial identity, chestnut-brown tousled hair, and natural makeup. Outdoors, she wears a long charcoal wool coat and a loosely wrapped burgundy scarf. Underneath: a cherry-red crewneck sweater, an oxblood satin knee-length skirt, sheer black tights, and burgundy kitten heels. Her chest remains fully covered.\n\nSTORY & CAMERA\n\n0–5 seconds — A snowy arrival.\nA quiet city street at night, fresh snow settling on parked cars and the awning of an old apartment building. Begin at pavement level: her burgundy heels step through a thin dusting of snow, a small cream gift box swinging from her hand. Track backward as she approaches. Tilt gently upward to reveal her face, snowflakes caught in her hair. She glances at a glowing upstairs window with a knowing half-smile.\n\n5–10 seconds — From winter blue to tungsten gold.\nFollow close behind her through the heavy front door. The doorframe briefly fills the image, creating a natural transition into the apartment. Cold street light gives way to warm amber lamps. She pauses in the doorway: the party is over. A crooked paper crown, abandoned ribbon, and an almost-empty plate of cherries remain beside a softly glowing Christmas tree.\n\n10–16 seconds — A little private mischief.\nMedium shot, a slow lateral dolly as she slips off her coat and tosses it over a chair. Cut to a close-up of her fingers placing a record on the turntable. The needle drops on the musical downbeat. She steals the last cherry from the plate, looking briefly toward the camera as if she has been caught.\n\n16–24 seconds — Her own after-party.\nA gently handheld camera follows as she dances alone across the parquet floor, small spontaneous steps rather than choreography. Her satin skirt catches the lamplight. She picks up a trailing gift ribbon and lets it drift through her fingers. Cut between an intimate face close-up, her heels pivoting beside an unopened present, and a restrained quarter-circle camera move around her as she mouths the song’s chorus.\n\n24–30 seconds — A secret shared with the street.\nShe walks to the tall window and draws a small star in the condensation with one fingertip. Shift focus from the star to her reflection, with Christmas lights behind her. Cut outside: framed through the window, she is a small warm figure dancing inside while snow falls in the foreground. Slowly pull back. Just before the end, she notices the camera and gives a tiny wave.\n\nVISUAL LANGUAGE\nAn intimate 1990s Christmas fashion film photographed on 35mm color negative. Fine organic grain, softly resolved detail, gentle highlight halation, subtle exposure breathing, natural motion blur, and rich warm shadows. Cool blue snow outside; tobacco brown, burgundy, muted gold, and warm ivory inside. Practical lamps and Christmas lights motivate the lighting. Keep skin natural and fabric tactile.\n\nAlternate patient tracking shots with playful, music-led insert cuts. Camera movement should feel physically grounded and emotionally motivated. Preserve the apartment layout, character identity, and wardrobe across every shot. Let snow melt naturally on her coat and hair after she enters.\n\nSOUND & MOOD\nA playful English-language Christmas pop MV with vintage soul warmth. Brief footsteps crunching in snow, the front door closing, and the record needle dropping blend into the music. Her performance feels like a private celebration accidentally witnessed: witty, relaxed, and quietly magnetic.\n\nAVOID\nDigital hyper-sharpness, HDR, plastic skin, heavy fog filters, fake distressed borders, excessive scratches, frantic orbit shots, floating camera moves, exaggerated dancing,",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.1,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-0656a91c/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 午夜后的圣诞独舞 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《午夜后的圣诞独舞》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/f4151b0b-ad0d-4331-b9a4-7995f6a538c6.mp4",
+    "source": {
+      "url": "https://x.com/harboriis/status/2125802832838512782",
+      "author": "@harboriis",
+      "author_url": "https://x.com/harboriis",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@harboriis",
+      "license_url": null
+    },
+    "added_at": "2026-12-13",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者在 X 原帖自述，未经独立核实。提示词取自原帖 Prompt 段落，保留原文和换行。",
+      "zh-CN": "MAGI-2 为作者在 X 原帖自述，未经独立核实。提示词取自原帖 Prompt 段落，保留原文和换行。"
+    }
   }
 ]

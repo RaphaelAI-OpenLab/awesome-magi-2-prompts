@@ -16772,5 +16772,84 @@
       "en": "MAGI-2 为作者自述，未经独立核实。",
       "zh-CN": "MAGI-2 为作者自述，未经独立核实。"
     }
+  },
+  {
+    "id": "cms-d8c59aa2",
+    "status": "published",
+    "title": {
+      "en": "尼日利亚中学的毕业回忆",
+      "zh-CN": "尼日利亚中学的毕业回忆"
+    },
+    "summary": {
+      "en": "Create a heartwarming nostalgic 2D animated short film titled \"School Memories ❤️\" about a teenage Nigerian secondary school stude…",
+      "zh-CN": "社区 MAGI-2 视频案例（@abs_crea8or）：尼日利亚中学的毕业回忆。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Create a heartwarming nostalgic 2D animated short film titled \"School Memories ❤️\" about a teenage Nigerian secondary school student and his final year of friendships, laughter, and goodbyes.\n\nThe story begins early in the morning at a yellow school bus stop, with a green-and-white painted school gate in the background and a big neem tree casting soft shade. A cheerful teenage boy with short black hair, big expressive eyes, and a bright smile stands in a crisp white shirt, a striped school tie, ash-colored trousers, black shoes, and a prefect badge pinned to his chest, carrying a worn blue backpack. He waves goodbye to his mother, then hops onto the school bus, where his friends cheer and make space for him.\n\nNext, the students line up for morning assembly in the school yard, singing the national anthem and reciting the school pledge. The boy stands at the front with the other prefects, trying to look serious while his best friend makes funny faces from the line behind him.\n\nIn the classroom, with a green chalkboard, wooden desks, louvre windows, and a ceiling fan turning slowly, the teacher hands back a stack of exam scripts. The boy nervously opens his paper, then lights up with a huge grin as he sees a good score. His friends high-five him across the desks.\n\nAt break time, the school yard comes alive. Students play football, share meat pies and sachet water, and sit under the tree swapping jokes and secrets. The boy helps a younger pupil who dropped his books, and the little one smiles up at him with gratitude.\n\nLater, the whole class gathers for a farewell photo, wearing signed white shirts covered in colorful marker messages. They hug, laugh, and wipe a few happy tears.\n\nAt the end of the day, golden sunset light fills the empty classroom. The boy packs his bag, pauses at the door, and looks back at the desks, the chalkboard, and the faint chalk dust floating in the light, with a soft, emotional smile. He waves goodbye as the text \"School Memories ❤️\" appears on screen.\n\n**Visual Style:** Clean flat 2D cartoon animation, bold outlines, expressive faces, soft shading, warm and bright colors, simple detailed Nigerian school backgrounds, smooth character movement, nostalgic and emotional mood, consistent character design throughout.\n\n**Format:** Vertical 9:16, smooth transitions, short caption text overlays, consistent character appearance throughout the entire video.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-d8c59aa2/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 尼日利亚中学的毕业回忆 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《尼日利亚中学的毕业回忆》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/faaf26b5-1dc3-4833-9868-779762ac6180.mp4",
+    "source": {
+      "url": "https://x.com/abs_crea8or/status/2132037819334021474",
+      "author": "@abs_crea8or",
+      "author_url": "https://x.com/abs_crea8or",
+      "platform": "X",
+      "published_at": "2026-12-13"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@abs_crea8or",
+      "license_url": null
+    },
+    "added_at": "2026-12-14",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型 MAGI-2 为作者自述，未经独立核实。",
+      "zh-CN": "模型 MAGI-2 为作者自述，未经独立核实。"
+    }
   }
 ]

@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) · [All cases](../docs/ALL_CASES.md) · [简体中文](multi-shot-storytelling.zh-CN.md)
 
-Cases in category: **30** · Last sync: `2026-12-13 20:01:52 UTC` / `2026-12-14 04:01:52 UTC+8`
+Cases in category: **30** · Last sync: `2026-12-14 00:02:03 UTC` / `2026-12-14 08:02:03 UTC+8`
 
 | # | Added | Case | Task | Duration | Audio | Video | Source |
 | ---: | --- | --- | --- | ---: | --- | --- | --- |

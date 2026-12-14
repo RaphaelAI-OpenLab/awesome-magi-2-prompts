@@ -22,7 +22,7 @@
 
 | 去重案例总数 | CMS 同步记录 | 最后同步（UTC） | 最后同步（北京时间） | 完整索引 |
 | ---: | ---: | --- | --- | --- |
-| **204** | **217** | `2026-12-14 00:02:03` | `2026-12-14 08:02:03` | [浏览全部 204 个案例 →](docs/ALL_CASES.zh-CN.md) |
+| **207** | **220** | `2026-12-14 03:54:13` | `2026-12-14 11:54:13` | [浏览全部 207 个案例 →](docs/ALL_CASES.zh-CN.md) |
 
 ---
 
@@ -42,7 +42,7 @@
 
 ## 🏷️ 按分类浏览
 
-[全部 (204)](#all-cases) · [对白与口型同步 (22)](#category-dialogue-lip-sync) · [多镜头时间轴叙事 (30)](#category-multi-shot-storytelling) · [全能多素材一致性 (29)](#category-omni-reference) · [产品与商业广告 (104)](#category-product-commercials) · [音效、配乐与环境音 (8)](#category-sfx-ambience) · [电影感与动画风格 (11)](#category-cinematic-animation)
+[全部 (207)](#all-cases) · [对白与口型同步 (22)](#category-dialogue-lip-sync) · [多镜头时间轴叙事 (31)](#category-multi-shot-storytelling) · [全能多素材一致性 (29)](#category-omni-reference) · [产品与商业广告 (106)](#category-product-commercials) · [音效、配乐与环境音 (8)](#category-sfx-ambience) · [电影感与动画风格 (11)](#category-cinematic-animation)
 
 <a id="contents"></a>
 
@@ -132,13 +132,13 @@ SAMPLES=my_samples.json bash scripts/run_demo.sh
 
 | **指标** | **数量** |
 | --- | --- |
-| 🎬 素材总数 | **204** |
-| 📦 CMS 同步记录 | **217**（含 13 条同原帖合并去重） |
+| 🎬 素材总数 | **207** |
+| 📦 CMS 同步记录 | **220**（含 13 条同原帖合并去重） |
 | ⭐ 精选案例 | **6** |
-| 🔄 最后更新 | **2026年12月14日星期一 UTC 00:02:03** |
-| 📂 完整分页目录 | [全部 204 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) |
+| 🔄 最后更新 | **2026年12月14日星期一 UTC 03:54:13** |
+| 📂 完整分页目录 | [全部 207 个案例（分页直出，&lt;=96 KB）](docs/ALL_CASES.zh-CN.md) |
 
-<!-- cms-stats 217 2026-12-14T00:02:03Z -->
+<!-- cms-stats 220 2026-12-14T03:54:13Z -->
 
 <a id="featured"></a>
 
@@ -237,38 +237,38 @@ SAMPLES=my_samples.json bash scripts/run_demo.sh
 | 分类 | 案例数 | 分类目录 |
 | --- | ---: | --- |
 | <a id="category-dialogue-lip-sync"></a>对白与口型同步 | **22** | [查看分类 →](categories/dialogue-lip-sync.zh-CN.md) |
-| <a id="category-multi-shot-storytelling"></a>多镜头时间轴叙事 | **30** | [查看分类 →](categories/multi-shot-storytelling.zh-CN.md) |
+| <a id="category-multi-shot-storytelling"></a>多镜头时间轴叙事 | **31** | [查看分类 →](categories/multi-shot-storytelling.zh-CN.md) |
 | <a id="category-omni-reference"></a>全能多素材一致性 | **29** | [查看分类 →](categories/omni-reference.zh-CN.md) |
-| <a id="category-product-commercials"></a>产品与商业广告 | **104** | [查看分类 →](categories/product-commercials.zh-CN.md) |
+| <a id="category-product-commercials"></a>产品与商业广告 | **106** | [查看分类 →](categories/product-commercials.zh-CN.md) |
 | <a id="category-sfx-ambience"></a>音效、配乐与环境音 | **8** | [查看分类 →](categories/sfx-ambience.zh-CN.md) |
 | <a id="category-cinematic-animation"></a>电影感与动画风格 | **11** | [查看分类 →](categories/cinematic-animation.zh-CN.md) |
 
-### 最新收录（展示 20 / 204 条）
+### 最新收录（展示 20 / 207 条）
 
 | # | 收录日期 | 案例 | 分类 | 任务 | 音画 | 视频 | 来源 |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-13 | [无毛猫唱韩语生日歌](cases/cms-fb2d24bc/README.zh-CN.md) | 多镜头时间轴叙事 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/844a4bce-9636-4b82-ae13-9f37ebb137dd.mp4) | [@hype_boyo](https://x.com/hype_boyo/status/2125479042761789699) |
-| 2 | 2026-12-13 | [两名小巫师的魔法失误](cases/cms-9a2404c5/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/527d8856-1676-4f69-a816-94efaf5d6e0e.mp4) | [@LudovicCreator](https://x.com/LudovicCreator/status/2127115550522237352) |
-| 3 | 2026-12-13 | [废车场里的拾荒女孩与机器巨人](cases/cms-62c092a4/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/2bc6364b-f37e-49a3-92d4-f06838e3b45c.mp4) | [@sloosh_ai](https://x.com/sloosh_ai/status/2126334668060680232) |
-| 4 | 2026-12-13 | [村庄怪物场景｜MAGI-2 四模型对比](cases/cms-119768c9/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/42886892-6b5d-430d-a394-1f9e5390ef09.mp4) | [@hype_boyo](https://x.com/hype_boyo/status/2125946081905463756) |
-| 5 | 2026-12-13 | [午夜后的圣诞独舞](cases/cms-0656a91c/README.zh-CN.md) | 音效、配乐与环境音 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/f4151b0b-ad0d-4331-b9a4-7995f6a538c6.mp4) | [@harboriis](https://x.com/harboriis/status/2125802832838512782) |
-| 6 | 2026-12-12 | [错过公交后飞去上课](cases/cms-7c3e1319/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/00057830-c008-48ab-adf2-28cc16d42454.mp4) | [@anditiarizki](https://x.com/anditiarizki/status/2130973300994211891) |
-| 7 | 2026-12-12 | [三维动画女孩跳出显示器](cases/cms-130dda2d/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/04f52c18-f3e7-45e9-b41f-32b4cf678bb3.mp4) | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru/status/2125698035732943191) |
-| 8 | 2026-12-12 | [耗时七十年的圣诞魔术](cases/cms-0120c340/README.zh-CN.md) | 对白与口型同步 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/f4063e4e-2839-4ead-bacc-9f2e883cc942.mp4) | [@NexlowX](https://x.com/NexlowX/status/2130600290554380560) |
-| 9 | 2026-12-11 | [露台上的慵懒早晨（模型对照）](cases/cms-e48a6816/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/e1c3bbbf-a5c3-4751-a058-6c9e5781757f.mp4) | [@doctorwasif](https://x.com/doctorwasif/status/2131267234953887908) |
-| 10 | 2026-12-11 | [老灯塔看守人的四镜头角色设定片](cases/cms-95624f4c/README.zh-CN.md) | 对白与口型同步 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/1363e548-fd70-4803-8115-658699799164.mp4) | [@maxescu](https://x.com/maxescu/status/2125982339696099331) |
-| 11 | 2026-12-11 | [涩谷屋顶的自拍大战](cases/cms-62e86d09/README.zh-CN.md) | 多镜头时间轴叙事 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/cd0dd4c6-be67-48c4-89e6-f3e3d0e2cf84.mp4) | [@ai_lifehack55](https://x.com/ai_lifehack55/status/2130959051001577537) |
-| 12 | 2026-12-11 | [火星餐馆的机器人与奶昔（模型对照）](cases/cms-4f52b6d0/README.zh-CN.md) | 多镜头时间轴叙事 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/dfe00ff2-3d17-4df8-8f00-8fb2af5133ab.mp4) | [@nicravesh](https://x.com/nicravesh/status/2126390543139692989) |
-| 13 | 2026-12-11 | [隔离区巨兽失控（三模型对照）](cases/cms-1e3de6a6/README.zh-CN.md) | 音效、配乐与环境音 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/22015349-a265-49aa-b4aa-42e7ee61533a.mp4) | [@caravfxaigc](https://x.com/caravfxaigc/status/2130004360344293686) |
-| 14 | 2026-12-11 | [咖啡馆里的韩语直球告白](cases/cms-096b8095/README.zh-CN.md) | 对白与口型同步 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/4df4f13e-5c25-44ea-a5fd-02abb32c09c1.mp4) | [@johnAGI168](https://x.com/johnAGI168/status/2126160530729771248) |
-| 15 | 2026-12-10 | [出差归来时的门口迎接](cases/cms-db19eea5/README.zh-CN.md) | 对白与口型同步 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/28ed7ed5-58ba-41f7-8187-645a9feb7430.mp4) | [@nicebabycat](https://x.com/nicebabycat/status/2128405984808935862) |
-| 16 | 2026-12-10 | [赛博雨夜的摩托追击（三模型对照）](cases/cms-cb7cfa17/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/ee942476-97f9-47d2-bd34-d295a932a792.mp4) | [@liyue_ai](https://x.com/liyue_ai/status/2130283000298697092) |
-| 17 | 2026-12-10 | [调查船旁跃起的座头鲸（模型对照）](cases/cms-bea843e3/README.zh-CN.md) | 多镜头时间轴叙事 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/d4c6f18b-5c65-4d4f-a714-bb26f90b142b.mp4) | [@asei_ikarashi](https://x.com/asei_ikarashi/status/2130618469490290983) |
-| 18 | 2026-12-10 | [从铅笔素描跃入动漫城市](cases/cms-b899defc/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/4914464c-2025-452f-a2a7-abbb0b9386fb.mp4) | [@nrvisionai](https://x.com/nrvisionai/status/2125497820518199324) |
-| 19 | 2026-12-09 | [赌气时的拥抱（模型对照）](cases/cms-ef40ee28/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/5bafd362-35dd-475b-9eaa-e49a42941d8b.mp4) | [@YourAlphaMom](https://x.com/YourAlphaMom/status/2130043232058777903) |
-| 20 | 2026-12-09 | [红衣球员的过人与低射（模型对照）](cases/cms-e3258047/README.zh-CN.md) | 多镜头时间轴叙事 | `T2V` | 静音 | [MP4](https://awesome.raphael.app/materials/fe291ac7-f49b-4b8d-a7cc-61888af6f4f3.mp4) | [@genoneai](https://x.com/genoneai/status/2129800883580158243) |
+| 1 | 2026-12-14 | [巨齿鲨从深海掠过潜水员](cases/cms-ba87dde1/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/f202d3ca-73f9-4176-ac6f-03a0c61b035b.mp4) | [@JasonHeatony7](https://x.com/JasonHeatony7/status/2129119293723779443) |
+| 2 | 2026-12-14 | [向日葵夜空下放飞星光](cases/cms-b64b52ae/README.zh-CN.md) | 多镜头时间轴叙事 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/1552b251-36af-4304-99bf-b42f3f6bd094.mp4) | [@art_muse](https://x.com/art_muse/status/2129619205410767063) |
+| 3 | 2026-12-14 | [雨夜错过末班车的两人](cases/cms-a638b672/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/c945894f-ec24-4e47-964c-98b0b3b9296a.mp4) | [@LudovicCreator](https://x.com/LudovicCreator/status/2128927343750025564) |
+| 4 | 2026-12-13 | [无毛猫唱韩语生日歌](cases/cms-fb2d24bc/README.zh-CN.md) | 多镜头时间轴叙事 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/844a4bce-9636-4b82-ae13-9f37ebb137dd.mp4) | [@hype_boyo](https://x.com/hype_boyo/status/2125479042761789699) |
+| 5 | 2026-12-13 | [两名小巫师的魔法失误](cases/cms-9a2404c5/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/527d8856-1676-4f69-a816-94efaf5d6e0e.mp4) | [@LudovicCreator](https://x.com/LudovicCreator/status/2127115550522237352) |
+| 6 | 2026-12-13 | [废车场里的拾荒女孩与机器巨人](cases/cms-62c092a4/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/2bc6364b-f37e-49a3-92d4-f06838e3b45c.mp4) | [@sloosh_ai](https://x.com/sloosh_ai/status/2126334668060680232) |
+| 7 | 2026-12-13 | [村庄怪物场景｜MAGI-2 四模型对比](cases/cms-119768c9/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/42886892-6b5d-430d-a394-1f9e5390ef09.mp4) | [@hype_boyo](https://x.com/hype_boyo/status/2125946081905463756) |
+| 8 | 2026-12-13 | [午夜后的圣诞独舞](cases/cms-0656a91c/README.zh-CN.md) | 音效、配乐与环境音 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/f4151b0b-ad0d-4331-b9a4-7995f6a538c6.mp4) | [@harboriis](https://x.com/harboriis/status/2125802832838512782) |
+| 9 | 2026-12-12 | [错过公交后飞去上课](cases/cms-7c3e1319/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/00057830-c008-48ab-adf2-28cc16d42454.mp4) | [@anditiarizki](https://x.com/anditiarizki/status/2130973300994211891) |
+| 10 | 2026-12-12 | [三维动画女孩跳出显示器](cases/cms-130dda2d/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/04f52c18-f3e7-45e9-b41f-32b4cf678bb3.mp4) | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru/status/2125698035732943191) |
+| 11 | 2026-12-12 | [耗时七十年的圣诞魔术](cases/cms-0120c340/README.zh-CN.md) | 对白与口型同步 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/f4063e4e-2839-4ead-bacc-9f2e883cc942.mp4) | [@NexlowX](https://x.com/NexlowX/status/2130600290554380560) |
+| 12 | 2026-12-11 | [露台上的慵懒早晨（模型对照）](cases/cms-e48a6816/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/e1c3bbbf-a5c3-4751-a058-6c9e5781757f.mp4) | [@doctorwasif](https://x.com/doctorwasif/status/2131267234953887908) |
+| 13 | 2026-12-11 | [老灯塔看守人的四镜头角色设定片](cases/cms-95624f4c/README.zh-CN.md) | 对白与口型同步 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/1363e548-fd70-4803-8115-658699799164.mp4) | [@maxescu](https://x.com/maxescu/status/2125982339696099331) |
+| 14 | 2026-12-11 | [涩谷屋顶的自拍大战](cases/cms-62e86d09/README.zh-CN.md) | 多镜头时间轴叙事 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/cd0dd4c6-be67-48c4-89e6-f3e3d0e2cf84.mp4) | [@ai_lifehack55](https://x.com/ai_lifehack55/status/2130959051001577537) |
+| 15 | 2026-12-11 | [火星餐馆的机器人与奶昔（模型对照）](cases/cms-4f52b6d0/README.zh-CN.md) | 多镜头时间轴叙事 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/dfe00ff2-3d17-4df8-8f00-8fb2af5133ab.mp4) | [@nicravesh](https://x.com/nicravesh/status/2126390543139692989) |
+| 16 | 2026-12-11 | [隔离区巨兽失控（三模型对照）](cases/cms-1e3de6a6/README.zh-CN.md) | 音效、配乐与环境音 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/22015349-a265-49aa-b4aa-42e7ee61533a.mp4) | [@caravfxaigc](https://x.com/caravfxaigc/status/2130004360344293686) |
+| 17 | 2026-12-11 | [咖啡馆里的韩语直球告白](cases/cms-096b8095/README.zh-CN.md) | 对白与口型同步 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/4df4f13e-5c25-44ea-a5fd-02abb32c09c1.mp4) | [@johnAGI168](https://x.com/johnAGI168/status/2126160530729771248) |
+| 18 | 2026-12-10 | [出差归来时的门口迎接](cases/cms-db19eea5/README.zh-CN.md) | 对白与口型同步 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/28ed7ed5-58ba-41f7-8187-645a9feb7430.mp4) | [@nicebabycat](https://x.com/nicebabycat/status/2128405984808935862) |
+| 19 | 2026-12-10 | [赛博雨夜的摩托追击（三模型对照）](cases/cms-cb7cfa17/README.zh-CN.md) | 产品与商业广告 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/ee942476-97f9-47d2-bd34-d295a932a792.mp4) | [@liyue_ai](https://x.com/liyue_ai/status/2130283000298697092) |
+| 20 | 2026-12-10 | [调查船旁跃起的座头鲸（模型对照）](cases/cms-bea843e3/README.zh-CN.md) | 多镜头时间轴叙事 | `T2V` | 有声 | [MP4](https://awesome.raphael.app/materials/d4c6f18b-5c65-4d4f-a714-bb26f90b142b.mp4) | [@asei_ikarashi](https://x.com/asei_ikarashi/status/2130618469490290983) |
 
-**[👉 浏览全部 204 个案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
+**[👉 浏览全部 207 个案例（完整分页目录）→](docs/ALL_CASES.zh-CN.md)**
 
 <a id="using"></a>
 

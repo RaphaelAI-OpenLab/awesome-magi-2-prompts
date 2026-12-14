@@ -16298,5 +16298,242 @@
       "en": "MAGI-2 由作者自述，未经独立核实。完整提示词来自同一作者对原帖的回复：https://x.com/LudovicCreator/status/2127115573146374465",
       "zh-CN": "MAGI-2 由作者自述，未经独立核实。完整提示词来自同一作者对原帖的回复：https://x.com/LudovicCreator/status/2127115573146374465"
     }
+  },
+  {
+    "id": "cms-b64b52ae",
+    "status": "published",
+    "title": {
+      "en": "向日葵夜空下放飞星光",
+      "zh-CN": "向日葵夜空下放飞星光"
+    },
+    "summary": {
+      "en": "Thick impasto oil painting in a post-impressionist style, heavy palette-knife strokes, a swirling cobalt night sky with golden spi…",
+      "zh-CN": "社区 MAGI-2 视频案例（@art_muse）：向日葵夜空下放飞星光。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Thick impasto oil painting in a post-impressionist style, heavy palette-knife strokes, a swirling cobalt night sky with golden spiral stars and a blazing yellow moon, a field of sunflowers, dark cypress trees on blue hills. Only one person: a young woman with dark hair in a loose bun and a flowing pale blue dress. The fairy is a tiny firefly-sized sprite of golden light that never grows.\n0–5s: She walks through the sunflowers at night as a golden glow pulses inside one closed flower.\n5–10s: She parts the petals and frees the tiny fairy onto her fingertip.\n10–15s: The fairy zips off in golden sparks, the sunflowers bloom brighter, and she spins, laughing.\n15–20s: The fairy circles her in a whirl of glowing petals and she rises into the swirling sky.\n20–25s: She soars through the spiralling stars as they burst into golden blossoms.\n25–30s: She floats back down, the fairy leaves a glowing star-seed in her palm, then becomes a new star.\nSound: magical chimes, an orchestral swell, wind through the sunflowers.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "3:4",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-b64b52ae/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 向日葵夜空下放飞星光 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《向日葵夜空下放飞星光》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/1552b251-36af-4304-99bf-b42f3f6bd094.mp4",
+    "source": {
+      "url": "https://x.com/art_muse/status/2129619205410767063",
+      "author": "@art_muse",
+      "author_url": "https://x.com/art_muse",
+      "platform": "X",
+      "published_at": "2026-12-06"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@art_muse",
+      "license_url": null
+    },
+    "added_at": "2026-12-14",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词见同一作者的原帖回复 https://x.com/art_muse/status/2129619295273415085",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词见同一作者的原帖回复 https://x.com/art_muse/status/2129619295273415085"
+    }
+  },
+  {
+    "id": "cms-ba87dde1",
+    "status": "published",
+    "title": {
+      "en": "巨齿鲨从深海掠过潜水员",
+      "zh-CN": "巨齿鲨从深海掠过潜水员"
+    },
+    "summary": {
+      "en": "A colossal prehistoric megalodon shark rises from the pitch-black abyss of the deep ocean toward a lone scuba diver hovering in th…",
+      "zh-CN": "社区 MAGI-2 视频案例（@JasonHeatony7）：巨齿鲨从深海掠过潜水员。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "A colossal prehistoric megalodon shark rises from the pitch-black abyss of the deep ocean toward a lone scuba diver hovering in the dim blue water, a single flashlight beam cutting through drifting particles. The megalodon is enormous, scarred and ancient, with a massive jaw full of jagged teeth and cold, lifeless black eyes. Everything is already fully formed.\n\n0–2s: Wide shot looking down past the diver's fins into total darkness below, the flashlight beam fading into the black, a faint massive shape shifting far beneath.\n2–4s: Low angle from deep below looking up as the giant silhouette of the megalodon glides slowly upward out of the abyss, the tiny diver outlined against the faint light from the surface above.\n4–6s: Close-up of the diver's mask as their eyes widen, bubbles bursting from the regulator, the flashlight trembling as it swings downward.\n6–8s: The flashlight beam lands on the megalodon's face rising straight toward the camera, its jaws slowly opening to reveal rows of huge serrated teeth, scars and barnacles across its snout.\n8–10s: Side shot as the megalodon surges upward right past the diver, its gigantic body sliding by just feet away, the swirling current tumbling the diver, and its huge tail sweeping past and vanishing into the gloom.\n\nLock: exactly 1 megalodon and 1 diver. The shark only rises and passes beside the diver; it never bites or touches them, and the diver is never hurt. The shark keeps the same size and shape with no morphing, and moves with realistic, heavy underwater physics, everything in sync.\n\nSound, loud and clearly audible the whole time: deep underwater rumble, the diver's heavy breathing and bubbles, a low ominous heartbeat-like drum, a massive whoosh of water as the shark passes, and a dark, swelling horror orchestral score.\n\nNo text. No subtitles. Photorealistic cinematic deep-sea horror footage, dark and dramatic lighting, horizontal 16:9.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 10.0,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-ba87dde1/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 巨齿鲨从深海掠过潜水员 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《巨齿鲨从深海掠过潜水员》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/f202d3ca-73f9-4176-ac6f-03a0c61b035b.mp4",
+    "source": {
+      "url": "https://x.com/JasonHeatony7/status/2129119293723779443",
+      "author": "@JasonHeatony7",
+      "author_url": "https://x.com/JasonHeatony7",
+      "platform": "X",
+      "published_at": "2026-12-05"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@JasonHeatony7",
+      "license_url": null
+    },
+    "added_at": "2026-12-14",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-a638b672",
+    "status": "published",
+    "title": {
+      "en": "雨夜错过末班车的两人",
+      "zh-CN": "雨夜错过末班车的两人"
+    },
+    "summary": {
+      "en": "STYLE: 2D Japanese anime feature film, hand-drawn cel shading, clean line art, painted backgrounds, soft bloom on lights, visible…",
+      "zh-CN": "社区 MAGI-2 视频案例（@LudovicCreator）：雨夜错过末班车的两人。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "STYLE: 2D Japanese anime feature film, hand-drawn cel shading, clean line art, painted backgrounds, soft bloom on lights, visible falling rain streaks.\nFORMAT: 30 seconds, 9:16 vertical, seven shots with timed cuts.\nSCENE CONTEXT: A small open-air countryside train station at night in heavy rain. One single-track platform on each side of the rails, lit by old white platform lamps and the warm glow of a vending machine. A round station clock hangs above the right platform. Wet concrete reflects the lights. Dark rice fields and mountains behind.\n\nCHARACTERS (keep identical in every shot):\n- The girl: a high school girl with short dark brown bob hair and straight bangs, green eyes, navy blazer school uniform with a red ribbon tie, pleated grey skirt, a yellow closed umbrella in her hand, a small charm hanging from her school bag.\n- The boy: a high school boy with messy black hair, brown eyes, white short-sleeved school shirt soaked through, black trousers, holding a broken black umbrella bent inside out.\n\nTIMELINE:\n0 to 4 seconds: medium-wide vertical shot, static, from the end of the platform. The girl runs along the wet platform toward a stopped two-car local train, splashing through puddles, her bag bouncing. Sound: heavy rain, her shoes slapping wet concrete, the train's departure chime. Cut on action.\n\n4 to 8 seconds: medium shot, side view, static. She reaches the train just as the doors slide shut in front of her. She stops, and her open palm lands flat on the cold glass of the closed door. Sound: the pneumatic hiss and thump of the doors closing, then her palm tapping the glass. Hard cut.\n\n8 to 12 seconds: close-up of her face, static. She is breathing hard, wet bangs stuck to her forehead, as the train starts moving and its window lights slide across her face from left to right. Sound: the train engine rising and the wheels clacking as it pulls away. Cut on action.\n\n12 to 17 seconds: medium-wide shot from just behind her shoulder, static. The last train car slides out of frame and reveals the opposite platform across the rails: the boy stands there under a platform lamp, also out of breath, holding his broken umbrella. They see each other. Sound: train clacks fading into the distance, rain becomes the main sound.\n\n17 to 21 seconds: medium shot of the boy, static, facing camera from across the tracks. He looks at her, slowly lifts his broken inside-out umbrella with an embarrassed expression, then points up at the station clock above him and gives a small helpless shrug. Sound: rain, the broken umbrella's metal ribs rattling as he lifts it.\n\n21 to 25 seconds: medium close-up of the girl, static. She covers her mouth with her hand and her shoulders shake as she laughs silently, eyes closed, then lowers her hand and smiles warmly at him. Sound: rain, one soft breathy laugh, a soft gentle piano melody begins.\n\n25 to 30 seconds: wide vertical shot from the level of the tracks, static. Both stand on opposite platforms under their lamps, rain falling between them in the light. The girl opens her yellow umbrella with a soft pop and holds it up toward him across the tracks; he smiles and raises his broken umbrella in reply. Hold this final image still for the last second. Sound: the umbrella pop, rain, soft piano.\n\nAUDIO: no speech and no words at any moment; foley first (footsteps, doors, train, umbrellas), then rain ambience; soft piano only from 21 seconds to the end.\nPOSITIVE LOCKS: same faces, hair and uniforms for both characters in every shot; the girl always on the left platform, the boy always on the right platform; both characters keep their mouths closed except for the girl's silent laugh; night rain and white platform lamp lighting throughout; 2D anime style in every shot; exactly two people on screen.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 25,
+      "resolution": "720p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-a638b672/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 雨夜错过末班车的两人 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《雨夜错过末班车的两人》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/c945894f-ec24-4e47-964c-98b0b3b9296a.mp4",
+    "source": {
+      "url": "https://x.com/LudovicCreator/status/2128927343750025564",
+      "author": "@LudovicCreator",
+      "author_url": "https://x.com/LudovicCreator",
+      "platform": "X",
+      "published_at": "2026-12-04"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@LudovicCreator",
+      "license_url": null
+    },
+    "added_at": "2026-12-14",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词见同一作者的原帖回复 https://x.com/LudovicCreator/status/2128927366495830165",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词见同一作者的原帖回复 https://x.com/LudovicCreator/status/2128927366495830165"
+    }
   }
 ]

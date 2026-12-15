@@ -16930,5 +16930,716 @@
       "en": "MAGI-2 型号为作者自述，未经独立核实。完整提示词按作者关联回复中的原图转录，保留段落结构：https://x.com/leaf_sanren/status/2126223495608836263",
       "zh-CN": "MAGI-2 型号为作者自述，未经独立核实。完整提示词按作者关联回复中的原图转录，保留段落结构：https://x.com/leaf_sanren/status/2126223495608836263"
     }
+  },
+  {
+    "id": "cms-601d7d54",
+    "status": "published",
+    "title": {
+      "en": "黎明醒来的苔藓巨人",
+      "zh-CN": "黎明醒来的苔藓巨人"
+    },
+    "summary": {
+      "en": "7 shots. Total 25 seconds — shot 1 0.0–3.0s, shot 2 3.0–7.0s, shot 3 7.0–11.0s, shot 4 11.0–15.5s, shot 5 15.5–19.0s, shot 6 19.0–…",
+      "zh-CN": "社区 MAGI-2 视频案例（@HarrysKomi）：黎明醒来的苔藓巨人。"
+    },
+    "category": "cinematic-animation",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "7 shots. Total 25 seconds — shot 1 0.0–3.0s, shot 2 3.0–7.0s, shot 3 7.0–11.0s, shot 4 11.0–15.5s, shot 5 15.5–19.0s, shot 6 19.0–22.5s, shot 7 22.5–25.0s. Hard cuts, no dissolves. Slow motion only on 0.3–2.2s and 12.0–14.5s; everything else real-time.\n\nStyle: painterly folk-epic, shot on 35mm with 2x anamorphic lenses — organic grain, oval bokeh, soft flare only from the sun, natural light only. Photoreal, NOT a 3D render, NOT a game engine, NOT a cartoon. 24fps, 180-degree shutter, real motion blur, no warping, no morphing.\n\nNO ON-SCREEN TEXT — CRITICAL: no captions, titles, logos, watermarks or overlays.\n\nTHE WOODCUTTER: wiry man, 175cm, wind-burned fair skin, unkempt brown beard, hair under a frayed wool hood. Grey wool tunic, patched brown cloak, linen leg wraps, worn leather boots, a long-handled iron axe.\n\nTHE GIANT — CRITICAL: a living hill, roughly 60 metres tall when risen, body of weathered grey rock and packed dark earth under a thick skin of wet moss and ferns, young birches growing from its back. Face: craggy boulder brow, heavy stone jaw, a beard of hanging roots, deep-set eyes of wet amber. It moves with enormous slowness and weight. Its micro life: a long slow blink of a mossy stone lid, the root beard swaying, each exhale pushing mist and leaves outward.\n\nATMOSPHERE — CRITICAL: a cold dawn in a pine valley. Thick valley mist holds at uniform density, visibility falling off with distance, drifting slowly downhill as one mass. Fine drizzle slants in the wind. Wind gusts in uneven pulses through the pines, bending ferns and lifting the woodcutter's cloak. Water drips from every branch and moss edge.\n\nLIVING BODIES — CRITICAL: the woodcutter's breath goes from steady chopping rhythm to shallow, high, ragged panting; eyes wide with irregular blinks, a hard squeeze-blink as debris falls; brows up and pulled together, lips parted, a hard swallow; fingers white on the axe handle, then trembling; weight scrambling, boots slipping in mud.\n\nHOOK — SHOT 1 (0.0–3.0s) — FIRST FRAME already mid-swing. 29° (85mm) low close-up at the base of a moss-covered root: the axe bites deep, wet wood chips and moss burst toward lens in slow motion 0.3–2.2s. The root flinches and pulls back into the earth on its own. Hard cut.\n\nSHOT 2 (3.0–7.0s) — 107° (16mm) extreme wide from the far side of the valley, locked-off tripod: the whole forested hill shudders, a flock of birds explodes from its trees, mist sliding off its slopes. The woodcutter is a tiny figure halfway up the slope.\n\nSHOT 3 (7.0–11.0s) — 47° (50mm) heavy handheld at his height: the ground splits under his boots, roots tear up out of the soil around him like snapping ropes. He staggers, falls backward into the mud, scrambles away on elbows, still gripping the axe.\n\nSHOT 4 (11.0–15.5s) — 18° (120mm) telephoto from across the valley, a slow crane rise: in slow motion 12.0–14.5s the hill rises — pine trees tilt and topple off its back, curtains of soil and stones pour down its flanks, boulders rolling into the mist.\n\nSHOT 5 (15.5–19.0s) — 84° (22mm) worm's-eye low angle from the woodcutter's position looking up: the giant's head breaks out of the slope above him, soil streaming off the stone brow, root beard dripping water onto him. One amber eye slowly opens.\n\nSHOT 6 (19.0–22.5s) — 34° (65mm) over the woodcutter's shoulder: the giant leans down through the mist, its exhale pushing his cloak back. Its enormous hand lowers and rests on the ground in front of him, palm up, soil trickling between stone fingers.\n\nSHOT 7 (22.5–25.0s) — 18° (120mm) close-up on the woodcutter, slow push-in: his breath shaking, eyes moving from the palm up to the amber eye. His grip on the axe loosens a little, fingers twitching. He does not move yet. The clip ends unresolved.\n\nCAMERA: handheld near the woodcutter with real shoulder weight, breath and over-corrections; the rise on a slow crane arc; never gimbal-glide, never floating drone.\n\nLIGHT & COLOUR: overcast dawn as a soft cool top light; a low warm sun breaks through the cloud from frame-right during shots 5–7, rim-lighting the mist and catching the amber eye. ~65% desaturated moss green and grey mist; ~25% wet slate rock and dark bark brown; ~10% pale amber from the sunbreak and the eye.\n\nPHYSICS: thousands of tons of mass — the ground heaves in slow waves, trees lean slowly before falling fast, soil and stones fall with true gravity, the hand lands with a heavy thump that shakes droplets off the ferns. Nothing floats.\n\nAUDIO: diegetic only. The axe thunk, a deep groaning of earth, roots snapping like rope, soil tearing, trunks cracking and crashing, rocks grinding, its slow rumbling exhale, wind, drizzle, dripping water, the woodcutter's ragged breathing. No music, no score, no drone, no dialogue.\n\nLOCKS: chop, the hill shudders, ground splits, the giant rises, the eye opens, the open palm, his hesitation. Same woodcutter and giant throughout. Skin matte, never plastic. No CGI look, no AI smoothness.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 22.6,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-601d7d54/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 黎明醒来的苔藓巨人 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《黎明醒来的苔藓巨人》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/d5ee0538-24cc-4ed1-b2e7-9fe57d1ee0e6.mp4",
+    "source": {
+      "url": "https://x.com/HarrysKomi/status/2125821529187569964",
+      "author": "@HarrysKomi",
+      "author_url": "https://x.com/HarrysKomi",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@HarrysKomi",
+      "license_url": null
+    },
+    "added_at": "2026-12-15",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。提示词来自作者回复：https://x.com/HarrysKomi/status/2125822531957674289",
+      "zh-CN": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。提示词来自作者回复：https://x.com/HarrysKomi/status/2125822531957674289"
+    }
+  },
+  {
+    "id": "cms-c5bfc32e",
+    "status": "published",
+    "title": {
+      "en": "感恩节餐桌灵感时装秀",
+      "zh-CN": "感恩节餐桌灵感时装秀"
+    },
+    "summary": {
+      "en": "20-second humorous luxury fashion film featuring three original adult models wearing spectacular sculptural outfits inspired by Th…",
+      "zh-CN": "社区 MAGI-2 视频案例（@airina_xyz）：感恩节餐桌灵感时装秀。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "20-second humorous luxury fashion film featuring three original adult models wearing spectacular sculptural outfits inspired by Thanksgiving foods. All outfits are modest, fully covering and made from realistic artistic textiles rather than actual food. A dramatic minimalist runway with warm amber spotlights and autumn-colored décor.\n- 00:00–00:02: Extreme macro of golden pleated fabric resembling a beautifully baked pie crust.\n- 00:02–00:04: Full-body tracking shot of an elegant model wearing a sculptural pumpkin-pie-inspired gown.\n- 00:04–00:06: Side-angle shot as the layered golden fabric moves naturally with her steps.\n- 00:06–00:08: A second model appears wearing a sophisticated burgundy coat covered in cranberry-like velvet spheres.\n- 00:08–00:10: Macro shot of the decorative spheres gently moving against the fabric.\n- 00:10–00:12: Low-angle shot of a third model wearing an elaborate cream-colored sculptural outfit inspired by mashed potatoes.\n- 00:12–00:14: Dynamic orbit as all three models pose together.\n- 00:14–00:17: Reverse shot revealing an intensely serious fashion critic taking notes.\n- 00:17–00:20: Close-up of the critic whispering, \"I'm getting hungry.\"\nMaintain exact garment construction and consistent character identities. Realistic textile weight, fabric inertia, sophisticated runway cinematography and deadpan performances. SFX: measured footsteps, fabric movement, camera shutters and synchronized dialogue. No music.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 20.3,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-c5bfc32e/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 感恩节餐桌灵感时装秀 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《感恩节餐桌灵感时装秀》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/3d16501c-4c9d-4339-9139-a24cbc2d8642.mp4",
+    "source": {
+      "url": "https://x.com/airina_xyz/status/2125847082108121454",
+      "author": "@airina_xyz",
+      "author_url": "https://x.com/airina_xyz",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@airina_xyz",
+      "license_url": null
+    },
+    "added_at": "2026-12-15",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。",
+      "zh-CN": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-73884088",
+    "status": "published",
+    "title": {
+      "en": "土豆泥火山爆发",
+      "zh-CN": "土豆泥火山爆发"
+    },
+    "summary": {
+      "en": "No music. 20-second spectacular comedic disaster movie set entirely on a Thanksgiving dinner plate. An enormous mountain of mashed…",
+      "zh-CN": "社区 MAGI-2 视频案例（@airina_xyz）：土豆泥火山爆发。"
+    },
+    "category": "sfx-ambience",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "No music. 20-second spectacular comedic disaster movie set entirely on a Thanksgiving dinner plate. An enormous mountain of mashed potatoes resembles a volcanic landscape, surrounded by roasted vegetables and tiny original miniature explorer figures. Photorealistic food textures, dramatic low-angle cinematography and exaggerated practical-effects spectacle.\n00:00–00:02: Extreme macro of bubbling brown gravy inside the mashed potato crater.\n00:02–00:04: Wide miniature shot of two explorers examining the trembling potato mountain.\n00:04–00:06: Close-up of one explorer pointing toward the bubbling summit in alarm.\n00:06–00:08: Slow-motion eruption as thick gravy spills over the mountain's edge.\n00:08–00:10: Ground-level tracking shot of the explorers running between enormous peas.\n00:10–00:12: Macro shot of gravy flowing through a miniature valley of roasted vegetables.\n00:12–00:14: One explorer climbs onto a broccoli floret for safety.\n00:14–00:17: Dramatic aerial reveal of the entire gravy-covered landscape.\n00:17–00:20: Cut to the real Thanksgiving table. A hungry diner casually scoops up the entire mountain with a spoon.\nMaintain consistent miniature scale, believable gravy viscosity, detailed food textures and spatially coherent action. SFX: bubbling gravy, dramatic rumbling, tiny footsteps, liquid splashes and cutlery. No music.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 20.3,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-73884088/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 土豆泥火山爆发 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《土豆泥火山爆发》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/629559ea-2575-4e8b-b394-29d01c02b1ef.mp4",
+    "source": {
+      "url": "https://x.com/airina_xyz/status/2125923057130975656",
+      "author": "@airina_xyz",
+      "author_url": "https://x.com/airina_xyz",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@airina_xyz",
+      "license_url": null
+    },
+    "added_at": "2026-12-15",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。",
+      "zh-CN": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-5fb4e891",
+    "status": "published",
+    "title": {
+      "en": "感恩节餐桌上的连环追问",
+      "zh-CN": "感恩节餐桌上的连环追问"
+    },
+    "summary": {
+      "en": "Style: Vintage hand-drawn editorial caricature 20-second fast-paced animated comedy with intricate pen-and-ink cross-hatching, col…",
+      "zh-CN": "社区 MAGI-2 视频案例（@airina_xyz）：感恩节餐桌上的连环追问。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Style: Vintage hand-drawn editorial caricature\n20-second fast-paced animated comedy with intricate pen-and-ink cross-hatching, colored-pencil shading, warm watercolor washes and exaggerated vintage caricature proportions. An awkward young adult man with enormous round glasses and a mustard sweater sits at a Thanksgiving dinner table surrounded by excessively curious elderly relatives.\n00:00–00:02: Extreme close-up of the young man's nervous eyes as an elderly aunt leans toward him.\n00:02–00:04: The aunt asks, \"So, are you dating anyone?\"\n00:04–00:06: Before he can answer, an uncle asks, \"How's your career?\"\n00:06–00:08: Another aunt interrupts, \"When are you buying a house?\"\n00:08–00:10: Rapid rotating camera around the increasingly overwhelmed young man.\n00:10–00:12: Close-up of sweat forming beneath his oversized glasses.\n00:12–00:14: His grandmother suddenly raises her hand to silence everyone.\n00:14–00:17: She gently asks, \"Would you like more potatoes?\"\n00:17–00:20: He grabs her hands, looks at her with enormous grateful eyes and whispers, \"You're my favorite.\"\nMaintain distinct caricature faces, clothing, seating arrangements and organic sketchy textures. Rapid conversational timing, expressive reaction animation and accurate speaker-specific lip-sync. SFX: overlapping room chatter, cutlery, nervous breathing and synchronized dialogue. No music.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 20.3,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-5fb4e891/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 感恩节餐桌上的连环追问 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《感恩节餐桌上的连环追问》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/0a246fcb-ed91-4f43-b611-378adb6ed22f.mp4",
+    "source": {
+      "url": "https://x.com/airina_xyz/status/2125878259632234612",
+      "author": "@airina_xyz",
+      "author_url": "https://x.com/airina_xyz",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@airina_xyz",
+      "license_url": null
+    },
+    "added_at": "2026-12-15",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。",
+      "zh-CN": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-b37440d9",
+    "status": "published",
+    "title": {
+      "en": "感恩节主人坐不下的一顿饭",
+      "zh-CN": "感恩节主人坐不下的一顿饭"
+    },
+    "summary": {
+      "en": "20-second fast-paced Thanksgiving sitcom following an exhausted female host with short curly hair, a burgundy blouse and a cream a…",
+      "zh-CN": "社区 MAGI-2 视频案例（@airina_xyz）：感恩节主人坐不下的一顿饭。"
+    },
+    "category": "sfx-ambience",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "20-second fast-paced Thanksgiving sitcom following an exhausted female host with short curly hair, a burgundy blouse and a cream apron. Every time she attempts to sit down and eat, another family member asks her for something. Cozy suburban dining room connected to a warm kitchen.\n- 00:00–00:02: Close-up of the host finally raising a forkful of food toward her mouth.\n- 00:02–00:04: A relative calls, \"More gravy, please!\"\n- 00:04–00:06: Tracking shot of her returning from the kitchen with a gravy boat.\n- 00:06–00:08: She sits down again. Another guest asks, \"Do we have extra napkins?\"\n- 00:08–00:10: Rapid cut as she distributes napkins around the table.\n- 00:10–00:12: She raises her fork again. Someone asks, \"Where's the butter?\"\n- 00:12–00:14: Close-up of her eye twitching.\n- 00:14–00:17: She quietly carries her plate into the kitchen and closes the door.\n- 00:17–00:20: Wide shot of her peacefully eating at the kitchen counter while muffled requests continue outside.\nMaintain consistent facial identity, costume, plate contents and connected kitchen-dining-room geography. Natural ensemble performances, fast reaction cuts and believable conversational pacing. SFX: footsteps, cutlery, plates, door closing and synchronized dialogue. No music.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 20.3,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-b37440d9/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 感恩节主人坐不下的一顿饭 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《感恩节主人坐不下的一顿饭》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/d8c051ec-e1ce-4cd0-b51b-830735721bd7.mp4",
+    "source": {
+      "url": "https://x.com/airina_xyz/status/2125817109007773872",
+      "author": "@airina_xyz",
+      "author_url": "https://x.com/airina_xyz",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@airina_xyz",
+      "license_url": null
+    },
+    "added_at": "2026-12-15",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。",
+      "zh-CN": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-7b7ecb93",
+    "status": "published",
+    "title": {
+      "en": "感恩节晚饭后的白日梦",
+      "zh-CN": "感恩节晚饭后的白日梦"
+    },
+    "summary": {
+      "en": "20-second humorous cinematic fantasy following an original middle-aged man with curly brown hair, round glasses and an orange knit…",
+      "zh-CN": "社区 MAGI-2 视频案例（@airina_xyz）：感恩节晚饭后的白日梦。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "20-second humorous cinematic fantasy following an original middle-aged man with curly brown hair, round glasses and an orange knitted sweater experiencing an overwhelming wave of sleepiness after Thanksgiving dinner. Begin with naturalistic live-action cinematography, then transition into an elaborate surreal dreamscape.\n00:00–00:02: Extreme close-up of the man swallowing his final bite of pumpkin pie.\n00:02–00:04: Medium shot as he leans backward with a deeply satisfied expression.\n00:04–00:06: Extreme close-up of his eyelids slowly closing.\n00:06–00:08: Match cut to him falling backward through an enormous sky filled with floating pillows.\n00:08–00:10: Wide aerial shot as he lands on a gigantic soft mashed potato mountain.\n00:10–00:12: A river of warm gravy flows peacefully beside him.\n00:12–00:14: He wraps himself in a gigantic fluffy dinner roll like a blanket.\n00:14–00:17: Match cut back to reality, where he is asleep on the living-room sofa.\n00:17–00:20: Wide reveal of every other family member asleep in identical positions around him.\nMaintain the protagonist's facial identity and clothing across the realistic and surreal environments. Soft dreamy physics, elegant match cuts, rich food textures and natural sleeping poses. SFX: cutlery, exaggerated yawning, gentle wind, soft landing and rhythmic snoring. No music.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 20.3,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-7b7ecb93/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 感恩节晚饭后的白日梦 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《感恩节晚饭后的白日梦》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/4a989eb6-1ede-4779-beb7-5120ded57896.mp4",
+    "source": {
+      "url": "https://x.com/airina_xyz/status/2125893108101685511",
+      "author": "@airina_xyz",
+      "author_url": "https://x.com/airina_xyz",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@airina_xyz",
+      "license_url": null
+    },
+    "added_at": "2026-12-15",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。",
+      "zh-CN": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-92c90002",
+    "status": "published",
+    "title": {
+      "en": "微型机械烘焙坊",
+      "zh-CN": "微型机械烘焙坊"
+    },
+    "summary": {
+      "en": "Style: Handmade miniature mechanical animation 20-second whimsical stop-motion film inside a miniature autumn bakery staffed by ti…",
+      "zh-CN": "社区 MAGI-2 视频案例（@airina_xyz）：微型机械烘焙坊。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Style: Handmade miniature mechanical animation\n20-second whimsical stop-motion film inside a miniature autumn bakery staffed by tiny original wooden mechanical bakers. Intricate brass mechanisms, visible gears, wooden conveyor belts, handmade felt aprons and warm amber lighting. Every machine contributes to making one pumpkin pie.\n00:00–00:02: Macro shot of a miniature mechanical arm placing an empty pastry shell onto a conveyor.\n00:02–00:04: Tracking shot of the pastry shell moving between rotating brass gears.\n00:04–00:06: A small mechanical piston dispenses smooth pumpkin filling into the shell.\n00:06–00:08: Overhead shot of a rotating tool smoothing the filling.\n00:08–00:10: A tiny wooden baker rhythmically crimps the pastry edges.\n00:10–00:12: The pie moves into a miniature glowing oven.\n00:12–00:14: Match cut to the finished golden pie emerging.\n00:14–00:16: A mechanical nozzle adds a precise spiral of whipped topping.\n00:16–00:18: An exhausted wooden baker approaches the finished pie with a fork.\n00:18–00:20: The conveyor immediately carries the pie away. The baker watches with devastated painted eyes.\nMaintain logical assembly-line progression, consistent mechanical construction, convincing food textures and handcrafted stop-motion aesthetics. SFX: gears clicking, filling dispensing, conveyor movement, oven door and a tiny disappointed squeak. No music.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 20.3,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-92c90002/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 微型机械烘焙坊 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《微型机械烘焙坊》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/82390d6e-ac57-443c-8902-659ee657dca4.mp4",
+    "source": {
+      "url": "https://x.com/airina_xyz/status/2125834975354445978",
+      "author": "@airina_xyz",
+      "author_url": "https://x.com/airina_xyz",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@airina_xyz",
+      "license_url": null
+    },
+    "added_at": "2026-12-15",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。",
+      "zh-CN": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-b2e1dbd9",
+    "status": "published",
+    "title": {
+      "en": "穿越八个场景的感恩节餐桌",
+      "zh-CN": "穿越八个场景的感恩节餐桌"
+    },
+    "summary": {
+      "en": "Style: Surreal architectural cinematography 20-second cinematic visual experiment centered on a beautifully arranged Thanksgiving…",
+      "zh-CN": "社区 MAGI-2 视频案例（@airina_xyz）：穿越八个场景的感恩节餐桌。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Style: Surreal architectural cinematography\n20-second cinematic visual experiment centered on a beautifully arranged Thanksgiving dinner table with a rust-colored linen tablecloth, ceramic dishes, pumpkins and autumn flowers. The table remains visually identical while its surrounding environment changes through a series of precisely matched cinematic cuts. A single original woman wearing a cream sweater sits at the table throughout.\n00:00–00:02: Close-up of the woman placing a golden dinner roll onto her plate inside a cozy farmhouse.\n00:02–00:04: Match cut to the identical table standing in the middle of a golden autumn forest.\n00:04–00:06: She reaches for her glass as the environment changes into a vast desert at sunset.\n00:06–00:08: Match cut to the same movement continuing beneath an underwater glass dome.\n00:08–00:10: Side shot of her raising the glass inside a futuristic orbital restaurant overlooking Earth.\n00:10–00:12: The same table appears on a snow-covered mountaintop.\n00:12–00:14: Match cut to a spectacular rooftop overlooking a nighttime metropolis.\n00:14–00:17: She calmly takes a sip as the surrounding environment becomes an endless field of sunflowers.\n00:17–00:20: Return to the original farmhouse composition. She lowers her glass and says, \"Needs more salt.\"\nPreserve exact character identity, table dimensions, tableware placement and uninterrupted body movements across every environment. Physically appropriate lighting and reflections for each location. SFX change naturally with each environment, ending with synchronized dialogue. No music.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 20.3,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-b2e1dbd9/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 穿越八个场景的感恩节餐桌 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《穿越八个场景的感恩节餐桌》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/1dcbd490-c25d-4391-a768-6e38885ee936.mp4",
+    "source": {
+      "url": "https://x.com/airina_xyz/status/2125861404179882197",
+      "author": "@airina_xyz",
+      "author_url": "https://x.com/airina_xyz",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@airina_xyz",
+      "license_url": null
+    },
+    "added_at": "2026-12-15",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。",
+      "zh-CN": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-fefcbc20",
+    "status": "published",
+    "title": {
+      "en": "蔓越莓酱变成星系",
+      "zh-CN": "蔓越莓酱变成星系"
+    },
+    "summary": {
+      "en": "20-second visually hypnotic experimental Thanksgiving food film. Fresh cranberries, ruby-red cranberry sauce and delicate golden o…",
+      "zh-CN": "社区 MAGI-2 视频案例（@airina_xyz）：蔓越莓酱变成星系。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "20-second visually hypnotic experimental Thanksgiving food film. Fresh cranberries, ruby-red cranberry sauce and delicate golden orange zest transform into an imaginative astronomical landscape through elegant macro match cuts. Deep burgundy studio background, sophisticated directional lighting and photorealistic materials.\n00:00–00:02: Extreme macro of a single glossy cranberry suspended against a black background like a distant planet.\n00:02–00:04: Smooth orbit around the cranberry, revealing tiny droplets of water on its surface.\n00:04–00:06: Match cut to hundreds of cranberries floating through a dark, space-like environment.\n00:06–00:08: Slow-motion shot of the cranberries falling into a swirling pool of ruby-red sauce.\n00:08–00:10: Overhead macro shot of concentric liquid ripples resembling planetary rings.\n00:10–00:12: Fine golden orange zest falls through the scene like a shower of meteor particles.\n00:12–00:14: Extreme close-up of the sauce forming an elegant spiral.\n00:14–00:17: Smooth pullback revealing the spiral inside a white porcelain serving bowl.\n00:17–00:20: Elegant hero shot of the cranberry sauce on a beautifully arranged Thanksgiving table.\nPhotorealistic fruit texture, believable liquid viscosity, sophisticated studio reflections and visually coherent match cuts between astronomical and culinary imagery. SFX: delicate water droplets, fruit impacts, liquid movement and fine particles falling. No music, text or logos.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 20.3,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-fefcbc20/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 蔓越莓酱变成星系 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《蔓越莓酱变成星系》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/93608fbf-5c30-4f72-a8b3-51ba923552e2.mp4",
+    "source": {
+      "url": "https://x.com/airina_xyz/status/2125801504145895651",
+      "author": "@airina_xyz",
+      "author_url": "https://x.com/airina_xyz",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@airina_xyz",
+      "license_url": null
+    },
+    "added_at": "2026-12-15",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。",
+      "zh-CN": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。"
+    }
   }
 ]

@@ -17641,5 +17641,87 @@
       "en": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。",
       "zh-CN": "作者自述使用 MAGI-2 在 Higgsfield 生成，未经独立核实。"
     }
+  },
+  {
+    "id": "cms-493a3a8b",
+    "status": "published",
+    "title": {
+      "en": "罪恶都市的海滨假日分镜",
+      "zh-CN": "罪恶都市的海滨假日分镜"
+    },
+    "summary": {
+      "en": "Create a 16 :9 GTA VI-inspired gameplay storyboard in a premium black poster layout, featuring a vibrant Vice City aesthetic and e…",
+      "zh-CN": "社区 MAGI-2 视频案例（@AIwithSynthia）：罪恶都市的海滨假日分镜。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "游戏分镜",
+      "视频"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Create a 16 :9 GTA VI-inspired gameplay storyboard in a premium black poster layout, featuring a vibrant Vice City aesthetic and exactly nine panels arranged in a 3×3 grid.\n\nPROTAGONIST: A beautiful young adult woman with long dark brunette hair, white fitted summer top, light blue denim shorts, white sneakers, sunglasses, and small hoop earrings. Maintain perfect character and outfit consistency across all panels.\n\nNINE GAMEPLAY MISSIONS:\n\n1. Beach Boulevard: Driving through sunny Vice City.\n2. Park the Car: Exiting her convertible and grabbing her beach bag.\n3. Explore the Beach: Walking past beachgoers and volleyball players.\n4. Buy Refreshments: Ordering a tropical drink.\n5. Relax by the Ocean: Enjoying a drink on a beach lounger.\n6. Beach Volleyball: Joining NPCs for a volleyball match.\n7. Sunset Photography: Photographing the golden sunset.\n8. Shoreline Walk: Walking barefoot along the ocean.\n9. Head Home: Returning to her convertible as Vice City lights up.\n\nDESIGN: Grand Theft Auto VI logo top-left, GAMEPLAY STORYBOARD centered, Vice City branding top-right. Each panel has a numbered pink header, authentic GTA-style HUD, mini-map, mission prompt, realistic NPCs, and cinematic gameplay camera angles.\n\nBOTTOM CAPTION: \"Not every mission needs a destination. Sometimes, the best part of Vice City is simply enjoying the ride.\"\n\nVISUAL QUALITY: Photorealistic AAA open-world gameplay, realistic character rendering, ray-traced lighting, detailed environments, realistic ocean simulation, vibrant neon colors, premium black poster design, crisp details, 8K quality.\n\nExactly nine clearly separated panels. Perfect 3×3 grid, consistent protagonist, legible text, and 16: 9 landscape composition.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.3,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-493a3a8b/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 罪恶都市的海滨假日分镜 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《罪恶都市的海滨假日分镜》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/67daf557-5147-47df-a669-f03d9df2e9b4.mp4",
+    "source": {
+      "url": "https://x.com/AIwithSynthia/status/2125952253563646361",
+      "author": "@AIwithSynthia",
+      "author_url": "https://x.com/AIwithSynthia",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@AIwithSynthia",
+      "license_url": null
+    },
+    "added_at": "2026-12-15",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自 X 原帖。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自 X 原帖。"
+    }
   }
 ]

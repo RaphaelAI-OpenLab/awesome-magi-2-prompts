@@ -22,7 +22,7 @@
 
 | Unique cases | Synced CMS rows | Last sync (UTC) | Last sync (UTC+8) | Full archive |
 | ---: | ---: | --- | --- | --- |
-| **221** | **234** | `2026-12-15 04:02:12` | `2026-12-15 12:02:12` | [Browse all 221 cases →](docs/ALL_CASES.md) |
+| **222** | **246** | `2026-12-15 19:42:29` | `2026-12-16 03:42:29` | [Browse all 222 cases →](docs/ALL_CASES.md) |
 
 ---
 
@@ -42,7 +42,7 @@
 
 ## 🏷️ Browse by category
 
-[All (221)](#all-cases) · [Dialogue & Lip-Sync (22)](#category-dialogue-lip-sync) · [Multi-Shot Storytelling (35)](#category-multi-shot-storytelling) · [Omni-Reference Consistency (29)](#category-omni-reference) · [Product & Commercials (112)](#category-product-commercials) · [SFX, Music & Ambience (10)](#category-sfx-ambience) · [Cinematic & Animation (13)](#category-cinematic-animation)
+[All (222)](#all-cases) · [Dialogue & Lip-Sync (22)](#category-dialogue-lip-sync) · [Multi-Shot Storytelling (35)](#category-multi-shot-storytelling) · [Omni-Reference Consistency (29)](#category-omni-reference) · [Product & Commercials (113)](#category-product-commercials) · [SFX, Music & Ambience (10)](#category-sfx-ambience) · [Cinematic & Animation (13)](#category-cinematic-animation)
 
 <a id="contents"></a>
 
@@ -132,13 +132,13 @@ SAMPLES=my_samples.json bash scripts/run_demo.sh
 
 | **Metric** | **Count** |
 | --- | --- |
-| 🎬 Total cases | **221** |
-| 📦 Synced CMS rows | **234** (13 same-post duplicates merged) |
+| 🎬 Total cases | **222** |
+| 📦 Synced CMS rows | **246** (24 same-post duplicates merged) |
 | ⭐ Featured cases | **6** |
-| 🔄 Last updated | **2026-12-15 UTC 04:02:12** |
-| 📂 Complete archive | [All 221 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) |
+| 🔄 Last updated | **2026-12-15 UTC 19:42:29** |
+| 📂 Complete archive | [All 222 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) |
 
-<!-- cms-stats 234 2026-12-15T04:02:12Z -->
+<!-- cms-stats 246 2026-12-15T19:42:29Z -->
 
 <a id="featured"></a>
 
@@ -239,11 +239,11 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub's 512 KiB REA
 | <a id="category-dialogue-lip-sync"></a>Dialogue & Lip-Sync | **22** | [Open catalog →](categories/dialogue-lip-sync.md) |
 | <a id="category-multi-shot-storytelling"></a>Multi-Shot Storytelling | **35** | [Open catalog →](categories/multi-shot-storytelling.md) |
 | <a id="category-omni-reference"></a>Omni-Reference Consistency | **29** | [Open catalog →](categories/omni-reference.md) |
-| <a id="category-product-commercials"></a>Product & Commercials | **112** | [Open catalog →](categories/product-commercials.md) |
+| <a id="category-product-commercials"></a>Product & Commercials | **113** | [Open catalog →](categories/product-commercials.md) |
 | <a id="category-sfx-ambience"></a>SFX, Music & Ambience | **10** | [Open catalog →](categories/sfx-ambience.md) |
 | <a id="category-cinematic-animation"></a>Cinematic & Animation | **13** | [Open catalog →](categories/cinematic-animation.md) |
 
-### Latest 20 of 221 cases
+### Latest 20 of 222 cases
 
 | # | Added | Case | Category | Task | Audio | Video | Source |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
@@ -256,19 +256,19 @@ To keep GitHub server-side rendering (SSR) fast and prevent GitHub's 512 KiB REA
 | 7 | 2026-12-15 | [土豆泥火山爆发](cases/cms-73884088/README.md) | SFX, Music & Ambience | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/629559ea-2575-4e8b-b394-29d01c02b1ef.mp4) | [@airina_xyz](https://x.com/airina_xyz/status/2125923057130975656) |
 | 8 | 2026-12-15 | [黎明醒来的苔藓巨人](cases/cms-601d7d54/README.md) | Cinematic & Animation | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/d5ee0538-24cc-4ed1-b2e7-9fe57d1ee0e6.mp4) | [@HarrysKomi](https://x.com/HarrysKomi/status/2125821529187569964) |
 | 9 | 2026-12-15 | [感恩节餐桌上的连环追问](cases/cms-5fb4e891/README.md) | Product & Commercials | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/0a246fcb-ed91-4f43-b611-378adb6ed22f.mp4) | [@airina_xyz](https://x.com/airina_xyz/status/2125878259632234612) |
-| 10 | 2026-12-14 | [尼日利亚中学的毕业回忆](cases/cms-d8c59aa2/README.md) | Product & Commercials | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/faaf26b5-1dc3-4833-9868-779762ac6180.mp4) | [@abs_crea8or](https://x.com/abs_crea8or/status/2132037819334021474) |
-| 11 | 2026-12-14 | [闪光灯下的时尚人像特写](cases/cms-d06324f8/README.md) | Product & Commercials | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/d41c36a9-e6a3-4a1c-a065-53803eaec8b9.mp4) | [@leaf_sanren](https://x.com/leaf_sanren/status/2126223489535521271) |
-| 12 | 2026-12-14 | [巨齿鲨从深海掠过潜水员](cases/cms-ba87dde1/README.md) | Product & Commercials | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/f202d3ca-73f9-4176-ac6f-03a0c61b035b.mp4) | [@JasonHeatony7](https://x.com/JasonHeatony7/status/2129119293723779443) |
-| 13 | 2026-12-14 | [向日葵夜空下放飞星光](cases/cms-b64b52ae/README.md) | Multi-Shot Storytelling | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/1552b251-36af-4304-99bf-b42f3f6bd094.mp4) | [@art_muse](https://x.com/art_muse/status/2129619205410767063) |
-| 14 | 2026-12-14 | [金毛接住飞来的法棍](cases/cms-af84d24e/README.md) | Multi-Shot Storytelling | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/ba07b810-1a07-428e-b0fd-8794de97e1e3.mp4) | [@Adam38363368936](https://x.com/Adam38363368936/status/2131600586688631054) |
-| 15 | 2026-12-14 | [雨夜错过末班车的两人](cases/cms-a638b672/README.md) | Product & Commercials | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/c945894f-ec24-4e47-964c-98b0b3b9296a.mp4) | [@LudovicCreator](https://x.com/LudovicCreator/status/2128927343750025564) |
-| 16 | 2026-12-14 | [布拉格雨夜的时停对决](cases/cms-5150702e/README.md) | Multi-Shot Storytelling | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/cd78f657-8bb2-4d23-9147-8db7950ad4c3.mp4) | [@ai_lifehack55](https://x.com/ai_lifehack55/status/2131595448129642691) |
-| 17 | 2026-12-14 | [便利店劫案里的意外告白](cases/cms-36445fb6/README.md) | Cinematic & Animation | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/4fc2cea2-2b0e-4bfc-a986-cc417f0bf498.mp4) | [@Rosey_watson](https://x.com/Rosey_watson/status/2132113303103066577) |
-| 18 | 2026-12-13 | [无毛猫唱韩语生日歌](cases/cms-fb2d24bc/README.md) | Multi-Shot Storytelling | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/844a4bce-9636-4b82-ae13-9f37ebb137dd.mp4) | [@hype_boyo](https://x.com/hype_boyo/status/2125479042761789699) |
-| 19 | 2026-12-13 | [两名小巫师的魔法失误](cases/cms-9a2404c5/README.md) | Product & Commercials | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/527d8856-1676-4f69-a816-94efaf5d6e0e.mp4) | [@LudovicCreator](https://x.com/LudovicCreator/status/2127115550522237352) |
-| 20 | 2026-12-13 | [废车场里的拾荒女孩与机器巨人](cases/cms-62c092a4/README.md) | Product & Commercials | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/2bc6364b-f37e-49a3-92d4-f06838e3b45c.mp4) | [@sloosh_ai](https://x.com/sloosh_ai/status/2126334668060680232) |
+| 10 | 2026-12-15 | [罪恶都市的海滨假日分镜](cases/cms-493a3a8b/README.md) | Product & Commercials | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/67daf557-5147-47df-a669-f03d9df2e9b4.mp4) | [@AIwithSynthia](https://x.com/AIwithSynthia/status/2125952253563646361) |
+| 11 | 2026-12-14 | [尼日利亚中学的毕业回忆](cases/cms-d8c59aa2/README.md) | Product & Commercials | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/faaf26b5-1dc3-4833-9868-779762ac6180.mp4) | [@abs_crea8or](https://x.com/abs_crea8or/status/2132037819334021474) |
+| 12 | 2026-12-14 | [闪光灯下的时尚人像特写](cases/cms-d06324f8/README.md) | Product & Commercials | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/d41c36a9-e6a3-4a1c-a065-53803eaec8b9.mp4) | [@leaf_sanren](https://x.com/leaf_sanren/status/2126223489535521271) |
+| 13 | 2026-12-14 | [巨齿鲨从深海掠过潜水员](cases/cms-ba87dde1/README.md) | Product & Commercials | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/f202d3ca-73f9-4176-ac6f-03a0c61b035b.mp4) | [@JasonHeatony7](https://x.com/JasonHeatony7/status/2129119293723779443) |
+| 14 | 2026-12-14 | [向日葵夜空下放飞星光](cases/cms-b64b52ae/README.md) | Multi-Shot Storytelling | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/1552b251-36af-4304-99bf-b42f3f6bd094.mp4) | [@art_muse](https://x.com/art_muse/status/2129619205410767063) |
+| 15 | 2026-12-14 | [金毛接住飞来的法棍](cases/cms-af84d24e/README.md) | Multi-Shot Storytelling | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/ba07b810-1a07-428e-b0fd-8794de97e1e3.mp4) | [@Adam38363368936](https://x.com/Adam38363368936/status/2131600586688631054) |
+| 16 | 2026-12-14 | [雨夜错过末班车的两人](cases/cms-a638b672/README.md) | Product & Commercials | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/c945894f-ec24-4e47-964c-98b0b3b9296a.mp4) | [@LudovicCreator](https://x.com/LudovicCreator/status/2128927343750025564) |
+| 17 | 2026-12-14 | [布拉格雨夜的时停对决](cases/cms-5150702e/README.md) | Multi-Shot Storytelling | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/cd78f657-8bb2-4d23-9147-8db7950ad4c3.mp4) | [@ai_lifehack55](https://x.com/ai_lifehack55/status/2131595448129642691) |
+| 18 | 2026-12-14 | [便利店劫案里的意外告白](cases/cms-36445fb6/README.md) | Cinematic & Animation | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/4fc2cea2-2b0e-4bfc-a986-cc417f0bf498.mp4) | [@Rosey_watson](https://x.com/Rosey_watson/status/2132113303103066577) |
+| 19 | 2026-12-13 | [无毛猫唱韩语生日歌](cases/cms-fb2d24bc/README.md) | Multi-Shot Storytelling | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/844a4bce-9636-4b82-ae13-9f37ebb137dd.mp4) | [@hype_boyo](https://x.com/hype_boyo/status/2125479042761789699) |
+| 20 | 2026-12-13 | [两名小巫师的魔法失误](cases/cms-9a2404c5/README.md) | Product & Commercials | `T2V` | Yes | [MP4](https://awesome.raphael.app/materials/527d8856-1676-4f69-a816-94efaf5d6e0e.mp4) | [@LudovicCreator](https://x.com/LudovicCreator/status/2127115550522237352) |
 
-**[👉 Browse all 221 cases (paginated archive) →](docs/ALL_CASES.md)**
+**[👉 Browse all 222 cases (paginated archive) →](docs/ALL_CASES.md)**
 
 <a id="using"></a>
 

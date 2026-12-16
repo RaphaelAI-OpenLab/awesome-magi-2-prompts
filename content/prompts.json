@@ -17723,5 +17723,163 @@
       "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自 X 原帖。",
       "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自 X 原帖。"
     }
+  },
+  {
+    "id": "cms-74c4c28c",
+    "status": "published",
+    "title": {
+      "en": "再多一分钟：门口的离别（三模型对照）",
+      "zh-CN": "再多一分钟：门口的离别（三模型对照）"
+    },
+    "summary": {
+      "en": "Create a 30-second, 16:9, photorealistic live-action cinematic short film titled \"One More Minute\", filmed at 24fps. A deeply inti…",
+      "zh-CN": "社区 MAGI-2 视频案例（@ImaStudio_ai）：再多一分钟：门口的离别（三模型对照）。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Create a 30-second, 16:9, photorealistic live-action cinematic short film titled \"One More Minute\", filmed at 24fps.\n\nA deeply intimate relationship drama about a married couple on the verge of separation. The scene feels like an authentic excerpt from a contemporary American independent feature film, with restrained emotional performances, natural dialogue, believable physical movements and carefully composed cinematic shots.\n\nREFERENCE ASSETS\n\nImage 1{{image1}}: The husband's character reference sheet. Strictly preserve his facial identity, age, facial structure, brown eyes, dark brown hair, short stubble, body proportions, charcoal grey knitted sweater, dark trousers and leather shoes.\n\nImage 2{{image3}}: The wife's character reference sheet. Strictly preserve her facial identity, age, facial structure, shoulder-length chestnut brown hair, natural skin texture, cream knitted cardigan, white inner top, blue jeans and light-colored sneakers.\n\nImage 3:{{image2}} The exact residential interior, spatial layout, furniture, architectural details, lighting and color palette.\n\nThe character reference sheets show multiple views of the same individual. They are identity and wardrobe references only. Never reproduce the reference sheet layout or generate duplicate characters.\n\nThere are exactly two actors throughout the film.\n\nENVIRONMENT AND SPATIAL CONTINUITY\n\nThe entire story takes place inside the same family home shown in Image 3, during blue hour.\n\nPreserve the beige sofa on the left, wooden coffee table, console table, framed wedding photograph, warm table lamp, round wall clock, dark wooden front door, dining area, staircase and wooden flooring.\n\nThe husband stands near the closed front door, with a small black suitcase beside his feet.\n\nThe wife stands approximately two meters behind him, between the living room and entrance hallway.\n\nMaintain the same architectural layout, character positions, furniture placement, lighting direction and spatial relationships throughout all six shots.\n\nThe front door remains closed throughout the entire film.\n\nWarm amber interior practical lighting contrasts naturally with the cool blue evening light entering through the windows. Preserve this lighting consistently in every camera angle.\n\nCINEMATOGRAPHY\n\nNaturalistic live-action feature film photography.\n\n35mm cinematic aesthetic, realistic skin texture, subtle film grain, soft highlight roll-off, muted colors, controlled contrast and natural optical depth of field.\n\nUse carefully composed, mostly stationary camera angles.\n\nMaintain consistent screen direction, accurate conversational eyelines and the 180-degree rule.\n\nAll transitions are clean hard cuts at the specified times.\n\nNo montage, no split screen, no artificial transitions, no excessive camera movement.\n\nTIMED MULTI-SHOT SEQUENCE\n\nSHOT 1 — 0:00–0:05\nWide two-shot, 35mm lens, static camera.\n\nFrame the living room and entrance hallway together.\n\nThe husband stands beside the closed front door. The wife stands approximately two meters behind him.\n\nThe husband bends slightly and picks up the small black suitcase with his right hand. He straightens naturally and reaches toward the door handle with his left hand.\n\nThe wife watches him silently, visibly trying to remain composed.\n\nJust before he touches the door handle, she quietly says:\n\n\"Wait.\"\n\nThe husband stops immediately. His left hand pauses near the door handle.\n\nThe door remains closed.\n\nHard cut at 5 seconds.\n\nSHOT 2 — 0:05–0:10\nMedium close-up of the wife, 50mm lens.\n\nThe warm interior light softly illuminates her face. The background remains recognizable as the same living room.\n\nShe looks toward her husband, not directly into the camera.\n\nShe takes a small, hesitant breath and quietly asks:\n\n\"Can you stay for one more minute?\"\n\nHer voice is gentle, slightly fragile and emotionally restrained.\n\nHer eyes search his face for a response. Her shoulders remain still, with only subtle natural breathing.\n\nShe does not cry.\n\nHard cut at 10 seconds.\n\nSHOT 3 — 0:10–0:14\nReverse medium close-up of the husband, 50mm lens.\n\nThe husband slowly withdraws his left hand from the door handle and turns his head and upper body toward his wife.\n\nHe continues holding the suitcase in his right hand.\n\nHis expression changes from quiet emotional exhaustion to genuine confusion.\n\nAfter a brief natural pause, he asks:\n\n\"Why?\"\n\nHis voice is low, tired and sincere, without anger.\n\nHe maintains eye contact with his wife and waits for her answer.\n\nHard cut at 14 seconds.\n\nSHOT 4 — 0:14–0:20\nIntimate close-up of the wife, 85mm lens.\n\nShe briefly glances toward the wall clock beside the entrance, then returns her gaze to her husband.\n\nA very faint, bittersweet smile appears on her face.\n\nShe quietly says:\n\n\"In one minute, we'll have been married for exactly ten years.\"\n\nThe words are delivered naturally, with subtle sadness rather than theatrical emphasis.\n\nHer faint smile gradually disappears. She swallows gently and takes a small breath.\n\nHer eyes become slightly moist, but no tears fall.\n\nHold on her expression briefly after the dialogue.\n\nHard cut at 20 seconds.\n\nSHOT 5 — 0:20–0:23\nInsert close-up of the husband's right hand and the black suitcase, 85mm lens.\n\nThe husband slowly lowers the suitcase until its base makes natural contact with the wooden floor.\n\nHis fingers gradually loosen around the handle.\n\nHe releases the handle completely.\n\nThe suitcase remains upright and stationary beside his right foot.\n\nThe movement is deliberate, physically realistic and emotionally meaningful.\n\nNo dialogue.\n\nHard cut at 23 seconds.\n\nSHOT 6 — 0:23–0:28\nIntimate close-up of the husband, 85mm lens.\n\nThe husband silently looks toward his wife.\n\nHis previously guarded expression begins to soften.\n\nHe takes a slow, natural breath. His eyes become slightly moist. His lips part as if he wants to speak, but no words come out.\n\nHe briefly lowers his gaze, then looks back toward his wife.\n\nHold on his face during the final two seconds.\n\nHis expression conveys regret, affection, hesitation and unresolved sadness.\n\nHe does not leave, but he does not promise to stay.\n\nEnd naturally on his silent expression.\n\nNo fade-out.\n\nAUDIO AND ACTING\n\nGenerate natural spoken English with subtle American accents.\n\nThe husband has a low, warm, slightly tired masculine voice.\n\nThe wife has a soft, mature feminine voice with gentle emotional vulnerability.\n\nMaintain the same vocal identities throughout the film.\n\nAccurate lip synchronization for every spoken line.\n\nOnly the speaking character moves their lips during dialogue.\n\nThe listening character reacts through natural eye movements, breathing and subtle facial expressions.\n\nInclude quiet indoor room tone, faint distant outdoor ambience, soft clothing movement, subtle suitcase handling sounds, the suitcase contacting the wooden floor and faint ticking from the wall clock.\n\nNo background music.\nNo narration.\nNo subtitles.\nNo on-screen text.\n\nREALISM AND CONSISTENCY\n\nAuthentic human facial muscle movement, realistic blinking, breathing, swallowing, eye movements and subtle changes in emotional expression.\n\nPreserve both actors' exact facial identities, hairstyles, ages, clothing and body proportions across every shot.\n\nMaintain accurate eyelines, consistent screen direction, realistic hand anatomy and physically believable body movements.\n\nAvoid exaggerated crying, theatrical acting, artificial smiles, plastic skin, beauty filters, duplicated characters, face morphing, inconsistent voices, unnatural lip movements, changing clothing, disappearing props and shifting environmental geometry.\n\nThe finished result must feel like a professionally directed live-action relationship drama rather than an AI-generated demonstration.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 28.0,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-74c4c28c/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 再多一分钟：门口的离别（三模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《再多一分钟：门口的离别（三模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/1c1ad1e2-7978-4c53-a933-42259cbd6681.mp4",
+    "source": {
+      "url": "https://x.com/ImaStudio_ai/status/2130611617515634760",
+      "author": "@ImaStudio_ai",
+      "author_url": "https://x.com/ImaStudio_ai",
+      "platform": "X",
+      "published_at": "2026-12-09"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@ImaStudio_ai",
+      "license_url": null
+    },
+    "added_at": "2026-12-16",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型为作者自述，未经独立核实。X 原视频为三模型对照片，MAGI-2 位于中间，上方为 Seedance 2.5 Flash，下方为 MiniMax H3。完整提示词来自作者在原帖下的回复：https://x.com/ImaStudio_ai/status/2130612361153392707",
+      "zh-CN": "模型为作者自述，未经独立核实。X 原视频为三模型对照片，MAGI-2 位于中间，上方为 Seedance 2.5 Flash，下方为 MiniMax H3。完整提示词来自作者在原帖下的回复：https://x.com/ImaStudio_ai/status/2130612361153392707"
+    }
+  },
+  {
+    "id": "cms-9a53c0b5",
+    "status": "published",
+    "title": {
+      "en": "山寺道场的空手道转身（模型对照）",
+      "zh-CN": "山寺道场的空手道转身（模型对照）"
+    },
+    "summary": {
+      "en": "One uninterrupted ten-second live-action shot of a solo kata-inspired karate performance in a Japanese mountain temple dojo at daw…",
+      "zh-CN": "社区 MAGI-2 视频案例（@PromptSin）：山寺道场的空手道转身（模型对照）。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "One uninterrupted ten-second live-action shot of a solo kata-inspired karate performance in a Japanese mountain temple dojo at dawn. Use the three supplied images in order as pose and appearance references. Begin in the ready stance of reference 1 facing screen right. From 0 to 2 seconds the performer steps laterally into a low block. From 2 to 5 seconds he advances one step and ends a straight punch in the pose of reference 2. From 5 to 8 seconds he turns 180 degrees with a grounded pivot, shifts his weight and settles into the low block of reference 3 facing screen left. From 8 to 10 seconds hold the final stance while the belt ends settle and his chest rises with a breath. Keep the same performer, gi, belt, temple pillars, tatami seams, mountains and morning light. Fixed waist-height tripod, three-quarter full-body view, hands and bare feet inside the frame. Natural timing, realistic contact with the mat, cloth movement and breathing. No camera movement, cuts, slow motion, music, dialogue, text or logos. Quiet footfalls and cotton sleeve snaps.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 10.1,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "3:4",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-9a53c0b5/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 山寺道场的空手道转身（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《山寺道场的空手道转身（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/ac834c43-d78a-45e5-bd43-e523cf513a56.mp4",
+    "source": {
+      "url": "https://x.com/PromptSin/status/2127471681040244954",
+      "author": "@PromptSin",
+      "author_url": "https://x.com/PromptSin",
+      "platform": "X",
+      "published_at": "2026-11-30"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@PromptSin",
+      "license_url": null
+    },
+    "added_at": "2026-12-16",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型为作者自述，未经独立核实。X 原视频为双模型对照，上半画面标注 MAGI-2，下半画面标注 Seedance 2.0。完整提示词来自同作者对原帖的回复：https://x.com/PromptSin/status/2127471703341289822",
+      "zh-CN": "模型为作者自述，未经独立核实。X 原视频为双模型对照，上半画面标注 MAGI-2，下半画面标注 Seedance 2.0。完整提示词来自同作者对原帖的回复：https://x.com/PromptSin/status/2127471703341289822"
+    }
   }
 ]

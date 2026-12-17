@@ -17881,5 +17881,163 @@
       "en": "模型为作者自述，未经独立核实。X 原视频为双模型对照，上半画面标注 MAGI-2，下半画面标注 Seedance 2.0。完整提示词来自同作者对原帖的回复：https://x.com/PromptSin/status/2127471703341289822",
       "zh-CN": "模型为作者自述，未经独立核实。X 原视频为双模型对照，上半画面标注 MAGI-2，下半画面标注 Seedance 2.0。完整提示词来自同作者对原帖的回复：https://x.com/PromptSin/status/2127471703341289822"
     }
+  },
+  {
+    "id": "cms-7a55af7a",
+    "status": "published",
+    "title": {
+      "en": "蓝调时刻的末班电车（成片与灰盒对照）",
+      "zh-CN": "蓝调时刻的末班电车（成片与灰盒对照）"
+    },
+    "summary": {
+      "en": "Finish @Video 1 as realistic blue-hour urban cinematography. Video 1 sets the exact two shots, camera heights, relative motion, sc…",
+      "zh-CN": "社区 MAGI-2 视频案例（@HexxRL）：蓝调时刻的末班电车（成片与灰盒对照）。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Finish @Video 1 as realistic blue-hour urban cinematography. Video 1 sets the exact two shots, camera heights, relative motion, screen direction and hard cut at 5.0 s. @Image 1 sets the three connected brushed-silver carriages, coral-orange lower stripe, dark glazing, black door frames and headlamp shape. Keep the same tram and same three connected carriages across both shots.\n\n0–5 s. Match the platform-side track with the nose moving screen right and foreground pillars sliding left. Light the covered platform with cold cyan tubes. Reflections slide naturally across the silver and the wet concrete.\n5–10 s. Match the low rear angle as the tram recedes along the same rails. Use two small warm rear lights, steady horizon and realistic scale falloff. Keep the doors closed and the platform empty.\n\nSound starts close with wheel hum and a soft rail-joint clack, then fades with distance. Give the roof a little rain patter. No score, lettering, readable signage, or added clips.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 10.0,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "8:9",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-7a55af7a/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 蓝调时刻的末班电车（成片与灰盒对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《蓝调时刻的末班电车（成片与灰盒对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/6898cc48-6cfa-473c-beb2-4df7ff04cc9d.mp4",
+    "source": {
+      "url": "https://x.com/HexxRL/status/2126183644649697303",
+      "author": "@HexxRL",
+      "author_url": "https://x.com/HexxRL",
+      "platform": "X",
+      "published_at": "2026-11-27"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@HexxRL",
+      "license_url": null
+    },
+    "added_at": "2026-12-17",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。保留作者发布的完整上下对照视频，上方为 MAGI-2 写实成片，下方为灰盒运镜参考。完整提示词见该帖引用的同一作者文章 https://x.com/HexxRL/status/2125831087607669059",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。保留作者发布的完整上下对照视频，上方为 MAGI-2 写实成片，下方为灰盒运镜参考。完整提示词见该帖引用的同一作者文章 https://x.com/HexxRL/status/2125831087607669059"
+    }
+  },
+  {
+    "id": "cms-b0986bc8",
+    "status": "published",
+    "title": {
+      "en": "棚拍时装与巨幅动效字（模型对照）",
+      "zh-CN": "棚拍时装与巨幅动效字（模型对照）"
+    },
+    "summary": {
+      "en": "16:9 high-fashion editorial music video visual packaging with colossal spatial typography behind the subject and strict beat-locke…",
+      "zh-CN": "社区 MAGI-2 视频案例（@nanyuan0412）：棚拍时装与巨幅动效字（模型对照）。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "16:9 high-fashion editorial music video visual packaging with colossal spatial typography behind the subject and strict beat-locked hard cuts. 35mm Kodak film grain, warm cream-sepia high-contrast independent fashion magazine aesthetic, crisp directional studio shadows, zero generic bottom subtitles, zero fade transitions.\n\nReference roles:\n- The stylish East Asian female fashion model in @task:604185 is the sole human subject throughout all shots: strictly preserve her sleek dark layered long hair, narrow black wrap-around futuristic sunglasses, small silver hoop earrings, matte black cropped leather jacket with taupe shearling collar trim, white cutout inner top, and dark cargo trousers.\n- The architectural sunlit studio wall and raw concrete floor in @task:604186 define the editorial spatial lighting, warm cream plaster planes, and dramatic diagonal shadow geometry.\n- The typography poster in @task:604187 defines the exact visual design of the spatial typography: colossal ultra-condensed extra-bold all-caps matte black grotesque sans-serif display letters stretching nearly full frame height on warm cream ground, paired with tight 90-degree vertical black editorial caption text along the far left margin.\n- The dark-pop trap instrumental beat in @task:604188 drives the exact rhythm, 808 bass drops, snare hits, and hard cuts.\n\nBeat-locked 4-shot timeline (strictly hard cuts on the beat, never fade or dissolve):\n- [0–3s] Medium close-up facing camera: The model from @task:604185 stands centered against the sunlit warm cream studio plane of @task:604186, chin slightly lifted, dark hair shifting gently. Standing huge in the background space behind her in the exact ultra-condensed black display style of @task:604187 are giant all-caps letters reading \"NOISE CUTS\", with her head, hair, sunglasses, and shearling-collar shoulders cleanly in front of and naturally occluding the middle letters. Along the far left margin, vertical black text reads \"ISSUE 03 // STUDIO\" with subtle print jitter. Camera slowly pushes in; hard cut exactly on the 3-second bass drop.\n- [3–6s] Low-angle dynamic close-up: Hard cut on the beat. The model turns sharply toward camera and raises her right hand to touch the edge of her black sunglasses. Behind her in the sunlit studio space, giant ultra-condensed black spatial letters slam into place reading \"CUT DEEP\", naturally occluded behind her shoulder, raised arm, and flying hair strands, with a brief tactile print-scan micro-shift on the snare hit. Camera glides briskly inward; hard cut on the 6-second 808 drop.\n- [6–9s] Wide low-angle runway walk: Hard cut on the beat into the expansive concrete floor and diagonal sunlit wall of @task:604186. The model walks confidently forward toward camera with hands in her dark cargo pockets. Towering across the sunlit plaster wall behind her like a monumental spatial graphic installation are giant ultra-condensed black letters reading \"STAY LOUD\", maintaining real 3D perspective and clean occlusion as she walks in front of the words. Camera tracks backward smoothly at waist height; hard cut on the 9-second hit.\n- [9–12s] Tight editorial close-up to hero poster lockup: Hard cut to a tight close-up of the model's black sunglasses and calm confident expression with a slight Dutch tilt; at 10.5 seconds, snap hard cut back to a centered high-contrast magazine poster framing where colossal black spatial typography \"NOISE CUTS\" fills the background behind her shoulders and head with vertical \"ISSUE 03 // STUDIO\" crisp along the left edge, holding steady to the final beat.\n\nSound: Follow the punchy 808 sub-bass, crisp snare snaps, and rolling hi-hat groove of @task:604188 with tight rhythmic cut impacts; strictly instrumental with zero speech or vocals.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 12.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "360:431",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-b0986bc8/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 棚拍时装与巨幅动效字（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《棚拍时装与巨幅动效字（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/ceb6f3b5-f52e-4dc6-a657-08995db3b545.mp4",
+    "source": {
+      "url": "https://x.com/nanyuan0412/status/2127199908629524690",
+      "author": "@nanyuan0412",
+      "author_url": "https://x.com/nanyuan0412",
+      "platform": "X",
+      "published_at": "2026-11-30"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@nanyuan0412",
+      "license_url": null
+    },
+    "added_at": "2026-12-17",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "原帖维度三第一组。作者标注上方为 MAGI-2、下方为 MiniMax H3，型号为作者自述，未经独立核实。保留作者发布的完整上下对照视频及对应提示词原文。",
+      "zh-CN": "原帖维度三第一组。作者标注上方为 MAGI-2、下方为 MiniMax H3，型号为作者自述，未经独立核实。保留作者发布的完整上下对照视频及对应提示词原文。"
+    }
   }
 ]

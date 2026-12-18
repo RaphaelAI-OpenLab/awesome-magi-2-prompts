@@ -18039,5 +18039,84 @@
       "en": "原帖维度三第一组。作者标注上方为 MAGI-2、下方为 MiniMax H3，型号为作者自述，未经独立核实。保留作者发布的完整上下对照视频及对应提示词原文。",
       "zh-CN": "原帖维度三第一组。作者标注上方为 MAGI-2、下方为 MiniMax H3，型号为作者自述，未经独立核实。保留作者发布的完整上下对照视频及对应提示词原文。"
     }
+  },
+  {
+    "id": "cms-1b86dfaf",
+    "status": "published",
+    "title": {
+      "en": "长城工地的四人闲谈（模型对照）",
+      "zh-CN": "长城工地的四人闲谈（模型对照）"
+    },
+    "summary": {
+      "en": "Early morning at the Great Wall of China construction site during the ancient era, with misty mountains surrounding the massive st…",
+      "zh-CN": "社区 MAGI-2 视频案例（@pewdenai）：长城工地的四人闲谈（模型对照）。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Early morning at the Great Wall of China construction site during the ancient era, with misty mountains surrounding the massive stone wall under construction. Soft golden hour sunlight casts warm orange tones through dusty air filled with floating particles, captured in a cinematic, realistic, high-budget Hollywood blockbuster style with 35mm film grain.\nFour ancient Chinese laborers with completely distinct ages, facial features, builds, and hairstyles are huddled in a tight circle taking a quick break, ensuring no two faces look alike. On the center-left is a lean, mischievous man in his early 30s, clean-shaven with sharp eyes, wearing a faded muted-red tunic and a cloth headband tied around his forehead, holding a traditional weathered dried gourd wine flask tied with hemp cord. To the right is a weathered older man in his late 50s with deep wrinkles, a short grey-streaked beard, a dark earthy-brown tunic, and a woven straw hat hanging behind his neck. On the center-right is a broad-shouldered, stocky man in his 40s with a round face, thick stubble, a messy topknot, and a beige linen robe, gripping a heavy, worn iron-and-wood stonemason's hammer resting loosely against his shoulder. On the left is a skinny youth in his early 20s with a smooth beardless face, short tied-back hair, and a patched olive-brown tunic.\nIn this continuous 10-second shot, the lean man in the red tunic takes a quick swig from the dried gourd flask, wipes his mouth, and passes the flask across to the older man, who takes it and begins drinking. Right as the older man tilts the flask to drink, the lean man leans in close to the group, glances sideways to make sure no one else is listening, and whispers sarcastically in natural Chinese-accented English with a raised eyebrow and smirk, \"Gone again today... hmm, guess the Emperor must be his father-in-law!\" Immediately, the stocky worker scoffs with a grin, shakes his head, and replies in Chinese-accented English, \"Yeah, must be!\" while the older worker lowers the flask with a chuckle and nudges the young worker's shoulder. In the final two seconds, all four men burst out laughing together warmly and naturally, leaning back and clapping each other on the back.\nAn intimate, eye-level handheld camera is positioned closely among the four workers, creating an immersive, fly-on-the-wall perspective with only these four men visible in the foreground. The camera sways naturally as it follows the flask being passed and shifts smoothly from the gossiper's face to the others' candid reactions. The audio features clear, authentic Chinese-accented English dialogue with accurate lip-sync, layered over soft ambient chatter, genuine group laughter, and the distant muffled sounds of hammers and stone-chiseling.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 20.3,
+      "fps": 27,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-1b86dfaf/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 长城工地的四人闲谈（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《长城工地的四人闲谈（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/05089a36-def5-4cbe-ac61-9a8e6b0d88b1.mp4",
+    "source": {
+      "url": "https://x.com/pewdenai/status/2128823438077034750",
+      "author": "@pewdenai",
+      "author_url": "https://x.com/pewdenai",
+      "platform": "X",
+      "published_at": "2026-12-04"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@pewdenai",
+      "license_url": null
+    },
+    "added_at": "2026-12-18",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2，未经独立核实。原视频包含 MAGI-2 与 Seedance 2.5 的对照，保留 X 原版视频。完整提示词见同一作者回复：https://x.com/pewdenai/status/2128823442204135662",
+      "zh-CN": "作者自述使用 MAGI-2，未经独立核实。原视频包含 MAGI-2 与 Seedance 2.5 的对照，保留 X 原版视频。完整提示词见同一作者回复：https://x.com/pewdenai/status/2128823442204135662"
+    }
   }
 ]

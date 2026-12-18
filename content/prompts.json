@@ -18118,5 +18118,242 @@
       "en": "作者自述使用 MAGI-2，未经独立核实。原视频包含 MAGI-2 与 Seedance 2.5 的对照，保留 X 原版视频。完整提示词见同一作者回复：https://x.com/pewdenai/status/2128823442204135662",
       "zh-CN": "作者自述使用 MAGI-2，未经独立核实。原视频包含 MAGI-2 与 Seedance 2.5 的对照，保留 X 原版视频。完整提示词见同一作者回复：https://x.com/pewdenai/status/2128823442204135662"
     }
+  },
+  {
+    "id": "cms-e9a1db00",
+    "status": "published",
+    "title": {
+      "en": "逃出巨型文具世界",
+      "zh-CN": "逃出巨型文具世界"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@ai_lifehack55): 逃出巨型文具世界.",
+      "zh-CN": "社区 MAGI-2 视频案例（@ai_lifehack55）：逃出巨型文具世界。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "[DECLARATION]\nPHOTOREAL CINEMATIC PANIC ACTION。総尺30秒、アスペクト比1:1。机の上のノートに引いた一本の青い線から、ノートの中へ吸い込まれ、巨大な紙と文房具の世界で次々と襲いかかってくるものから必死に逃げ、ノートから飛び出して元の部屋へ戻ってくる実写の短編。20のカットをハードカットでつなぐ。カメラは主人公の全身か上半身が判読できる距離を基本にし、主人公の表情と体の必死さが伝わる画にする。ふだんの動きはふつうの速さで進み、パニックの山の3か所だけ、時間が完全に止まる瞬間と、とてもゆっくりになる瞬間がある。速く動く瞬間は激しいモーションブラーで一瞬に過ぎる。\n\n[REFERENCE]\n@image1 は主人公ひとりのキャラクターシート。顔・髪型・体型・頭身・衣装・靴は、このシートに描かれているとおり。映像に出る人物は主人公ひとりだけ。\n\n[CONDITION]\n明るい昼の書斎。木の床の上に木の机があり、机の上に白い罫線のノートが開いて置かれている。背景には本棚と窓がある。主人公は机に向かって座り、黒い軸と銀色のペン先を持つ万年筆で、ノートに線を引いている。ノートの青い線が光ると、その線は渦になり、主人公はノートの紙面の中へ吸い込まれる。ノートの中は、同じノートの紙面が地平線まで続く大地で、青い罫線は道路ほどの幅の線になって足元を走る。主人公が使っていたあの万年筆も、同じ一本のままビルほどの高さで空にあり、黒いインク、白い消しゴム、銀色のホッチキスの針、銀色のクリップ、積み重なったページが、どれも建物や山のように大きく、次々と主人公に襲いかかってくる。主人公はふつうの人間で、身を守る力も技もなく、驚き、怖がり、つまずきながら、ただ必死に逃げる。ノートの中でも主人公の顔・体型・頭身・衣装は部屋にいたときと同じで、まわりの物だけが巨大になっている。最後に主人公はノートの紙面から飛び出して、同じ書斎の床へ元の大きさで戻る。全編が実際のセットとレンズで撮った写真のような映像で、紙の繊維、インクの光沢、金属の傷、消しゴムの粉、衣装の布の織り目、肌の細かな陰影がはっきり見える。書斎は明るい昼の自然光、ノートの中は白い空の下の白と淡い灰色に、青い罫線と真っ黒なインクが強く効く。\n\n[SHOT FLOW]\n[Shot 1｜0.00~1.00秒]\n[START]\n斜め上からの寄り。机の上の白い罫線のノートの紙面と、万年筆を持つ主人公の手。\n[MAIN EVENT]\n主人公の手が万年筆を動かし、紙面の左から右へ、短い青い直線を一本引く。カメラは動かない。\n[END]\n青い直線の右の端で、ペン先が紙から離れる。\n\n[Shot 2｜1.00~2.50秒]\n[START]\n机の正面、胸の高さからの中くらいの画。机に向かって座る主人公の上半身と、手前に青い線の引かれたノート。背景に本棚と窓。\n[MAIN EVENT]\n青い線が内側から明るく光り出し、ノートの紙面が水面のようにかすかに波打つ。主人公は身を乗り出し、光る線に指先でそっと触れる。\n[END]\n光る線に指先を触れた主人公。\n\n[Shot 3｜2.50~5.50秒]\n[START]\n机の斜め上からの引きの画。机の上のふつうの大きさの開いたノート、椅子、身を乗り出して指先を紙面に触れている主人公の全身が、すべて画面に入っている。\n[MAIN EVENT]\n光る青い線が青白い渦になって回り始め、主人公の体全体が、渦の中へ一気に引き込まれて消える。ノートはふつうの大きさのまま机の上にあり、カメラは動かない。\n[END]\n誰もいない椅子と、机の上の開いたノート。青い線だけが光っている。\n\n[Shot 4｜5.50~6.30秒]\n[START]\n低い位置から見上げる画。白い空と、地平線まで続く紙の大地。空から主人公が落ちてくる。\n[MAIN EVENT]\n主人公は手足をばたつかせて落ち、紙の大地に転がるように倒れ込む。紙粉が舞い上がる。\n[END]\n紙の大地に倒れた主人公。\n\n[Shot 5｜6.30~7.00秒]\n[START]\n主人公の目の高さから、真上の空を見上げた画。\n[MAIN EVENT]\n白い空をふさぐように、ビルほどの大きさの万年筆のペン先が真上にあり、ペン先からインクのしずくが一滴ふくらむ。カメラは動かない。\n[END]\n真上にのしかかる巨大なペン先。\n\n[Shot 6｜7.00~7.80秒]\n[START]\n正面からの寄り。紙の大地に手をついて見上げる主人公の顔と肩。\n[MAIN EVENT]\n主人公が恐怖で目を見開き、短く叫ぶ。「うそでしょ！」\n[END]\n叫んだまま見上げる主人公の顔。\n\n[Shot 7｜7.80~9.50秒]\n[START]\n横からの引きの画。紙の大地で立ち上がりかけた主人公と、その真上から落ちてくる巨大な万年筆。\n[MAIN EVENT]\n万年筆がペン先から紙の大地に突き刺さった瞬間、音がぷつりと途切れ、すべてが完全に止まる。王冠の形に跳ね上がった黒いインク、宙に舞った紙の破片と紙粉、両腕で顔をかばって身をすくめた主人公、そのすべてが宙で止まったまま動かない。止まった世界の中で、カメラだけがゆっくりと主人公のまわりを回り込む。\n[END]\n止まったインクの王冠と破片の中で、身をすくめたまま止まっている主人公。\n\n[Shot 8｜9.50~10.30秒]\n[START]\n同じ横からの引きの画。止まったインクと破片の中の主人公。\n[MAIN EVENT]\n音が一気に戻り、止まっていたインクと破片が一斉に飛び散る。突き刺さった場所から紙の大地が裂け、真っ黒なインクが噴き上がる。主人公は激しいモーションブラーとともに画面の右へ駆け出す。\n[END]\n画面の右へ走り去る主人公と、噴き上がるインク。\n\n[Shot 9｜10.30~11.80秒]\n[START]\n主人公の後ろ、腰の高さからの広角。画面の手前いっぱいに迫る黒いインクの洪水と、そのすぐ先を走る主人公の後ろ姿。\n[MAIN EVENT]\n黒いインクが波を立てて紙の大地を流れ、主人公を追う。主人公は必死に走り、一度つまずいて片手を紙につき、すぐに起き上がってまた走る。カメラは主人公の後ろから同じ速さで追う。\n[END]\nインクの波のすぐ先を走る主人公。\n\n[Shot 10｜11.80~13.30秒]\n[START]\n横からの広角。画面の左から右へ走る主人公と、白い空。\n[MAIN EVENT]\n空から、主人公の背丈ほどもある銀色のコの字のホッチキスの針が、槍のように次々と降ってきて、主人公の前後の紙の大地に突き刺さる。主人公は悲鳴を上げて左右に跳びのき、突き刺さる針の間をジグザグに縫って右へ逃げる。カメラは主人公に合わせて右へ動く。\n[END]\n林のように突き立った針の間を抜け、右へ走る主人公。\n\n[Shot 11｜13.30~14.50秒]\n[START]\n真横からの画。画面の左から右へ走る主人公。画面の右の奥から、主人公の背丈の何倍も大きい白い消しゴムが、画面の左へ向かって転がってくる。\n[MAIN EVENT]\n主人公は行く手から転がってくる消しゴムに気づき、足を止めて立ちすくむ。消しゴムは粉をまき散らし、地響きを立てて主人公に迫る。カメラは動かない。\n[END]\n立ちすくむ主人公の目の前、画面の右いっぱいに迫った消しゴム。\n\n[Shot 12｜14.50~16.50秒]\n[START]\n低い位置からの画。画面の奥に迫る消しゴム、手前に主人公。\n[MAIN EVENT]\n主人公がカメラの方へ頭から飛び込む。その瞬間から画面全体がとてもゆっくりになる。宙に浮いた主人公の必死の顔、ほどけるように舞う消しゴムの粉の粒、主人公のすぐ後ろをかすめていく消しゴムの白い面が、すべてとてもゆっくり動く。最後に、消しゴムが画面の左へ抜けると同時にふつうの速さに戻り、主人公は紙の上に腹ばいで滑り込む。\n[END]\n紙の上に腹ばいになった主人公と、左へ転がり去る消しゴムの粉煙。\n\n[Shot 13｜16.50~18.50秒]\n[START]\n横からの画。画面の左から右へ走る主人公。行く手の紙の大地に、主人公の背丈の何倍も長い銀色のクリップが平らに置かれている。\n[MAIN EVENT]\n主人公はクリップの上に駆け上がり、その端を踏んだ瞬間、クリップがばねのように大きく弾けて跳ね上がる。主人公は叫びながら空中へ高く放り出され、手足をばたつかせて画面の右上へ飛んでいく。カメラは動かない。\n[END]\n空中を飛んでいく主人公と、まだ揺れているクリップ。\n\n[Shot 14｜18.50~20.00秒]\n[START]\n低い位置の横からの画。画面の上半分に、積み重なったページの山がそびえ、その足元に空から主人公が落ちてくる。\n[MAIN EVENT]\n主人公がページの山の足元に落ちた衝撃で、山が崩れ、何千枚もの紙が雪崩になって降り注ぐ。主人公は四つんばいになり、降り積もる紙の間を必死に這ってくぐり抜け、画面の右へ進む。カメラは低い位置で主人公に合わせて右へ動く。\n[END]\n紙の雪崩を抜け出た主人公。\n\n[Shot 15｜20.00~21.50秒]\n[START]\n低い位置の横からの画。画面の左から右へ走る主人公と、足元を横切る太い青い罫線。\n[MAIN EVENT]\n主人公の足元で、青い罫線に沿って紙の大地が裂け、深い裂け目が口を開ける。主人公は足を踏み外して落ちかけ、両手で裂け目の縁にしがみつき、宙にぶら下がった脚をばたつかせながら、必死に縁の上へ這い上がる。\n[END]\n裂け目の縁に這い上がった主人公。\n\n[Shot 16｜21.50~23.00秒]\n[START]\n主人公の後ろからの画。前方に、ノートの綴じ目の深い谷があり、その隙間から金色の光がもれている。主人公のすぐ後ろで、黒いインクが大波になって盛り上がる。\n[MAIN EVENT]\n主人公は光の隙間へ向かって全力で走る。背後のインクの大波が高く立ち上がる。カメラは主人公の後ろから追う。\n[END]\n光の隙間の手前を走る主人公と、その真後ろに立ち上がるインクの大波。\n\n[Shot 17｜23.00~25.50秒]\n[START]\n真横からの画。画面の右に光の隙間、左から主人公、その上からインクの大波の先が覆いかぶさってくる。\n[MAIN EVENT]\n主人公が光の隙間へ向かって大きく跳ぶ。その瞬間から画面全体がとてもゆっくりになり、宙を跳ぶ主人公の頭の上に、インクの大波の先が黒い天井のように丸まってゆっくり迫る。最後に一気に速さが戻り、主人公は大波に飲まれる寸前に、光の中へ吸い込まれるように消える。\n[END]\n主人公の消えた光と、空振りして崩れ落ちるインクの大波。\n\n[Shot 18｜25.50~27.50秒]\n[START]\nShot 2 と同じ書斎。机の正面、胸の高さから。誰もいない椅子と机、机の上のふつうの大きさの開いたノート。背景に本棚と窓。\n[MAIN EVENT]\nノートの青い線が光り、紙面が内側から大きく盛り上がる。紙面を突き破るように主人公が飛び出し、宙を舞いながら見る間に元の大きさに戻って、机の横の木の床へ転がり落ちる。ノートは開いたまま机の上に残る。カメラは動かない。\n[END]\n机の横の木の床に転がった主人公と、机の上の開いたノート。\n\n[Shot 19｜27.50~28.80秒]\n[START]\n低い位置からの中くらいの画。机の横の木の床に座り込む主人公。背景に本棚。\n[MAIN EVENT]\n主人公は大きく肩を上下させ、自分の手を見る。指先に黒いインクのしみがついている。\n[END]\nインクのついた指先を見つめる主人公。\n\n[Shot 20｜28.80~30.00秒]\n[START]\n真上から見下ろした寄り。机の上の開いた白い罫線のノートと、Shot 1 で引いた青い直線。\n[MAIN EVENT]\n青い直線の右の端から紙の余白へ、黒いインクの小さな足跡が点々と続いている。カメラはゆっくり少し下がる。\n[END]\n青い線とインクの足跡が残るノート。\n\n[SOUND]\n台詞は Shot 6 の「うそでしょ！」だけ。ほかの悲鳴や叫びは短い声だけ。ペン先が紙をこする音から始まり、線が光ると低くうなる音がだんだん高まる。吸い込まれる間は、風が渦を巻く音が大きくなり、つま先が消えた瞬間にぷつりと静まる。ノートの中に落ちると紙粉の舞う音、見上げると低く不安な弦の音。万年筆が突き刺さった瞬間、すべての音が消え、止まった世界は無音。動き出す瞬間に、地響き、インクの噴き上がる音、速く激しい打楽器と弦の音楽が一気に戻り、インクの波の音、針が突き刺さる金属の音、消しゴムが転がる地響き、クリップが弾ける金属音、紙の雪崩の音、紙が裂ける音が、それぞれの瞬間に鳴る。とてもゆっくりになる間は、音も低く引き伸ばされたうなりになり、速さが戻る瞬間に元の音が一気に戻る。光に飛び込むと音楽が頂点に達し、書斎では紙が破れる音とともに主人公が床に落ちる音、そのあとは静かな部屋の空気と主人公の荒い息だけになる。最後のノートの画で、短く澄んだ一音が鳴る。\n\n[NEGATIVE]\n文字なし、字幕なし、ロゴなし、透かしなし。人物はひとりだけで、別の人物は出さない。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "1:1",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-e9a1db00/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 逃出巨型文具世界 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《逃出巨型文具世界》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/48b4b5d4-ff1a-4f63-953a-bbd4594778b1.mp4",
+    "source": {
+      "url": "https://x.com/ai_lifehack55/status/2133336602634317908",
+      "author": "@ai_lifehack55",
+      "author_url": "https://x.com/ai_lifehack55",
+      "platform": "X",
+      "published_at": "2026-12-16"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@ai_lifehack55",
+      "license_url": null
+    },
+    "added_at": "2026-12-18",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2（SJinn），未经独立核实。提示词为作者在原帖公开的日文原文。",
+      "zh-CN": "作者自述使用 MAGI-2（SJinn），未经独立核实。提示词为作者在原帖公开的日文原文。"
+    }
+  },
+  {
+    "id": "cms-737eb150",
+    "status": "published",
+    "title": {
+      "en": "圣诞老人登上泰坦尼克号的浮门",
+      "zh-CN": "圣诞老人登上泰坦尼克号的浮门"
+    },
+    "summary": {
+      "en": "TITLE: TITANIC – CHRISTMAS EDITION 🎅🚢 Create an ultra-realistic cinematic Christmas comedy parody of the iconic Titanic floating d…",
+      "zh-CN": "社区 MAGI-2 视频案例（@LHaviuk）：圣诞老人登上泰坦尼克号的浮门。"
+    },
+    "category": "omni-reference",
+    "tags": [
+      "cms-synced",
+      "omni-ref"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "TITLE: TITANIC – CHRISTMAS EDITION 🎅🚢\n\nCreate an ultra-realistic cinematic Christmas comedy parody of the iconic Titanic floating door scene.\n\nREFERENCE IMAGES:\nUse the provided reference images to preserve the exact facial features, identities, hairstyles, and appearance of Jack and Rose. Do not change their faces, age, or recognizable characteristics.\n\nSCENE:\n\nA freezing dark ocean at night. The enormous Titanic ship is sinking in the background. Snow is falling gently, the ocean is icy, and the atmosphere is dramatic and emotional.\n\nRose is lying on top of a large floating wooden door in the middle of the ocean. Jack is in the freezing water, holding onto the edge of the door, just like in the famous Titanic movie scene.\n\nRecreate the iconic composition with realistic water movement, emotional facial expressions, dramatic lighting, and Hollywood-level cinematography.\n\nSuddenly, Santa Claus appears in the freezing water, wearing a traditional red Christmas suit, a red hat, and a long white beard.\n\nSanta swims toward Rose and Jack, looking cheerful and completely unfazed by the freezing ocean.\n\nDIALOGUE AND ACTION – EXACT TIMING:\n\nSanta looks at Rose and enthusiastically says:\n\nSANTA: “Ho ho ho! Hold on!”\n\nRose looks at Santa with a serious, slightly annoyed expression and replies:\n\nROSE: “There’s no room!”\n\nSanta immediately smiles confidently, climbs onto the floating wooden door, and responds:\n\nSANTA: “There is now!”\n\nThe wooden door tilts slightly under Santa’s weight. Rose looks shocked. Jack stares at Santa in disbelief, still freezing in the water.\n\nSanta comfortably settles himself on the door as if nothing unusual has happened.\n\nEnd with a wide cinematic shot of Santa and Rose on the floating door, Jack in the freezing water, and the Titanic sinking dramatically in the background.\n\nVISUAL STYLE:\n\nExtremely photorealistic.\nPremium Hollywood movie production quality.\nCinematic Titanic-inspired atmosphere.\nRealistic ocean waves, splashing water, and floating physics.\nNatural facial expressions and realistic lip synchronization.\nDetailed Christmas costumes and Santa’s beard.\nDramatic cold blue lighting with subtle Christmas atmosphere.\nProfessional camera movement.\nRealistic human proportions and anatomy.\n4K cinematic quality.\n\nIMPORTANT REQUIREMENTS:\n\nPreserve the exact identities and facial features from the reference images.\nAll dialogue must be spoken exactly as written in English.\nCorrect lip synchronization for each speaking character.\nNo additional dialogue.\nNo narration.\nNo subtitles.\nNo text on screen.\nNo cartoon or animated appearance.\nKeep the humor subtle, natural, and perfectly timed.\nMake it look like a real Hollywood Christmas movie scene.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "omni-ref",
+      "duration_sec": 39.9,
+      "fps": 60,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "dialogue"
+    },
+    "preview": {
+      "path": "assets/examples/cms-737eb150/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 圣诞老人登上泰坦尼克号的浮门 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《圣诞老人登上泰坦尼克号的浮门》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/114fd201-d38a-4559-915f-8527ffeb3827.mp4",
+    "source": {
+      "url": "https://x.com/LHaviuk/status/2132576081484075458",
+      "author": "@LHaviuk",
+      "author_url": "https://x.com/LHaviuk",
+      "platform": "X",
+      "published_at": "2026-12-14"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@LHaviuk",
+      "license_url": null
+    },
+    "added_at": "2026-12-18",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自 X 原帖。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自 X 原帖。"
+    }
+  },
+  {
+    "id": "cms-9d8de37d",
+    "status": "published",
+    "title": {
+      "en": "反派与英雄的圣诞礼物",
+      "zh-CN": "反派与英雄的圣诞礼物"
+    },
+    "summary": {
+      "en": "Candid, cinematic 27-second holiday comedy compilation in warm, cozy living rooms decorated for Christmas with glowing Christmas t…",
+      "zh-CN": "社区 MAGI-2 视频案例（@LHaviuk）：反派与英雄的圣诞礼物。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Candid, cinematic 27-second holiday comedy compilation in warm, cozy living rooms decorated for Christmas with glowing Christmas trees and natural daylight, 35mm realistic film look, natural skin textures and fabric movement, no on-screen text:\n\n[00:00-00:09] Voldemort in red Christmas pajamas patterned with golden snakes and snowflakes sits on the floor beside a lit Christmas tree, opens a small green gift box, lifts out a flesh-toned prosthetic nose on a string, and stares at it with an unimpressed, grumpy expression. On a beige sofa behind him, Bellatrix Lestrange in matching red pajamas watches and bursts into loud laughter around 00:06 through 00:09.\n\n[00:10-00:16] Gollum in festive snowman-and-tree pajamas and Frodo Baggins in red pajamas sit on a plush cream couch in front of a Christmas tree. Gollum opens a small gift box, pulls out a large sparkling blue gemstone ring, and frowns critically at it while Frodo looks on and breaks into hearty laughter around 00:14 through 00:16.\n\n[00:17-00:23] Darth Vader wearing a red-and-black plaid robe over his armor sits in an armchair next to a decorated Christmas tree, opens a festive holiday gift box, pulls out a white mug reading \"WORLD'S BEST DAD\", and holds it up toward the camera with a gradual push-in focusing on the mug from 00:21 to 00:23.\n\n[00:24-00:27] Luke Skywalker with shaggy hair and Princess Leia with side buns, both wearing festive patterned Christmas pajamas, sit on a couch beside bright snowy windows. Starting out of focus at 00:24, the camera snaps into sharp focus at 00:25 as both burst into wide, joyful laughter continuing through 00:27.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 27.5,
+      "fps": 30,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-9d8de37d/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 反派与英雄的圣诞礼物 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《反派与英雄的圣诞礼物》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/7f123fab-f305-4b97-b720-e1ee28ba5774.mp4",
+    "source": {
+      "url": "https://x.com/LHaviuk/status/2131938715937448042",
+      "author": "@LHaviuk",
+      "author_url": "https://x.com/LHaviuk",
+      "platform": "X",
+      "published_at": null
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@LHaviuk",
+      "license_url": null
+    },
+    "added_at": "2026-12-18",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自 X 原帖。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自 X 原帖。"
+    }
   }
 ]

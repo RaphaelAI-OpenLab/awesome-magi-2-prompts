@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) · [All cases](../docs/ALL_CASES.md) · [简体中文](dialogue-lip-sync.zh-CN.md)
 
-Cases in category: **22** · Last sync: `2026-12-18 15:10:38 UTC` / `2026-12-18 23:10:38 UTC+8`
+Cases in category: **22** · Last sync: `2026-12-18 20:39:24 UTC` / `2026-12-19 04:39:24 UTC+8`
 
 | # | Added | Case | Task | Duration | Audio | Video | Source |
 | ---: | --- | --- | --- | ---: | --- | --- | --- |

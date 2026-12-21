@@ -18355,5 +18355,403 @@
       "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自 X 原帖。",
       "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自 X 原帖。"
     }
+  },
+  {
+    "id": "cms-4184a579",
+    "status": "published",
+    "title": {
+      "en": "银翼飞船俯冲异星机械核心",
+      "zh-CN": "银翼飞船俯冲异星机械核心"
+    },
+    "summary": {
+      "en": "A sleek, recognizable silver single-pilot spacecraft with a pointed aerodynamic nose, swept wings, transparent cockpit and two pow…",
+      "zh-CN": "社区 MAGI-2 视频案例（@AllaAisling）：银翼飞船俯冲异星机械核心。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "A sleek, recognizable silver single-pilot spacecraft with a pointed aerodynamic nose, swept wings, transparent cockpit and two powerful blue-white rear engines is racing at extreme speed directly toward an enormous circular opening in the surface of an alien planet.\nThe opening is not a crater. Beneath the planetary crust is an unimaginable colossal alien machine, awakening.\n15-SECOND BLOCKBUSTER SCIENCE-FICTION SEQUENCE.\n0–3s: The spacecraft performs a violent downward dive toward the opening as the entire planetary surface begins moving. Gigantic circular mechanical structures emerge beneath mountains, rotating with terrifying force. Rivers of incandescent material spiral toward the opening. The camera dives behind the spacecraft, barely keeping pace.\n3–6s: The ship plunges between two enormous rotating metallic rings emerging from the planet. The rings are covered in intricate mechanical structures and glowing energy channels. Massive sections of planetary crust break apart around them. The pilot narrowly avoids a rotating mechanical blade the size of a continent.\n6–10s: The machine suddenly activates. A gigantic beam of concentrated blue-white energy erupts from the centre of the planet, blasting through the atmosphere. The spacecraft rolls sideways and accelerates through the expanding energy field, its engines burning intensely.\n10–13s: The camera swings around the spacecraft as it escapes above the atmosphere. Behind it, an enormous alien mechanical structure unfolds from the planet, revealing an intricate spherical machine larger than the planet itself. Entire continents are being pulled into its rotating rings.\n13–15s: The machine's central eye opens, illuminating the spacecraft and the surrounding debris field. A massive energy pulse races toward the camera. Hard cut at the moment of impact.\nVISUAL DIRECTION:\nSpectacular photorealistic science fiction, monumental alien engineering, extraordinary scale, intricate mechanical detail, believable spacecraft proportions, incandescent planetary destruction, brilliant energy contrasts, deep cinematic blacks and highly detailed space environments.\nCAMERA:\nHigh-speed pursuit, aggressive banking, extremely close mechanical fly-throughs, fast orbital camera rotation and a breathtaking final reveal. No static shots.\nSOUND:\nPrecise, restrained mechanical and environmental sound design. Powerful spacecraft engines, metallic rotational grinding, deep structural vibrations, electrical energy discharge and distant planetary rumbling. No background music, no orchestral soundtrack, no synthetic atmospheric drones, no excessive bass.\nMaintain the same spacecraft design throughout. No abstract vehicle morphing, no cartoon aesthetics, no text, no logos.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.1,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-4184a579/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 银翼飞船俯冲异星机械核心 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《银翼飞船俯冲异星机械核心》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/f91248a7-4ab0-4935-8502-209093012a19.mp4",
+    "source": {
+      "url": "https://x.com/AllaAisling/status/2128634073547473099",
+      "author": "@AllaAisling",
+      "author_url": "https://x.com/AllaAisling",
+      "platform": "X",
+      "published_at": "2026-12-03"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@AllaAisling",
+      "license_url": null
+    },
+    "added_at": "2026-12-21",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述在 OpenArt 使用 MAGI-2，模型未经独立核实。",
+      "zh-CN": "作者自述在 OpenArt 使用 MAGI-2，模型未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-54ec0cfe",
+    "status": "published",
+    "title": {
+      "en": "暖灯玄关的归家一镜到底",
+      "zh-CN": "暖灯玄关的归家一镜到底"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@lishaoyao): 暖灯玄关的归家一镜到底.",
+      "zh-CN": "社区 MAGI-2 视频案例（@lishaoyao）：暖灯玄关的归家一镜到底。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "15 秒高浓度纯欲亲密版Prompt：\n【基础规格与人物服装】\n生成一条时长严格为 15 秒的夜晚归家情侣日常真人视频。9:16 竖屏，24 fps，一镜到底第一人称“男友眼睛视角”实拍，全程不切镜。镜头即男友双眼，互动时男友的手和手腕从画面下缘自然伸出入画，全程不出现男友正脸或第三人称男性身体。使用 图片2 严格锁定成年女性角色的相貌、骨相、长发与公寓室内陈设，将环境统一转为夜晚室内暖黄灯光氛围（客厅暖灯与窗外暗蓝夜色作为自然纵深背景）。她赤脚居家，身穿一条柔粉色低光泽水洗缎面细肩带深V家居裙（深V领口贴合丰满胸型，自然露出精致锁骨与性感乳沟线条，腰间收腰垂坠）。整体状态松弛真实、甜蜜又带点小坏的亲密撩拨。\n【iPhone 实拍质感、光影与干爽真实肤质】\n机位保持成年男性自然视高（略微俯视，自然带出她仰头看人的娇俏与肩颈深V线条）。画面呈现真实 iPhone 主摄夜间手持录像质感：有自然的步态轻晃、贴近时的自动对焦变化与平滑自动曝光，中近景保持手机实拍的真实清晰度，仅在拥抱和贴脸极近距离时产生自然失焦，不用电影滤镜和夸张大光圈虚化。\n玄关过道与后方客厅由 2700K 暖黄筒灯及台灯柔和照亮，光线稳定温暖。人物面部、锁骨与胸口皮肤严格保持干爽柔雾的真实活人肌理，保留细腻毛孔与自然均匀的暖白肤色，全程肤色连续稳定，不磨皮、不泛油光。丰盈黑长发慵懒披散，几缕碎发自然落在颊边和锁骨，随动作自然摆动。\n【分段剧情与流畅表演】\n0–4 秒｜开门迎上，倚墙娇嗔\n夜晚玄关门外，钥匙开锁推门声响起，男友左手从左下缘入画推开房门，镜头自然迈进暖光铺洒的玄关。她正赤脚慵懒地倚在过道墙边，听见动静立刻转头，眼睛一亮、扬起软软的笑意，赤脚踩着木地板轻快走到镜头前站定，微微仰头看着男友轻声娇嗔道：“怎么现在才回来呀？”\n4–9 秒｜利落勾领口挑逗与拍手斥“讨厌”（核心高光）\n话音刚落，男友的右手从画面下缘自然伸出，带着熟稔又坏坏的挑逗劲儿，食指顺手利落地勾住她胸前柔粉深V领口边缘往下一拉——动作干脆流畅、毫无犹豫，衣料顺着指尖力道真实下拉一点，瞬间露出更多白皙肌肤与更深更性感的乳沟弧线。\n她被这一下逗得微微一愣，眼波闪过一丝猝不及防的羞怯，视线本能往旁轻躲了一下又立刻嗔怪地睨回镜头；她顺势抬起一只手轻拍开男友的手背、另一只手把领口自然往上拉回一点，唇角想绷住却忍不住微微上扬，用软糯带点气音的撒娇语气轻嗔道：“讨厌～”。\n9–15 秒｜羞怯扑怀、极近落吻与耳语收尾\n说完像是有点招架不住他直勾勾的目光，她顺势向前一步扑进镜头怀里轻轻抱住男友，把脸短暂藏到肩侧；镜头随拥抱下沉贴近她的黑发与暖光下的柔滑裸肩，画面一侧柔和虚化半遮挡（不黑屏）。约一秒半后她微微退开几厘米，保持在亲密的极近特写距离，镜头快速重新对焦在她泛着暖光的眉眼与深V锁骨上；她微微踮脚前倾，在镜头右侧方飞快落下一个极轻柔的吻，退开一点点，眼底含笑、用贴耳般的轻柔气声说道：“今天等你好久了。”尾音落下轻轻眨眼，目光依然黏在镜头里，画面在温柔余韵中自然结束。\n【声音设计】\n真实 iPhone 现场收音与自然中文女声对话：开门推门声、赤脚踩木地板轻响、勾领口和拍手时清晰的衣料摩挲声、轻拥与靠近时的贴耳呼吸声，以及安静室内的微弱底噪。女声自然生活化、带真实呼吸感与被逗笑时的轻软气音，三句台词节奏舒缓不抢拍，严禁播音腔或背台词感；全程无背景音乐、无旁白。\n【负面提示词】\n脸部漂移，换脸，违背图片2身份，出现男友正脸，第三人称男性全身入镜，切镜，转场，电影摇臂运镜，慢动作，过度美颜，磨皮塑料肌，油光满面，额头脸颊刺眼反光，脸颊突然变红，突兀腮红，脸部红斑，肤色闪烁，僵硬动作，手部悬空不自然，机械眨眼，口型与语音不同步，畸形手指，多指融指，手臂穿模，发丝穿脸，衣服穿模撕裂，完全走光露点，畸形胸型，曝光闪烁，白天光线，室内陈设移位，重滤镜，边框，字幕，水印，背景音乐。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.1,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "dialogue"
+    },
+    "preview": {
+      "path": "assets/examples/cms-54ec0cfe/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 暖灯玄关的归家一镜到底 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《暖灯玄关的归家一镜到底》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/7403d582-e329-4791-a75f-6d6e9a2fabb8.mp4",
+    "source": {
+      "url": "https://x.com/lishaoyao/status/2128513629372961080",
+      "author": "@lishaoyao",
+      "author_url": "https://x.com/lishaoyao",
+      "platform": "X",
+      "published_at": "2026-12-03"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@lishaoyao",
+      "license_url": null
+    },
+    "added_at": "2026-12-20",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/lishaoyao/status/2128513785023598706",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/lishaoyao/status/2128513785023598706"
+    }
+  },
+  {
+    "id": "cms-65488474",
+    "status": "published",
+    "title": {
+      "en": "健身房核心训练自拍（四模型对照）",
+      "zh-CN": "健身房核心训练自拍（四模型对照）"
+    },
+    "summary": {
+      "en": "**CAMERA:** DV 16mm tape camcorder handheld feel. POV of MILA holding the camera herself, occasionally propping it on the floor or…",
+      "zh-CN": "社区 MAGI-2 视频案例（@YourAlphaMom）：健身房核心训练自拍（四模型对照）。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "**CAMERA:**\nDV 16mm tape camcorder handheld feel. POV of MILA holding the camera herself, occasionally propping it on the floor or a mat for hands-free core shots. Hand shake, misaligned framing, delayed focus pulls, clumsy zooms, occasional face cut-off framing, imperfect shots. Camcorder never appears on screen.\n\n**LOOK:**\nSoft, slightly blurry tape quality, faint tape noise, bloomed highlights under gym lighting, flickering auto-exposure, muted contrast, realistic skin tones.\n\n**STYLE:**\nPlayful, self-deprecating gym-vlog tone — genuine strain mixed with humor, complaining about core work while still pushing through it. Quick handheld cuts, energy staying light and funny throughout rather than fully exhausted.\n\n**Character**\n\nMILA — a beautiful American Instagram-style brunette model and performer, 20. Long dark-brown hair in a high ponytail, glowing skin with a light sweat sheen, glossy lips, expressive eyes, soft glam makeup and delicate sparkly stud earrings. Slim athletic figure with a very large, full bust, very full rounded buttocks, a narrow waist, flat stomach and lean arms and legs.\n\nShe wears a cobalt-blue supportive sports bra with thin straps and a deep scoop neckline showing cleavage, paired with matching ultra-short fitted athletic shorts. Bare shoulders, arms and midriff. White ankle socks, sneakers off. She speaks with an American accent.\n\n**Setting**\n\nA gym mat area in the evening — mirror wall nearby, water bottle on the floor, soft overhead lighting, other equipment visible in the background.\n\n**Storyboard (15s, 6 shots)**\n\n1. *(~2.5s, propped camera, medium shot)* She lies down on the mat, propping up on her elbows, already sighing dramatically. MILA: “Core day. Pray for me.”\n\n2. *(~2.5s, propped camera, plank position)* She holds a plank, arms shaking slightly, talking through gritted teeth. MILA (strained): “Why am I shaking already?”\n\n3. *(~2.5s, medium propped shot, crunches)* She moves into a set of crunches, breathing hard, complaining between reps. MILA: “This looked way easier online.”\n\n4. *(~2s, macro insert, shallow DOF)* Close-up on her hands gripping the mat edges during a leg raise, abs visibly working. No dialogue — ambient gym sound only.\n\n5. *(~2.5s, handheld, leg raises)* She finishes a slow leg raise set, flopping back onto the mat immediately after, laughing at herself. MILA (breathless): “Yep—my abs just quit.”\n\n6. *(~3s, arm’s-length selfie finish)* Still lying on the mat, she lifts the camera above her face (camera no visible), grinning tiredly. MILA: “Same time tomorrow? No promises.”",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 64.3,
+      "fps": 60,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-65488474/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 健身房核心训练自拍（四模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《健身房核心训练自拍（四模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/a0e477a9-b6d9-4c60-bd56-5e86fe3cebef.mp4",
+    "source": {
+      "url": "https://x.com/YourAlphaMom/status/2133642717741654149",
+      "author": "@YourAlphaMom",
+      "author_url": "https://x.com/YourAlphaMom",
+      "platform": "X",
+      "published_at": "2026-12-17"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@YourAlphaMom",
+      "license_url": null
+    },
+    "added_at": "2026-12-20",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。原帖视频为四模型对照，画面中标有 MAGI-2，保留 X 原始对照视频。作者说明四个模型使用相同提示词。",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。原帖视频为四模型对照，画面中标有 MAGI-2，保留 X 原始对照视频。作者说明四个模型使用相同提示词。"
+    }
+  },
+  {
+    "id": "cms-b2e795af",
+    "status": "published",
+    "title": {
+      "en": "街舞青年与影子的斗舞",
+      "zh-CN": "街舞青年与影子的斗舞"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@lansenai): 街舞青年与影子的斗舞.",
+      "zh-CN": "社区 MAGI-2 视频案例（@lansenai）：街舞青年与影子的斗舞。"
+    },
+    "category": "cinematic-animation",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "制作一部30秒、16:9横屏、24fps的顶级美式3D动画音乐喜剧短片。\n\n剧情：街舞青年发现自己的影子能够独立跳舞，并且比自己跳得更加出色。随后两者进行友好的舞蹈比拼，音乐逐渐感染街道上的所有物体，最终形成一场极度夸张、欢乐、节奏爆炸的原创城市音乐剧。\n\n二、整体艺术风格\n\n极其夸张的原创美式院线3D动画电影美学。\n\n结合以下动画表现手法：\n\n-SquashandStretch挤压拉伸。\n-Rubber-hose橡胶软管式肢体动画。\n-ExtremeAnticipation极度夸张预备动作。\n-OverlappingAction延迟跟随动作。\n-SmearFrames动画拉伸中间帧。\n-ExaggeratedForcedPerspective极端强制透视。\n-FollowThrough动作惯性及回弹。\n-丰富的面部微表情及极端表情反差。\n\n整体色彩采用珊瑚红、青绿色、亮黄色及奶油白。\n\n画面既有极高的3D动画电影材质质量，也具有大胆夸张的传统卡通动作语言。\n\n动作允许进行有意设计的拉伸与压缩，但禁止肢体断裂、随机增生及失去角色辨识度。\n\n三、角色舞蹈系统\n\n主角：Hip-hop、Popping、Locking、Shuffle、滑步、踢踏舞及高速Footwork组合。\n\n影子：比主角更加夸张的同类舞蹈动作，允许二维剪影进行弹性延伸、弧形变化和超现实卡点。\n\n街灯：通过柔软长杆进行Wave、身体扭转和弹簧式律动。\n\n垃圾桶：通过桶身压缩、桶盖开合、短腿跳步表现打击乐节奏。\n\n消防栓：利用短腿高速Footwork、机械手臂Popping和夸张定格。\n\n所有角色舞蹈属于友好表演，不存在打斗、攻击、危险动作或伤害。\n\n四、空间与影子规则\n\n主角始终是三维动画角色。\n\n影子始终是二维黑色平面剪影，只能沿地面、墙面及连续建筑表面移动。\n\n影子不获得实体肉身，不长出五官，不变成第二个真人角色。\n\n影子可以违反正常光学同步关系独立跳舞，但整体光照方向保持稳定。\n\n街道道具最初保持正常状态，只有被节奏感染后才逐个获得卡通四肢。\n\n场景变化始终从主角或影子的动作、音乐节拍触发，禁止无原因随机变形。\n\n五、30秒精确时间轴\n\n00.00–02.00s：反常识开头\n\n镜头：18mm超广角，全景，略低机位。\n\n00.00–00.50s：严格继承首帧，主角完全静止，墙上的影子却立即做出连续两次高速肩部卡点。\n\n00.50–01.00s：影子完成一次极其夸张的弹性腿部滑步，手臂在空中形成流畅弧线。\n\n01.00–02.00s：主角余光发现异常，头部迅速转向墙壁，眼睛逐渐睁大，身体仍然没有跳舞。\n\n摄影机迅速向人物与影子之间的区域推进。\n\n第一秒建立视觉反差。\n\n02.00–04.00s：确认影子失控\n\n镜头：35mm中景，轻微横向滑轨。\n\n主角抬起右手，试探性地挥动两次。\n\n影子没有模仿，而是连续做出两个Locking动作，最后夸张地指向主角。\n\n主角低头查看自己的双脚，又看向影子。\n\n一侧眉毛弹起，嘴角逐渐上扬，表现出被激发的胜负欲。\n\n04.00–06.00s：舞蹈挑战开始\n\n镜头：24mm低机位，全身跟拍，快速向前推进。\n\n主角拉伸肩部，压低重心，突然进入Hip-hop律动。\n\n先做肩部Hit，再完成胸部Pop，随后双手进行连续Locking。\n\n巨大黄色鞋底精准踩在鼓点上。\n\n墙上的影子延迟半拍后开始模仿，动作幅度是主角的夸张升级版本。\n\n06.00–08.00s：影子的第一轮反超\n\n镜头：28mm侧向弧线运动，以影子为视觉中心。\n\n影子双腿像橡胶一样连续弯曲，完成夸张的滑步和交叉步。\n\n二维影子的手臂沿墙面拉伸，形成流畅的Wave。\n\n主角先惊讶，随后模仿影子的动作，手臂和腿部出现有控制的弹性拉伸。\n\n每次动作结束立即恢复清晰轮廓。\n\n08.00–10.00s：舞蹈速度升级\n\n镜头：18mm贴地追拍，鞋底极具强制透视。\n\n主角连续进行Heel-toe、交叉Shuffle和快速脚尖切换。\n\n每次鞋底接触地面时，产生短促彩色几何节拍波纹。\n\n摄影机在双脚前方快速后撤，随后绕过主角身体上升至胸口高度。\n\n影子在墙面完成同步的双倍幅度脚步动作。\n\n10.00–12.00s：街灯被音乐感染\n\n镜头：24mm穿越机运镜，跟随地面的彩色节拍波纹前进。\n\n波纹触及第一盏青绿色街灯。\n\n街灯轻微颤动，杆身像弹簧一样压缩，随后长出简单的卡通手脚。\n\n它顺着音乐完成一段身体Wave，灯头有节奏地左右摆动。\n\n主角转头发现街灯加入舞蹈，露出兴奋的笑容。\n\n12.00–14.00s：垃圾桶成为打击乐手\n\n镜头：35mm中近景，沿街灯的动作甩向垃圾桶。\n\n街灯踏步产生的节奏波纹传播至两个垃圾桶。\n\n垃圾桶长出短小灵活的四肢，桶盖随着军鼓节拍开合。\n\n第一个垃圾桶执行连续弹跳。\n\n第二个垃圾桶做出夸张的身体旋转和桶身压缩回弹。\n\n每次桶盖闭合产生轻快而清脆的原创打击乐声音。\n\n14.00–16.00s：消防栓成为街舞高手\n\n镜头：16mm贴地极端广角。\n\n红色消防栓随着低频鼓点进行三次小幅震动。\n\n短小双腿和机械手臂从原有结构中以卡通形式展开。\n\n它立即完成一组极其快速的脚步切换、手臂Popping及身体旋转。\n\n摄影机贴近其巨大鞋子，以夸张透视放大踩点效果。\n\n消防栓不喷水，不破坏街道。\n\n16.00–18.00s：所有角色第一次合舞\n\n镜头：24mm全景，斜向环绕主角。\n\n主角进入街道中央。\n\n街灯、垃圾桶、消防栓在不同空间层次组成不规则舞蹈队形。\n\n墙上的影子作为视觉领舞，做出清晰的四拍手臂编排。\n\n主角与道具角色依次模仿该动作，形成从近处传播到远处的舞蹈波浪。\n\n所有角色保持独立轮廓与清晰间距。\n\n18.00–20.00s：建筑也开始跳舞\n\n镜头：18mm超广角，摄影机由地面快速升高。\n\n每次低音鼓响起，建筑外墙产生极具弹性的轻微挤压拉伸。\n\n窗户按节拍依次开启和关闭，遮阳棚像彩色手风琴一样伸缩。\n\n街道边缘的几何装饰进行同步律动。\n\n建筑保持完整结构，不发生裂缝或倒塌。\n\n整个城市变成巨大的音乐装置。\n\n20.00–22.00s：舞蹈节奏翻倍\n\n镜头：20mm高速FPV穿越机式连续环绕。\n\n音乐进入双倍速打击乐段落。\n\n主角执行快速交叉脚步、身体Wave、连续Popping及360度转身。\n\n服装、头发、手臂在转身过程中产生精致的延迟跟随和短暂动画拉伸帧。\n\n影子沿连续墙面高速滑动，以更大的动作幅度追随主角。\n\n摄影机从街灯与垃圾桶之间穿越，始终保持主角动作清晰。\n\n22.00–24.00s：影子领舞的视觉奇观\n\n镜头：28mm横向高速移动，逐渐转换至极端仰角。\n\n影子沿连续墙面扩展至原本体积的三倍，形成巨大二维舞蹈剪影。\n\n巨型影子完成一次连续的手臂Wave。\n\n三维街灯、垃圾桶、消防栓以及主角分别在不同拍点响应，形成类似音乐指挥的层层节奏传导。\n\n彩色窗户与街道光影严格跟随鼓点变化。\n\n24.00–26.00s：终极城市音乐剧\n\n镜头：16mm超广角，高位俯冲，随后贴地穿越。\n\n所有角色进入最后一个完整的同步舞蹈组合。\n\n第一拍：主角、影子与道具角色同时压低重心。\n\n第二拍：全部角色向上弹性伸展。\n\n第三拍：连续高速脚步与手臂卡点。\n\n第四拍：集体进行夸张的方向转换。\n\n整个城市建筑产生连续的波浪式弹性形变。\n\n街道上出现彩色节拍轨迹、几何图形及短暂的手绘运动线条。\n\n特效不遮挡人物身体或舞蹈动作。\n\n26.00–28.00s：终极定格\n\n镜头：18mm广角，快速下降至极低机位。\n\n主角完成高速转身，双脚精确落在最后一个重拍上。\n\n巨型鞋底轻微压缩，随后迅速回弹。\n\n影子、街灯、垃圾桶和消防栓同时完成各自独特的FreezePose。\n所有建筑停止律动。\n\n头发、衣摆和道具的弹性结构延迟回落。\n\n音乐在强烈的终止重拍后戛然而止。\n\n镜头保持动态非对称构图。\n\n28.00–30.00s：喜剧反转与循环结尾\n\n镜头：35mm中全景，轻微向后滑动。\n\n主角长舒一口气，满意地整理衣服，向所有街道道具挥手。\n\n街灯、垃圾桶、消防栓逐渐恢复为普通静止物体，卡通四肢平滑收回。\n主角站直身体，认为舞蹈已经结束。\n29.00s：墙上的影子偷偷开始另一段极其夸张的舞蹈。\n29.50s：主角缓慢转头，露出熟悉的惊讶表情。\n30.00s：恢复为主角静止、影子独立舞蹈的视觉关系，与第一帧构成自然循环。\n六、原创音乐与音效系统\n原创120BPMElectroFunk与Hip-hop音乐，融合弹性电子低音、切分节奏、铜管短音、木琴和卡通打击乐。\n0–6s：简洁鼓点、轻快低音及喜剧拨弦。\n\n6–10s：增加Funk节奏与合成器音色。\n\n10–18s：每个街道道具加入时增加一个独立音乐声部。\n\n街灯对应金属弹簧声和滑音。\n\n垃圾桶对应军鼓和清脆打击乐。\n\n消防栓对应短促机械节奏和电子低音。\n\n18–24s：音乐逐渐丰富，叠加双倍速打击乐。\n\n24–28s：进入完整音乐高潮，所有动作严格卡点。\n\n28–29s：短暂静音形成喜剧停顿。\n\n29–30s：影子独舞触发第一段音乐的起始节奏，形成音乐循环。\n\n不使用任何受版权保护的歌曲、电影配乐、现有音乐视频素材或现成舞蹈编排。\n\n无对白，无旁白。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-b2e795af/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 街舞青年与影子的斗舞 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《街舞青年与影子的斗舞》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/4d0e4cf4-b181-4b5d-9ddb-7e61124a0857.mp4",
+    "source": {
+      "url": "https://x.com/lansenai/status/2125413116049867041",
+      "author": "@lansenai",
+      "author_url": "https://x.com/lansenai",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@lansenai",
+      "license_url": null
+    },
+    "added_at": "2026-12-19",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/lansenai/status/2125421960666771700",
+      "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词来自同一作者在原帖下的回复：https://x.com/lansenai/status/2125421960666771700"
+    }
+  },
+  {
+    "id": "cms-41ed6225",
+    "status": "published",
+    "title": {
+      "en": "和纸拼贴里的日本之旅",
+      "zh-CN": "和纸拼贴里的日本之旅"
+    },
+    "summary": {
+      "en": "Create a 30-second cinematic 16:9 travel intro celebrating Japan. A seamless, single-take vintage paper collage animation inspired…",
+      "zh-CN": "社区 MAGI-2 视频案例（@aimismatch）：和纸拼贴里的日本之旅。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "旅行",
+      "纸艺动画"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Create a 30-second cinematic 16:9 travel intro celebrating Japan. A seamless, single-take vintage paper collage animation inspired by traditional Japanese art and classic travel books.\nUse realistic magazine photo cutouts mixed with hand-drawn illustrations, Japanese washi paper, torn paper edges, visible paper grain, halftone dots, watercolor washes, gouache textures, pastel colors, and playful stop-motion movement.\nMaintain a warm off-white background, elegant negative space, smooth camera tracking, organic paper-folding transitions, and beautifully layered parallax throughout.\nSCENE 1 (0 to 5 seconds): THE LAND OF THE RISING SUN\nA large red paper sun slowly rises behind a beautifully illustrated Mount Fuji. Soft paper clouds drift across the mountain while delicate pink cherry blossom petals float through the foreground.\nA miniature Shinkansen bullet train emerges from behind the mountain and travels across the paper landscape.\nSCENE 2 (5 to 10 seconds): THE ENERGY OF TOKYO\nThe camera follows the bullet train as the landscape seamlessly unfolds into a vibrant Tokyo cityscape.\nTokyo Tower rises from folded paper layers. Shibuya Crossing comes alive with tiny animated pedestrians, colorful vehicles, vending machines, and abstract neon billboard clippings.\nBowls of ramen, sushi plates, and Japanese lanterns playfully pop into view.\nNo real brands or readable advertisements.\nSCENE 3 (10 to 15 seconds): THE BEAUTY OF KYOTO\nThe Tokyo skyline folds downward like the pages of a travel book, revealing traditional Kyoto streets.\nBeautiful wooden houses, a five-story pagoda, red paper lanterns, and miniature figures wearing colorful kimonos appear.\nThe camera glides through a series of vermilion torii gates inspired by Fushimi Inari Shrine, creating a beautiful layered parallax effect.\nSCENE 4 (15 to 20 seconds): JAPAN'S NATURAL WONDERS\nThe red torii gates transform into tall green bamboo stalks, revealing the peaceful Arashiyama Bamboo Forest.\nTiny paper deer wander through the landscape. A traditional Japanese bridge unfolds over a koi pond filled with animated orange and white paper fish.\nWatercolor ripples spread across the pond while delicate cherry blossom petals drift through the air.\nSCENE 5 (20 to 25 seconds): CULTURE AND CELEBRATION\nThe landscape transitions into a colorful traditional Japanese festival.\nPaper lanterns illuminate the streets, miniature performers play taiko drums, decorative fans unfold, and tiny festival stalls appear.\nBeautiful paper fireworks blossom above a traditional Japanese castle, creating a joyful celebration of Japanese culture.\nSCENE 6 (25 to 30 seconds): THE FINAL REVEAL\nAll the paper elements gracefully fold, slide, and rearrange into a magnificent vintage Japanese travel poster composition.\nMount Fuji stands in the background beneath the iconic red rising sun, surrounded by cherry blossoms, Tokyo Tower, a traditional pagoda, torii gates, a bullet train, and elegant Japanese waves inspired by ukiyo-e artwork.\nThe letters “JAPAN” gradually assemble in the center using beautifully handcrafted textured paper typography.\nBelow, the Japanese characters “日本” gently appear.\nEnd with a few floating cherry blossom petals and generous warm off-white negative space.\nVISUAL STYLE:\nVintage Japanese travel poster, traditional ukiyo-e influences, handmade washi paper collage, gouache and watercolor textures, delicate origami-inspired elements, soft pastel pink, vermilion red, muted indigo, sage green, warm cream tones, charming stop-motion animation, premium cinematic motion graphics.\n\n\nCAMERA AND TRANSITIONS:\nOne continuous uninterrupted camera journey. Smooth horizontal tracking, gentle zooms, layered depth, seamless paper-folding transitions, and natural parallax.\nNo hard cuts, abrupt scene changes, flickering, distorted architecture, or inconsistent visual style.\nAUDIO:\nGentle traditional Japanese koto melodies, soft shakuhachi flute, rhythmic taiko drums, subtle paper rustling, train sounds, distant city ambience, birdsong, flowing water, and delicate festival fireworks.\nThe music gradually builds into a joyful cinematic finale.\nFINAL OUTPUT:\n30 seconds, 16:9 widescreen, cinematic composition, intricate handcrafted paper textures, smooth animation, culturally authentic Japanese landmarks, nostalgic atmosphere, and premium travel commercial quality.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 31.6,
+      "fps": 60,
+      "resolution": "608p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-41ed6225/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 和纸拼贴里的日本之旅 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《和纸拼贴里的日本之旅》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/f84d8c2c-82a1-4dbf-85a7-efdc4ea841e5.mp4",
+    "source": {
+      "url": "https://x.com/aimismatch/status/2127209779185520828",
+      "author": "@aimismatch",
+      "author_url": "https://x.com/aimismatch",
+      "platform": "X",
+      "published_at": "2026-11-30"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@aimismatch",
+      "license_url": null
+    },
+    "added_at": "2026-12-19",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2（YouArt）为作者自述，未经独立核实。完整提示词来自同一作者在原帖回复中发布的文档。回复 https://x.com/aimismatch/status/2127211722008101083；提示词文档 https://docs.google.com/document/d/1NKG25Etc4li4VX6Xw6K41oysKmK17QBtu_4tABoh2S8",
+      "zh-CN": "MAGI-2（YouArt）为作者自述，未经独立核实。完整提示词来自同一作者在原帖回复中发布的文档。回复 https://x.com/aimismatch/status/2127211722008101083；提示词文档 https://docs.google.com/document/d/1NKG25Etc4li4VX6Xw6K41oysKmK17QBtu_4tABoh2S8"
+    }
   }
 ]

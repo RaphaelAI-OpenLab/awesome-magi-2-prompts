@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) · [All cases](../docs/ALL_CASES.md) · [简体中文](sfx-ambience.zh-CN.md)
 
-Cases in category: **10** · Last sync: `2026-12-18 20:39:24 UTC` / `2026-12-19 04:39:24 UTC+8`
+Cases in category: **10** · Last sync: `2026-12-21 09:54:03 UTC` / `2026-12-21 17:54:03 UTC+8`
 
 | # | Added | Case | Task | Duration | Audio | Video | Source |
 | ---: | --- | --- | --- | ---: | --- | --- | --- |

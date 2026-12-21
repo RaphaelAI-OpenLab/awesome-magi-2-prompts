@@ -2,8 +2,8 @@
   "collection": "magi2_materials",
   "cms_base_url": "https://raphael-cms.colorepistle.com",
   "media_base_url": "https://awesome.raphael.app/materials/",
-  "synced_at": "2026-12-21T09:54:03Z",
-  "total_cms_records": 261,
+  "synced_at": "2026-12-21T18:00:28Z",
+  "total_cms_records": 262,
   "id_map": {
     "0120c340-e983-4bd3-af91-0664f309b4e1": "cms-0120c340",
     "014fb4e5-3d96-4838-b822-02dd9a0c5c5b": "cms-014fb4e5",
@@ -105,6 +105,7 @@
     "6909aebb-e477-49e2-9f61-4e861cb583b8": "cms-6909aebb",
     "6ca34618-a5e8-42f5-81f9-075f550a4dcf": "cms-6ca34618",
     "6e190503-2dc7-4cc1-9de7-b2836fcf4816": "cms-6e190503",
+    "6e779932-0770-4926-ad5c-d9f8394ce87a": "cms-6e779932",
     "6f1b1086-248a-4642-b396-62a37cea75cf": "cms-6f1b1086",
     "70142fb5-be75-4506-bd10-4fb7d4a3e8b5": "tiny-2d-girl-in-nyc",
     "70a5da83-b642-4689-a190-9d957c7d6cb4": "cms-70a5da83",

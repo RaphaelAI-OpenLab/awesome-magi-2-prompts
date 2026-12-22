@@ -22,7 +22,7 @@
 
 | Unique cases | Synced CMS rows | Last sync (UTC) | Last sync (UTC+8) | Full archive |
 | ---: | ---: | --- | --- | --- |
-| **237** | **263** | `2026-12-22 00:02:29` | `2026-12-22 08:02:29` | [Browse all 237 cases →](docs/ALL_CASES.md) |
+| **237** | **264** | `2026-12-22 02:14:56` | `2026-12-22 10:14:56` | [Browse all 237 cases →](docs/ALL_CASES.md) |
 
 ---
 
@@ -133,12 +133,12 @@ SAMPLES=my_samples.json bash scripts/run_demo.sh
 | **Metric** | **Count** |
 | --- | --- |
 | 🎬 Total cases | **237** |
-| 📦 Synced CMS rows | **263** (26 same-post duplicates merged) |
+| 📦 Synced CMS rows | **264** (27 same-post duplicates merged) |
 | ⭐ Featured cases | **6** |
-| 🔄 Last updated | **2026-12-22 UTC 00:02:29** |
+| 🔄 Last updated | **2026-12-22 UTC 02:14:56** |
 | 📂 Complete archive | [All 237 cases (paginated, &lt;=96 KB)](docs/ALL_CASES.md) |
 
-<!-- cms-stats 263 2026-12-22T00:02:29Z -->
+<!-- cms-stats 264 2026-12-22T02:14:56Z -->
 
 <a id="featured"></a>
 

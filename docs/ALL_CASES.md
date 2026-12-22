@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) · [简体中文](ALL_CASES.zh-CN.md)
 
-Unique cases: **237** · Synced CMS rows: **264** (27 same-post duplicates merged) · Last sync: `2026-12-22 02:14:56 UTC` / `2026-12-22 10:14:56 UTC+8`
+Unique cases: **237** · Synced CMS rows: **266** (29 same-post duplicates merged) · Last sync: `2026-12-22 11:52:14 UTC` / `2026-12-22 19:52:14 UTC+8`
 
 Page 1 of 3 · [Next →](ALL_CASES-page-2.md)
 

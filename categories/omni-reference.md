@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) · [All cases](../docs/ALL_CASES.md) · [简体中文](omni-reference.zh-CN.md)
 
-Cases in category: **31** · Last sync: `2026-12-22 02:14:56 UTC` / `2026-12-22 10:14:56 UTC+8`
+Cases in category: **31** · Last sync: `2026-12-22 11:52:14 UTC` / `2026-12-22 19:52:14 UTC+8`
 
 | # | Added | Case | Task | Duration | Audio | Video | Source |
 | ---: | --- | --- | --- | ---: | --- | --- | --- |

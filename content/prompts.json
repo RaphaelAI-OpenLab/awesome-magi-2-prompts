@@ -18911,5 +18911,321 @@
       "en": "MAGI-2 为作者自述，未经独立核实。完整提示词分两段，来自作者在同一讨论串的回复：https://x.com/chandrapie/status/2126979718801166702 和 https://x.com/chandrapie/status/2126979722597069051。",
       "zh-CN": "MAGI-2 为作者自述，未经独立核实。完整提示词分两段，来自作者在同一讨论串的回复：https://x.com/chandrapie/status/2126979718801166702 和 https://x.com/chandrapie/status/2126979722597069051。"
     }
+  },
+  {
+    "id": "cms-d087ad25",
+    "status": "published",
+    "title": {
+      "en": "雪夜冰面上的圣诞钱包（模型对照）",
+      "zh-CN": "雪夜冰面上的圣诞钱包（模型对照）"
+    },
+    "summary": {
+      "en": "Aspect ratio 9:16, 12 seconds, stylised photorealistic 3D product film, snowy night diorama, deep saturated colour, soft clean lig…",
+      "zh-CN": "社区 MAGI-2 视频案例（@spect3ral）：雪夜冰面上的圣诞钱包（模型对照）。"
+    },
+    "category": "omni-reference",
+    "tags": [
+      "cms-synced",
+      "omni-ref"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Aspect ratio 9:16, 12 seconds, stylised photorealistic 3D product film, snowy night diorama, deep saturated colour, soft clean lighting. ONE SINGLE CONTINUOUS SHOT, no cuts, no edits, no transitions.\n\nPRODUCT\nThe men's wallet from the reference image, exactly as shown: same shape, leather colour and grain, stitching, hardware, proportions, logo and lettering. Identical in every frame. No redesign, no relabelling, no colour change. Several identical wallets appear during the film. One becomes the hero in the foreground.\n\nORIENTATION, CRITICAL\nEvery wallet lies completely FLAT at all times, face up, resting on its back like a book lying closed on a table. None of them ever stands upright, tilts up, leans, props itself at an angle, or sticks up out of the ground. They are always flat and low to the surface, moving by sliding, never by rising or standing.\n\nSET\nA stylised winter landscape at night. Through the middle runs a broad sheet of smooth frozen ice, polished, pale blue-grey, faintly reflective, with soft natural cracks and a dusting of snow crystals. Around and behind it, sculpted white snow drifts roll back to a snow-capped ridge, with rows of dark green conifers at varying depths. Above, a deep saturated navy sky scattered with small stars. Fine snow falls steadily. Clean toy-like CGI diorama world, but the wallets are fully realistic leather with visible grain and stitching.\n\nTHE CHRISTMAS DRESSING\nWhere the camera comes to rest, the ice and snow are dressed for Christmas, arranged around the edges of frame and never crowding the centre: small decorated fir trees standing in the snow on both sides, strung with tiny warm fairy lights and miniature baubles; glossy red and gold baubles resting on the ice and half-buried in snow; striped candy canes planted at angles; a pine and holly garland with red berries along the lower edge; a few wrapped gift boxes with satin ribbons; pine cones and tiny gold bells between them. A soft warm glow from the tree lights falls across the ice, the only warm tone in the cool blue scene.\n\nCAMERA\nOne slow, smooth, continuous lateral dolly travelling steadily from left to right for the entire twelve seconds, held very low, almost at ice level. It never cuts, never jumps, never reverses. In the final beats it eases gently to a stop and settles into a slow push-in on the hero wallet. No handheld shake, no whips, no orbit.\n\nSEQUENCE\n0.0-2.0s The camera travels low across the scene. The frozen ice sheet slides past in the foreground, reflecting the navy sky and dark trees, snow banks and conifers passing behind. Snow falls. Nothing on the ice yet.\n\n2.0-5.0s Wallets begin gliding across the ice. Each lies perfectly flat, face up, sliding smoothly and silently along the frozen surface like a curling stone: one close in the foreground, another further out, a third small and distant near the far bank. They travel at different speeds and slightly different angles, each leaving a fine trail etched behind it and a faint mirrored reflection beneath. They never lift, tip or stand.\n\n5.0-7.0s At the base of a snow bank, powder stirs. The hero wallet slides out FLAT from underneath the snow onto the ice, pushing a small bow-wave of loose powder ahead of it, and glides forward toward the foreground, staying flat the whole way, snow dusting off its leather. The decorated area comes into frame around it, the fir trees, baubles and candy canes sliding into view at the edges.\n\n7.0-8.3s It decelerates smoothly and comes to rest flat on the ice at centre frame, closed, face up, its leather grain, edge stitching and logo crisp and fully readable, the Christmas dressing framing it on all sides. Its reflection sits clean in the ice beneath it.\n\n8.3-9.6s THE OPEN ANIMATION. The hero wallet opens by itself in one smooth, controlled motion while remaining flat: the front cover lifts and swings open to the left, rotating around the spine, and lays flat down onto the ice. The interior is revealed, the rows of card slots, the long note compartment, the contrast lining, the inner stitching, all crisp and facing camera. Unhurried and precise, with a gentle settle.\n\n9.6-10.5s A small red Santa cap with white faux-fur trim and a white pom-pom tumbles down from the top of frame, turning slowly as it falls, and lands softly on the upper corner of the open wallet. It settles at a jaunty angle with a small puff of snow, the pom-pom bouncing once and coming to rest. It covers only a corner and never the logo or the interior.\n\n10.5-12.0s Final hold. The open wallet rests flat on the ice with the Santa cap perched on its corner, surrounded by the lit fir trees, baubles, candy canes, garland and gifts. Interior and exterior both clearly visible, the logo sharp and readable. The camera finishes its drift and eases into a slow push-in. Snow keeps falling, a few flakes settling on the leather, the warm tree lights glowing at the edges. Hold steady to the end.\n\nLOOK\nDeep saturated navy sky against clean matte white snow and pale reflective blue-grey ice, dark green conifers, warm golden accents from the tree lights, the wallet's leather as the focal tone. Soft diffused moonlight with gentle blue shadows, clean contact shadows and crisp mirror reflections on the ice. Realistic leather with visible grain, edge paint and stitching, subtle specular sheen. Shallow depth of field on the hero, fine film grain, premium commercial finish.\n\nAUDIO\nSparse elegant winter score with soft strings and light bells, building quietly as the wallets glide, warming with sleigh bells as the Christmas dressing comes into frame and resolving on the final hero. Underneath: faint wind over snow, the smooth low hiss of leather sliding on ice, a soft powdery push as the hero emerges from the snow bank, a quiet leather creak as it opens, and a soft muffled flop with a tiny jingle as the cap lands. No voiceover, no dialogue, no lyrics.\n\nNEGATIVE\nNO TEXT OF ANY KIND: no on-screen text, captions, subtitles, titles, taglines, added logos, watermarks or end card. The only lettering visible is the wallet's own logo.\n\nNO UPRIGHT WALLETS: no wallet standing on edge, planted vertically in the snow, sticking up out of a drift, leaning or propped at an angle, tilted like a sign or a headstone, or rising upward out of the ground. Every wallet stays flat on its back at all times.\n\nNo wallet jumping, popping, launching, flipping or tumbling, no bouncing or spinning on the ice. No wallet floating above the surface, no wallet sinking through the ice, no ice cracking or breaking.\n\nNo change to the wallet's shape, leather colour, grain, stitching, hardware or logo, no morphing or redesign, no different wallet style among the copies. No cards, cash, coins or contents inside, no items falling out, no empty slots gaping or deforming.\n\nNo cap covering the logo, no cap over the interior or the card slots, no cap landing flat on top of the whole wallet, no second cap, no other items falling from above. No decorations covering, leaning on or overlapping the wallet, nothing in front of it, no clutter at centre frame.\n\nNo hands, no people, no faces, no animals, no footprints, no objects entering frame other than the falling cap. No snapping or flapping open, no cover swinging past flat, no wallet closing again at the end.\n\nNo cuts, jump cuts, fades, dissolves, flash transitions, camera stopping and restarting, reversing, slow motion, speed ramps or handheld shake. No daylight, no bright blue sky, no warm orange sunset, no blizzard, no snow obscuring the logo or the interior, no blurry final frame, no low resolution.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "omni-ref",
+      "duration_sec": 24.3,
+      "fps": 24,
+      "resolution": "1080p",
+      "aspect_ratio": "3:4",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-d087ad25/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 雪夜冰面上的圣诞钱包（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《雪夜冰面上的圣诞钱包（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/3c394cef-f67c-44c1-a2e5-0f33e3ae451a.mp4",
+    "source": {
+      "url": "https://x.com/spect3ral/status/2128553099547836886",
+      "author": "@spect3ral",
+      "author_url": "https://x.com/spect3ral",
+      "platform": "X",
+      "published_at": "2026-12-03"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@spect3ral",
+      "license_url": null
+    },
+    "added_at": "2026-12-23",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型 MAGI-2 为作者自述，未经独立核实。原视频左侧为 Seedance 2.5，右侧为 MAGI-2。完整提示词来自原视频的滚动字幕，转录已与原视频抽样核对。X 媒体 ID 2128492707228078080。",
+      "zh-CN": "模型 MAGI-2 为作者自述，未经独立核实。原视频左侧为 Seedance 2.5，右侧为 MAGI-2。完整提示词来自原视频的滚动字幕，转录已与原视频抽样核对。X 媒体 ID 2128492707228078080。"
+    }
+  },
+  {
+    "id": "cms-db9c1cc4",
+    "status": "published",
+    "title": {
+      "en": "雪径上的红狐",
+      "zh-CN": "雪径上的红狐"
+    },
+    "summary": {
+      "en": "a red fox on a snowy path.",
+      "zh-CN": "社区 MAGI-2 视频案例（@shi3z）：雪径上的红狐。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "a red fox on a snowy path.",
+    "structured_prompt": null,
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 10.0,
+      "fps": 12,
+      "resolution": "384p",
+      "aspect_ratio": "5:3",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-db9c1cc4/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 雪径上的红狐 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《雪径上的红狐》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/66d259b3-9792-4588-ae67-f737ee77d139.mp4",
+    "source": {
+      "url": "https://x.com/shi3z/status/2132239211759800525",
+      "author": "@shi3z",
+      "author_url": "https://x.com/shi3z",
+      "platform": "X",
+      "published_at": "2026-12-13"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@shi3z",
+      "license_url": null
+    },
+    "added_at": "2026-12-23",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型 MAGI-2 Preview 为作者自述，未经独立核实。X 媒体 ID 2132239136266567680。",
+      "zh-CN": "模型 MAGI-2 Preview 为作者自述，未经独立核实。X 媒体 ID 2132239136266567680。"
+    }
+  },
+  {
+    "id": "cms-180650c8",
+    "status": "published",
+    "title": {
+      "en": "小狗开饭了",
+      "zh-CN": "小狗开饭了"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@xitang_ai): 小狗开饭了.",
+      "zh-CN": "社区 MAGI-2 视频案例（@xitang_ai）：小狗开饭了。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "一支 15 秒狗粮广告，用图片指定狗毛色及狗粮包装的红、黄、米白配色，用视频参考前半段流畅滑移、后半段图文快切的节奏，需要多个快剪。\n画面从不同尺度的至少五个狗生活片段过渡到产品展示，背景保持干净的白色，避免整体被浓重红色滤镜覆盖。",
+    "structured_prompt": null,
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 16.1,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-180650c8/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 小狗开饭了 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《小狗开饭了》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/20e06731-7072-4ee9-b2f9-0045ab37ba72.mp4",
+    "source": {
+      "url": "https://x.com/xitang_ai/status/2127664169491333432",
+      "author": "@xitang_ai",
+      "author_url": "https://x.com/xitang_ai",
+      "platform": "X",
+      "published_at": "2026-12-01"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@xitang_ai",
+      "license_url": null
+    },
+    "added_at": "2026-12-23",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型 MAGI-2 为作者自述，未经独立核实。X 媒体 ID 2127661861252603904。",
+      "zh-CN": "模型 MAGI-2 为作者自述，未经独立核实。X 媒体 ID 2127661861252603904。"
+    }
+  },
+  {
+    "id": "cms-5988619f",
+    "status": "published",
+    "title": {
+      "en": "女武士对战八岐大蛇",
+      "zh-CN": "女武士对战八岐大蛇"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@xitang_ai): 女武士对战八岐大蛇.",
+      "zh-CN": "社区 MAGI-2 视频案例（@xitang_ai）：女武士对战八岐大蛇。"
+    },
+    "category": "dialogue-lip-sync",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "【视觉风格】\n30 秒，16:9，日本手绘赛璐璐动作动画，2d日漫风格，夸张动作。夜蓝阴影、红枫、暖石灯。裂缝只发紫光，在云、瓦、鳞和发梢上留下同向反光；刀刃反光银白。结尾切朱红冲击帧。\n九格只供参考构图、角色和先后次序。成片始终是铺满屏幕的连续动画，成片禁止出现九格左上角的数字、黑框和分隔线。两个参考姿势之间画出完整动作。保持黑高马尾、酒红白纹羽织、同一把太刀，以及八岐大蛇原有的紫鳞、金眼与浅色长角。蛇额从鼻梁到两眼之间是连续的鳞片。紫光来自天上的裂缝，只在迎光的鳞边和角尖上反光。全片无对白、字幕、水印或血腥细节。\n\n【预计时长】\n30 秒。九格 按阅读顺序标记九个关键瞬间，可变焦段、切反应、插动作细节。人物连续表演穿过这些构图；动作已经发起时切入，惯性未尽时切出。末段一次挥刀用不同视点接续，不重复起手。\n\n【初始空间关系】\n神社在坡上，鸟居外石阶下通向村口，两侧屋檐夹住村道，石灯位于阶边。村民在道上，女武士在阶下人流后方；一道紫色细缝已经显在鸟居后上方的夜云里。\n九宫格左上角的数字，一定要去掉。九宫格只作为关键分镜的参考，不要机械地照搬画面。\n成片满屏，移除序号与格线。黑高马尾女武士、白袖酒红羽织、佩刀和刀鞘贯穿；八个蛇头共用蛇身。格7整段画内只有女武士脸部与虚化夜空，包括瞳孔反光也不出现蛇形。格8用侧面大全景拍全女武士、最高的蛇首及神社环境；两只手握同一柄刀。无对白、字幕、水印或血腥细节。\n\n【详细打斗分镜提示词】\n0～1.53秒｜镜1，俯瞰极远景 。村道绕过鸟居伸进山林，一线紫光沿云底亮起，依次照亮屋脊。摄影机沿石阶方向下降。\n1.53～2.4秒｜镜2，屋檐近景。灯穗被风吹斜，三两片红叶掠过檐口落向街面。\n2.4～3.47秒｜镜3，贴地特写。一只系带靴踩进浅水，水面映出的紫色天空被涟漪推开。鞋底落稳即切。\n3.47～4.67秒｜镜4，仰拍。先见一颗蛇头从云缝下探出来，月亮被长角遮住；旁边几条蛇颈跟着探出。\n4.67～6.4秒｜镜5，街心仰拍全景。八颗头在两排屋檐间张开，高低错落，长颈连向同一条巨大的蛇身。巨影越过屋顶，人群向两旁跑开。\n6.4～7.7秒｜镜6，人群肩高中景。村民迎着镜头跑过，一只竹篮在地上打转；镜头横移，从人群空隙里看见女武士。\n7.7～9.3秒｜镜7，侧面中全景。女武士让过一名村民，转肩抬头，目光越过鸟居。羽织转过来，她已经迈上第一层石阶。\n9.3～10.7秒｜镜8，越肩中景。最高的蛇头朝石阶猛地探低，气流卷起枫叶，石灯投在地上的影子被蛇影盖过。\n10.7～11.93秒｜镜9，脚部特写。女武士的靴底踩实阶沿，鞋跟抬起，碎叶从鞋尖两旁扫过。\n11.93～13.05秒｜镜10，侧面全景，镜头上摇。她从阶上蹬起，越过石灯顶；宽袖向下一甩，灯顶迅速落到她脚下。\n13.05～14.73秒｜镜11，侧仰全身。她收膝越过飞卷的叶片，转向伸来的蛇头。刀出鞘，刀背在月下闪过，刀鞘留在腰间。\n14.73～16.1秒｜镜12，蛇头侧面近景。这颗蛇头转过来，金眼追着空中的女武士，嘴张开，蛇信伸出再缩回。侧光扫过原有的紫鳞，长角后是远处云层。\n16.1～18.33秒｜镜13，侧后方跟拍。她升过蛇眼的高度，长颈和屋顶从她身后向下掠去，羽织下摆翻起。\n18.33～19.33秒｜镜14，空中单人面部大特写。一绺头发掠过眉梢，眼睛往斜下方一转。画面只有女武士的脸和身后夜空，鬓边有一线紫色逆光。\n19.33～20.5秒｜镜15，手部近景往上摇。她的另一只手也握上同一把刀的刀柄，两臂举过头顶，刀尖朝后上方，发带还朝上飞。\n20.5～22.43秒｜镜16，侧面大全景。女武士全身在画面上方，双手高举太刀；正下方一颗巨蛇头仰起，脚底与蛇头之间清楚露出夜空。远处鸟居和树梢可见。她升到最高点随即开始下落，衣摆仍向上翻。\n22.43～24.27秒｜镜17，侧面中全景跟着下降。女武士从上方落下，只挥这一次刀。蛇头向右偏开，银白刀光从蛇头前方掠过，女武士沿原来的方向从蛇头左侧落下。\n24.27～25.4秒｜镜18，低处仰跟。蛇头已经侧开，长颈跟着往后摆。女武士从它前面掠过，刀已落到身侧，摄影机随她下移，红叶被带得向两旁翻开。\n25.4～26.27秒｜镜19，近景接挥刀余势。她收住肩膀，脸转入侧光，身后的蛇头向画面右侧退去。前景刀刃扫过画幅下沿，一条白弧顺着刀的方向拉出。动作继续向前，没有第二次举刀。\n26.27～29.87秒｜镜20，朱红冲击帧。承接刚才的白弧，背景瞬间铺成朱红。左侧留女武士的脸和花纹白袖，右上只留蛇头的墨黑侧影。白弧扫出右边缘，几粒火星散开，白色刀光退去，朱红底上的侧脸与蛇影停至片尾。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 29.9,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "dialogue"
+    },
+    "preview": {
+      "path": "assets/examples/cms-5988619f/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 女武士对战八岐大蛇 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《女武士对战八岐大蛇》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/f669a3c7-265a-4088-8d15-e93306252ab9.mp4",
+    "source": {
+      "url": "https://x.com/xitang_ai/status/2125521017124925693",
+      "author": "@xitang_ai",
+      "author_url": "https://x.com/xitang_ai",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@xitang_ai",
+      "license_url": null
+    },
+    "added_at": "2026-12-23",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者在 X 长文中标注此成片由 MAGI-2 生成，模型归属未经独立核实。提示词与对应成片均取自原文。X 媒体编号 2125516514510147584。",
+      "zh-CN": "作者在 X 长文中标注此成片由 MAGI-2 生成，模型归属未经独立核实。提示词与对应成片均取自原文。X 媒体编号 2125516514510147584。"
+    }
   }
 ]

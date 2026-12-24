@@ -19543,5 +19543,248 @@
       "en": "作者自述经 WAN3.0 调整后使用 SJinn MAGI-2 生成，模型未经独立核实。完整日文提示词来自原帖正文。",
       "zh-CN": "作者自述经 WAN3.0 调整后使用 SJinn MAGI-2 生成，模型未经独立核实。完整日文提示词来自原帖正文。"
     }
+  },
+  {
+    "id": "cms-d746e474",
+    "status": "published",
+    "title": {
+      "en": "电竞椅上的手机挡脸自拍",
+      "zh-CN": "电竞椅上的手机挡脸自拍"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@lgwny0120): 电竞椅上的手机挡脸自拍.",
+      "zh-CN": "社区 MAGI-2 视频案例（@lgwny0120）：电竞椅上的手机挡脸自拍。"
+    },
+    "category": "omni-reference",
+    "tags": [
+      "cms-synced",
+      "omni-ref"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "参考图里的女孩：金色双丸子头粉蝴蝶结珍珠链，白粉裙、白过膝袜、银色高跟凉鞋，坐在黑色电竞椅上对镜自拍，手机举在前面完全挡住脸。她按参考视频的动作和时序表演：坐着一条腿抬起交叉，抬起的腿轻轻左右晃，银色高跟在空中点动摇摆，另一只脚踩地脚跟抬起轻点，臀部在椅子里小幅移动，拿手机的手全程稳稳挡脸。镜头固定，同样全身对镜构图，室内暖光，真实皮肤和布料质感，不露脸。",
+    "structured_prompt": null,
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "omni-ref",
+      "duration_sec": 8.1,
+      "fps": 25,
+      "resolution": "720p",
+      "aspect_ratio": "9:16",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-d746e474/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 电竞椅上的手机挡脸自拍 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《电竞椅上的手机挡脸自拍》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/f84b9c70-58a3-4fe1-85db-7bc11e0a15e2.mp4",
+    "source": {
+      "url": "https://x.com/lgwny0120/status/2135397939350794337",
+      "author": "@lgwny0120",
+      "author_url": "https://x.com/lgwny0120",
+      "platform": "X",
+      "published_at": "2026-12-22"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@lgwny0120",
+      "license_url": null
+    },
+    "added_at": "2026-12-24",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型为作者自述的 MAGI-2 Reference（通过 YouArt），未经独立核实。完整中文提示词来自作者回复：https://x.com/lgwny0120/status/2135398732883722466",
+      "zh-CN": "模型为作者自述的 MAGI-2 Reference（通过 YouArt），未经独立核实。完整中文提示词来自作者回复：https://x.com/lgwny0120/status/2135398732883722466"
+    }
+  },
+  {
+    "id": "cms-02b4e2ec",
+    "status": "published",
+    "title": {
+      "en": "校园树下的假装偶遇",
+      "zh-CN": "校园树下的假装偶遇"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@caravfxaigc): 校园树下的假装偶遇.",
+      "zh-CN": "社区 MAGI-2 视频案例（@caravfxaigc）：校园树下的假装偶遇。"
+    },
+    "category": "cinematic-animation",
+    "tags": [
+      "cms-synced",
+      "magi-2",
+      "t2v",
+      "校园",
+      "短剧"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "做一段在中国的高中生的校园偶像剧的青涩的爱情故事，在暧昧阶段的男孩女孩。女孩黑长发，穿着夏季校服，单肩背着书包走进校园，男孩利索的短发，穿着校服，手拎着肩背款的书包，等在一棵树后面，想装作不经意间的与女孩偶遇，男孩略显紧张，但又想保持自己的帅气，遇到女孩又想保持着自然的打招呼。女孩走来的时候已经能猜到男孩在假装想与她偶遇，但是又假装完全没有发现。两人之间在对方看不见的时候展现出很多细微的表情变化和肢体语言来烘托两人在好朋友之上的那种暧昧的氛围。要符合日本偶像剧的剪辑节奏和运镜手法，以及氛围烘托的风格。",
+    "structured_prompt": null,
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-02b4e2ec/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 校园树下的假装偶遇 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《校园树下的假装偶遇》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/2552600d-7678-496c-9a96-3a8e2fd8b574.mp4",
+    "source": {
+      "url": "https://x.com/caravfxaigc/status/2125450088411758854",
+      "author": "@caravfxaigc",
+      "author_url": "https://x.com/caravfxaigc",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@caravfxaigc",
+      "license_url": null
+    },
+    "added_at": "2026-12-24",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "模型为作者自述，未经独立核实。作者说明沿用此前对照所用的同一提示词，完整原文见该作者在关联原帖下的回复：https://x.com/caravfxaigc/status/2112400175633518710",
+      "zh-CN": "模型为作者自述，未经独立核实。作者说明沿用此前对照所用的同一提示词，完整原文见该作者在关联原帖下的回复：https://x.com/caravfxaigc/status/2112400175633518710"
+    }
+  },
+  {
+    "id": "cms-eaf9e80b",
+    "status": "published",
+    "title": {
+      "en": "曼哈顿天际线的黄金时刻（模型对照）",
+      "zh-CN": "曼哈顿天际线的黄金时刻（模型对照）"
+    },
+    "summary": {
+      "en": "A single continuous cinematic shot, 10 seconds, photorealistic, shot on a 35mm anamorphic lens with a subtle horizontal lens flare…",
+      "zh-CN": "社区 MAGI-2 视频案例（@nicravesh）：曼哈顿天际线的黄金时刻（模型对照）。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "i2v",
+      "magi-2",
+      "城市航拍",
+      "模型对照"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "A single continuous cinematic shot, 10 seconds, photorealistic, shot on a 35mm anamorphic lens with a subtle horizontal lens flare, 24fps film look, fine film grain.\n\nSETTING: Manhattan skyline seen from just above the Hudson River at golden hour, about 20 minutes before sunset. Clear sky with a few thin high clouds catching pink and orange light. Light atmospheric haze between the buildings gives strong depth separation.\n\nCAMERA: Starts as a low drone shot a few meters above the water, gliding forward with smooth, slow, constant movement from the very first frame. Over the 10 seconds the camera rises gently and tilts up slightly, revealing more of the skyline. No shaking, no cuts.\n\nTIMELINE:\n0–3s: Close to the water surface, golden light breaking into sparkling reflections on small waves. A white ferry crosses mid-frame, leaving a soft wake. Foreground water is sharp, the skyline is soft and glowing. The first frame must already look like a poster.\n3–6s: Camera rises. The Empire State Building and One World Trade Center emerge in the distance. The sun sits low behind the buildings, producing sunbeams (god rays) cutting through the haze between towers. Windows flash orange as the angle changes.\n6–8.5s: Camera reaches the full skyline view. Warm gold on the buildings' west faces, cool blue shadows on the opposite sides. A few birds cross in front of the sun.\n8.5–10s: Camera slows almost to a stop on the wide skyline. The sun touches the rooftops, the lens flare stretches across the frame, a helicopter in the far distance adds scale. Ends on a held, beautiful final composition.\n\nLIGHT AND COLOR: Strong warm and cool contrast: deep gold, orange and pink in the highlights, teal and navy in the shadows and water. Rich, saturated but natural color grading, high dynamic range, soft bloom around the sun, no clipped whites.\n\nDEPTH: Clearly layered foreground (water texture), midground (ferry and piers), background (skyline, haze). Shallow depth of field with natural focus shift as the camera rises.\n\nSOUND: Gentle water lapping, distant ferry horn, soft city hum, light wind. No music.\n\nAVOID: text, logos, watermarks, warped buildings, flickering windows, morphing boats, extra limbs or people, oversaturated colors, jitter, sudden cuts.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "i2v",
+      "duration_sec": 10.0,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "3:4",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-eaf9e80b/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 曼哈顿天际线的黄金时刻（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《曼哈顿天际线的黄金时刻（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/18aafc90-f042-4a20-a773-9a70438a8426.mp4",
+    "source": {
+      "url": "https://x.com/nicravesh/status/2128477941768090015",
+      "author": "@nicravesh",
+      "author_url": "https://x.com/nicravesh",
+      "platform": "X",
+      "published_at": "2026-12-03"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@nicravesh",
+      "license_url": null
+    },
+    "added_at": "2026-12-24",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述同一提示词用于 MAGI-2 与 Wan 3.0 对照，模型未经独立核实。原帖视频为对照合辑。完整提示词见同一作者回复：https://x.com/nicravesh/status/2128478305477140988",
+      "zh-CN": "作者自述同一提示词用于 MAGI-2 与 Wan 3.0 对照，模型未经独立核实。原帖视频为对照合辑。完整提示词见同一作者回复：https://x.com/nicravesh/status/2128478305477140988"
+    }
   }
 ]

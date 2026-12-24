@@ -19385,5 +19385,163 @@
       "en": "MAGI-2 和 Kling 4.5 Preview 均为作者自述，未经独立核实。保留 X 原帖发布的完整对照视频；按作者说明，前 20 秒为 MAGI-2，后 20 秒为 Kling 4.5 Preview。作者说明两段使用同一提示词。",
       "zh-CN": "MAGI-2 和 Kling 4.5 Preview 均为作者自述，未经独立核实。保留 X 原帖发布的完整对照视频；按作者说明，前 20 秒为 MAGI-2，后 20 秒为 Kling 4.5 Preview。作者说明两段使用同一提示词。"
     }
+  },
+  {
+    "id": "cms-dde7f81e",
+    "status": "published",
+    "title": {
+      "en": "纳扎雷巨浪冲浪一镜到底（模型对照）",
+      "zh-CN": "纳扎雷巨浪冲浪一镜到底（模型对照）"
+    },
+    "summary": {
+      "en": "EXT. NAZARE, PORTUGAL, A HUGE WINTER SWELL, LATE AFTERNOON. One continuous shot, 15 seconds, no cuts. The camera rides on the back…",
+      "zh-CN": "社区 MAGI-2 视频案例（@HBCoop_）：纳扎雷巨浪冲浪一镜到底（模型对照）。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "EXT. NAZARE, PORTUGAL, A HUGE WINTER SWELL, LATE AFTERNOON. One continuous shot, 15 seconds, no cuts. The camera rides on the back of a jet ski running parallel to the wave, low to the water, handheld, spray hitting the lens.\n\nA big-wave surfer in a black wetsuit and an orange impact vest rides a long yellow board down the face of a 20-metre wave.\n\n0-4s: She lets go of the tow rope at the top and drops, the board chattering over the bumps on the face, the wave towering above her.\n4-8s: She carves a hard bottom turn at full speed, a sheet of spray fanning off the rail, and climbs back up the face.\n8-12s: The lip pitches over her and she tucks in under it; for a moment she is inside a dark green tube with light at the far end.\n12-15s: The tube collapses behind her in a huge explosion of whitewater; she shoots out of the spit in a cloud of mist, arms out, still standing.\n\nBehind her the red lighthouse fort on the cliff, a crowd tiny on the headland. Real ocean physics: heavy water, foam, wind spray blowing back off the crest, the board's wake. Photoreal, shot like a sports documentary, natural low sun, slight lens flare.\n\nSound: the roar of the wave, the jet ski engine, wind on the mic, the crowd faint on the cliff. No music. No text on screen.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 45.0,
+      "fps": 24,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "music"
+    },
+    "preview": {
+      "path": "assets/examples/cms-dde7f81e/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 纳扎雷巨浪冲浪一镜到底（模型对照） MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《纳扎雷巨浪冲浪一镜到底（模型对照）》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/359c38f2-dd91-4d6f-88ce-9a2ee5e49c97.mp4",
+    "source": {
+      "url": "https://x.com/HBCoop_/status/2134666197203652787",
+      "author": "@HBCoop_",
+      "author_url": "https://x.com/HBCoop_",
+      "platform": "X",
+      "published_at": "2026-12-20"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@HBCoop_",
+      "license_url": null
+    },
+    "added_at": "2026-12-24",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述使用 MAGI-2，未经独立核实。X 原片对照了 Kling 4.5 Preview、HappyWan 和 MAGI-2，保留整支对照片。完整提示词来自作者回复 https://x.com/HBCoop_/status/2134666209195139199",
+      "zh-CN": "作者自述使用 MAGI-2，未经独立核实。X 原片对照了 Kling 4.5 Preview、HappyWan 和 MAGI-2，保留整支对照片。完整提示词来自作者回复 https://x.com/HBCoop_/status/2134666209195139199"
+    }
+  },
+  {
+    "id": "cms-185bc0b1",
+    "status": "published",
+    "title": {
+      "en": "巫女平息风神与雷神之争",
+      "zh-CN": "巫女平息风神与雷神之争"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@ai_lifehack55): 巫女平息风神与雷神之争.",
+      "zh-CN": "社区 MAGI-2 视频案例（@ai_lifehack55）：巫女平息风神与雷神之争。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "[DECLARATION]\nPHOTOREAL CINEMATIC JAPANESE MYTH ACTION SPECTACLE。総尺30秒、アスペクト比16:9。嵐の山頂の参道で、空で争う風神と雷神を、主人公がたった一度の柏手で止め、ひれ伏した二柱が開いた雲海の道を、主人公が超高速で駆け抜けて富士へ消える実写の短編。18のカットをハードカットでつなぐ。ほぼすべてのカットを 14mm 相当の超広角レンズの引きで撮り、主人公は画面の中で小さく、山より大きな神々と雲海の動きで見せる。風神と雷神は自分の体で組み合わず、仕草ひとつで周りの世界を激しく動かす。隣り合うカットは、カメラの向きか画の大きさを必ず大きく変える。主人公・鳥居・富士・神々の顔と仕草・出来事の中心は、いつも画面の真ん中の正方形の中に収め、左右の端には雲海と空が続く。争いのカットは短く激しく、柏手のあとは神々がゆっくり重々しく動き、最後のカットはカメラを固定したまま主人公だけが一瞬で遠ざかる。\n\n[REFERENCE]\nimage1 と image2 は同じひとりの主人公。顔は常に image2 の顔のまま、髪型・体型・衣装・靴は image1 に描かれているとおり。image3 はこの作品の舞台の見本で、石の参道、左右に並ぶ石灯籠、しめ縄と紙垂を張った朱の鳥居、左手前の松、右手前の小さな木の祠、眼下に広がる雲海、雲から突き出た黒い峰々、鳥居の真上の遠くにそびえる雪の富士は、この画像に描かれているとおり。それぞれのカットは、この画像を写すのではなく、同じ場所を新しいカメラの位置と構図で撮った画にする。\n\n[CONDITION]\n富士は神々の住む山で、この山頂の鳥居はその山へ通じる門。風神と雷神は神に仕える使いで、ふだんは雲海を守っている。ところがこの夜明け前、二柱は空の上で激しく争い、風神が風袋を振るたびに竜巻が、雷神が太鼓を打つたびに稲妻が生まれ、雲海を引き裂き、峰を砕き、黒い嵐の雲が富士を覆い隠して、夜が明けられずにいる。主人公は、その神々よりもさらに上に立つ存在で、ひとりで参道に立ち、嵐の中でも少しも怯えず、身構えもしない。主人公が柏手を打つと、それは願いではなく命令として山じゅうに響き、二柱は争いをやめて主人公の前にひれ伏し、主人公のために富士への道を開く。風神は白い雲でできた巨大な体に風袋をかつぎ、雷神は暗い雷雲でできた巨大な体の背に太鼓の輪を負い、どちらも稲妻の光で輪郭が浮かぶ。どのカットも本物の山の上で撮った写真のような質感。\n\n[SHOT FLOW]\n[Shot 1｜0.00~1.50秒]\n[START] 主人公の背中側、高い位置から超広角で見下ろす画。手前に参道と左右の石灯籠、真ん中に朱の鳥居、その上の黒い嵐の空。主人公は参道の真ん中に小さく立っている。鳥居の上の空の左に風神、右に雷神。\n[MAIN EVENT] 風神が風袋を振り、雷神が太鼓を打つ。突風と稲妻が鳥居の真上で正面からぶつかり、空が裂ける。\n[END] 鳥居の真上で、突風と稲妻がせめぎ合っている。\n\n[Shot 2｜1.50~3.00秒]\n[START] 雲海の高さから真横に見る超広角の画。左に風神、右に雷神、真ん中の下に小さな鳥居の山頂。\n[MAIN EVENT] 風神が放った竜巻と、雷神が放った稲妻が空中で正面からぶつかり、その衝撃で眼下の雲海が大きく裂けて吹き飛ぶ。\n[END] 裂けた雲海の上で、竜巻と稲妻がせめぎ合っている。\n\n[Shot 3｜3.00~4.00秒]\n[START] 鳥居の側の低い位置から、参道に立つ主人公の正面を超広角で見る画。鳥居と神々はカメラの後ろ側にあり、主人公はカメラの少し上の嵐の空を見上げている。主人公の右に石灯籠、背後には山を下っていく参道と石灯籠の列、その先の暗い雲海。\n[MAIN EVENT] それた稲妻が主人公のすぐ横の石灯籠に落ち、灯籠が砕けて石の破片が飛び散る。主人公は少しも動かず、空を見上げたまま。\n[END] 砕けた灯籠の横に、主人公が変わらず立っている。\n\n[Shot 4｜4.00~5.50秒]\n[START] 山頂の真上から雲海を見下ろす超広角の画。真ん中に小さな鳥居と山頂。\n[MAIN EVENT] 争いの風に巻かれて、山頂のまわりの雲海が巨大な渦になって引き裂かれていく。\n[END] 山頂を中心に、雲海が大きな渦を巻いている。\n\n[Shot 5｜5.50~7.00秒]\n[START] 山頂の斜め後ろ、高い位置からの超広角の引き。手前に参道と石灯籠の列、奥の空に風神。\n[MAIN EVENT] 風神が風袋の口を大きく開く。巨大な竜巻が生まれて雲海を深くえぐり取り、参道の石灯籠が根元から次々に宙へ吸い上げられていく。\n[END] 竜巻の中を、石灯籠がいくつも舞い上がっている。\n\n[Shot 6｜7.00~8.50秒]\n[START] 雲海の表面すれすれから、雲から突き出た黒い峰々と、その上の雷神を見上げる超広角の画。\n[MAIN EVENT] 雷神が太鼓をひと打ちする。太い稲妻が黒い峰に落ち、峰が丸ごと砕けて、岩の塊が雲海へ崩れ落ちていく。\n[END] 砕けた峰の跡から、土煙と雲が高く噴き上がっている。\n\n[Shot 7｜8.50~10.00秒]\n[START] 主人公の背中側、高い位置からの大きな引き。手前に小さな主人公、真ん中に鳥居、その上の空の左右に二柱、奥の富士は黒い雲に覆われている。\n[MAIN EVENT] 二柱の竜巻と稲妻が山頂の真上で交差し、その衝撃で松が大きくしなり、山頂のまわりの雲海が輪になって吹き飛ぶ。富士を覆う黒い雲がさらに厚くなる。\n[END] 富士は黒い雲に完全に隠れ、空は暗いまま。\n\n[Shot 8｜10.00~11.00秒]\n[START] 鳥居の側から見た主人公の正面、膝から上。鳥居と神々はカメラの後ろ側にあり、背後には山を下っていく参道と石灯籠の列、その先の暗い雲海。カメラの後ろの空から、稲妻の光が主人公の顔を照らしている。\n[MAIN EVENT] 主人公が静かに顔を上げ、カメラの少し上の空にいる神々を見据えて、胸の前でゆっくり両手を開く。\n[END] 両手を開いたまま、カメラの少し上の空を見据えている。\n\n[Shot 9｜11.00~11.80秒]\n[START] 参道の真横、低い位置からの超広角の引き。画面の右に主人公、左に鳥居と、その上の空で争う二柱。主人公は画面の左を向き、鳥居と神々に向かって立っている。\n[MAIN EVENT] 主人公が神々に向かって一度、強く柏手を打つ。その一音で、稲妻も竜巻も、二柱の神も、空のすべてが宙で完全に止まる。\n[END] 止まった稲妻と竜巻の下に、手を合わせた主人公が立っている。\n\n[Shot 10｜11.80~13.50秒]\n[START] 山頂の真横、離れた雲海の上から超広角で見る画。真ん中に山頂と小さな主人公、上の空に止まった稲妻と竜巻、空の両端に止まった二柱。\n[MAIN EVENT] 主人公から金色の光の波紋が一輪、雲海の上を地平線まで広がる。波紋に押されて、空を覆う黒い嵐の雲が山頂を中心に輪の形に一気に吹き払われ、空に大きな丸い穴が開く。止まっていた稲妻と竜巻は火の粉になって散り、二柱は空の両端で固まったまま動かない。\n[END] 丸く開いた空の下に、火の粉がゆっくり舞っている。\n\n[Shot 11｜13.50~15.00秒]\n[START] 主人公の背中側、低い位置から超広角で見上げる画。手前に小さな主人公、鳥居の左右の空に風神と雷神。\n[MAIN EVENT] 二柱の神が、巨大な顔をゆっくりと下へ向け、はじめて主人公に気づく。\n[END] 二柱の神が、主人公を見下ろしている。\n\n[Shot 12｜15.00~16.50秒]\n[START] 神の目の高さ、空の上から山頂を見下ろす画。真ん中に参道と、小さな主人公。\n[MAIN EVENT] 主人公は少しも動かず、まっすぐ空の神々を見上げている。\n[END] 見上げる主人公の顔が、こちらを向いている。\n\n[Shot 13｜16.50~18.50秒]\n[START] 山頂の横、少し離れた雲海の高さからの大きな引き。真ん中に鳥居と小さな主人公、左右の空に二柱の神。\n[MAIN EVENT] 風神と雷神がゆっくりと雲海まで身を低くし、鳥居の左右で、主人公に向かって深くひれ伏す。二柱が伏せた所から、雲海が大きな輪の波になって盛り上がり、地平線まで広がっていく。\n[END] 鳥居の左右で二柱の神がひれ伏し、輪の波が遠くへ広がっている。\n\n[Shot 14｜18.50~20.00秒]\n[START] 主人公の背中側、低い位置からの画。手前に主人公、真ん中に鳥居、奥の富士は黒い雲に覆われている。\n[MAIN EVENT] 主人公が右手をゆっくり上げ、富士の方を指し示す。\n[END] 主人公の指の先に、黒い雲に覆われた富士がある。\n\n[Shot 15｜20.00~21.50秒]\n[START] 鳥居の上の高い位置から、雲海と富士を超広角で見渡す画。左にひれ伏した風神。\n[MAIN EVENT] 風神が顔を上げてひと吹きすると、富士を覆っていた黒い雲が一気に吹き払われ、雪の富士が現れる。\n[END] 雲の晴れた空に、雪の富士がそびえている。\n\n[Shot 16｜21.50~23.00秒]\n[START] 雲海の高さから斜めに、鳥居と富士を一枚に収めた超広角の画。\n[MAIN EVENT] 鳥居の真下から富士のふもとへ向かって、雲海が一直線に左右に割れていく。\n[END] 雲海の真ん中に、鳥居から富士までまっすぐな切れ目ができている。\n\n[Shot 17｜23.00~24.50秒]\n[START] 雲海の切れ目の真上から見下ろす画。\n[MAIN EVENT] 雷神が太鼓をひと打ちすると、雲海の切れ目に沿って光がともり、鳥居と同じ高さで富士までまっすぐ続く光の道になる。\n[END] 雲海の表面に、鳥居から富士のふもとまで続く光の道がある。\n\n[Shot 18｜24.50~30.00秒]\n[START] 主人公の背中側、鳥居より高い位置から超広角で見下ろす画。カメラはこのカットの最後まで固定して動かない。画面の下に参道、真ん中に鳥居。主人公は鳥居の柱のすぐ手前に、後ろ向きで立っている。富士は遠く小さく、鳥居の笠木よりずっと上の地平線にある。鳥居と富士のあいだには雲海が広く見え、その表面を平らな金色の光の道が一本の筋になって、鳥居から富士のふもとまでまっすぐ続いている。道の左右の雲海に、風神と雷神がひれ伏している。\n[MAIN EVENT] 主人公が低く身を沈め、そのまま約1秒、何も動かない。次の瞬間、主人公は鳥居をくぐって光の道を駆け出し、足で道の面を蹴りながら、半秒もかからずに富士のふもとで小さな点になって見えなくなる。主人公の姿が消えたあと遅れて、鳥居から富士のふもとまで、雲海が道の両側へ一直線に爆ぜ、その衝撃の風で松と紙垂が大きくなびく。そのあと富士の頂のちょうど真上から朝日がのぼり、金の光が道を通って鳥居をくぐり、山頂を照らす。\n[END] 誰もいない参道、光の道の左右にひれ伏した風神と雷神、道の先に朝日を戴いた小さな富士。\n\n[SOUND]\n最初のコマから、嵐の轟音と雷鳴、竜巻の風の音が鳴り続ける。Shot 2 で竜巻と稲妻がぶつかる大きな衝撃音。Shot 3 で灯籠が砕ける音。Shot 5 で竜巻のうなりと、石灯籠が根元からはがれる音。Shot 6 で太鼓の一打と、峰が砕けて崩れ落ちる地響き。Shot 7 で交差の衝撃音。Shot 9 で柏手が一度、山じゅうに響き、その瞬間すべての音が消える。Shot 10 は黒雲が吹き払われる低い風の音のあと、静けさの中に火の粉の小さな音と遠い鈴の音だけ。Shot 13 で低い地鳴り。Shot 15 で長い風の音。Shot 17 で太鼓の一打。Shot 18 は身を沈めた約1秒は無音、駆け出す瞬間に空気を裂く鋭い音、少し遅れて雲海が爆ぜる轟音、朝日がのぼる瞬間に澄んだ鈴の一音が鳴り、静かな風の音だけが残る。\n\n[NEGATIVE]\n文字なし、ロゴなし、字幕なし。声なし。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-185bc0b1/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 巫女平息风神与雷神之争 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《巫女平息风神与雷神之争》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/ec88cb5f-9519-4e0b-a505-8cd0c1ac1da6.mp4",
+    "source": {
+      "url": "https://x.com/ai_lifehack55/status/2134259762841960496",
+      "author": "@ai_lifehack55",
+      "author_url": "https://x.com/ai_lifehack55",
+      "platform": "X",
+      "published_at": "2026-12-19"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@ai_lifehack55",
+      "license_url": null
+    },
+    "added_at": "2026-12-23",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "作者自述经 WAN3.0 调整后使用 SJinn MAGI-2 生成，模型未经独立核实。完整日文提示词来自原帖正文。",
+      "zh-CN": "作者自述经 WAN3.0 调整后使用 SJinn MAGI-2 生成，模型未经独立核实。完整日文提示词来自原帖正文。"
+    }
   }
 ]

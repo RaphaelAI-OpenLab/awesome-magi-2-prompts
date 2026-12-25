@@ -19944,5 +19944,400 @@
       "en": "作者自述使用 YouArt 的 MAGI-2 Reference，未经独立核实。完整中文提示词来自同一作者在原帖下的回复：https://x.com/lgwny0120/status/2135677827429323068",
       "zh-CN": "作者自述使用 YouArt 的 MAGI-2 Reference，未经独立核实。完整中文提示词来自同一作者在原帖下的回复：https://x.com/lgwny0120/status/2135677827429323068"
     }
+  },
+  {
+    "id": "cms-e2fe2d86",
+    "status": "published",
+    "title": {
+      "en": "暴雨展望台上的巨型黑鸟",
+      "zh-CN": "暴雨展望台上的巨型黑鸟"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@MinaminAiXX): 暴雨展望台上的巨型黑鸟.",
+      "zh-CN": "社区 MAGI-2 视频案例（@MinaminAiXX）：暴雨展望台上的巨型黑鸟。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "【尺・ルック】\n15秒、16:9、4K、24fps、172.8°シャッター。35mmアナモフィック。嵐の青黒、雨に濡れた展望台、眼下の暖色の街灯。稲妻を逆光に使い、羽軸と翼端のしなりを一瞬だけ見せる。\n【人物・怪獣・位置】\n添付画像の成人女性。顔、金髪のハーフアップ、ベージュスーツ、白シャツ、パンプスを固定。怪獣は翼幅160m、黒い羽根と白い頭冠を持つ巨鳥1体。翼竜編と異なる、羽毛の厚みと一枚ずつのずれが見える翼。キリスト像は奥左、山側の空は右。観光客は展望台から階段を下り、彼女は坂を上る。\n【カット1｜0.0–3.4秒｜25mm・像の肩に近い高所から緩く降下】\n腕を広げた像と展望台を見せる。最初は巨鳥の背を山の暗部に溶かす。次の羽ばたきで山の下から白い頭冠と両翼がせり上がる。風圧の到達に合わせて展望台の雨が斜めに倒れ、観光客が手すりへ寄りながら階段へ逃げる。\n【カット2｜3.4–6.1秒｜75mm・横顔、抑えた手持ち】\n突風が来るたび髪が唇に貼りつく。彼女は短く顔を伏せ、目だけを残して怪獣の滑空方向を測る。大きな羽ばたきが止まり、風の音の質が変わったところで顔を上げる。\n【カット3｜6.1–10.0秒｜28mm・階段の下から背後を追走】\n彼女が観光客と逆方向へ上る。巨鳥は羽ばたきを止め、翼を広げたまま展望台へ降りる。彼女が踊り場で踏み止まると、足元の水が円形に広がる。そこから右側だけに細い上昇気流が立ち、飛沫が縦の線を描く。\n【カット4｜10.0–15.0秒｜40mm・踊り場の横を移動、翼を追って上へティルト】\n上昇気流が巨鳥の片翼の下に入り、翼端がしなる。胴体がゆっくり傾き、もう片方の翼が展望台の上をかすめる。彼女は片膝を曲げて風圧に耐え、翼が通り過ぎると立ち上がる。巨鳥は山側へ大きく旋回。稲光で像、羽根の列、彼女の立ち姿が一つの画面に浮かぶ。\n【音・連続性】\n暴風と雨、手すりの振動、階段の足音。滑空に入ったら羽ばたきの低音が消え、接近する風切り音が上がる。反撃は片翼の上昇から胴体の傾きへつなぐ。BGM、字幕、透かし、流血なし。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.2,
+      "fps": 30,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-e2fe2d86/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 暴雨展望台上的巨型黑鸟 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《暴雨展望台上的巨型黑鸟》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/b8c9865f-9f1c-4435-a6ca-71ee9866fe17.mp4",
+    "source": {
+      "url": "https://x.com/MinaminAiXX/status/2125963692999328074",
+      "author": "@MinaminAiXX",
+      "author_url": "https://x.com/MinaminAiXX",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@MinaminAiXX",
+      "license_url": null
+    },
+    "added_at": "2026-12-25",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 型号为作者自述，未经独立核实。",
+      "zh-CN": "MAGI-2 型号为作者自述，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-41bb43a6",
+    "status": "published",
+    "title": {
+      "en": "斗兽场外的大理石巨牛",
+      "zh-CN": "斗兽场外的大理石巨牛"
+    },
+    "summary": {
+      "en": "Community MAGI-2 video case (@MinaminAiXX): 斗兽场外的大理石巨牛.",
+      "zh-CN": "社区 MAGI-2 视频案例（@MinaminAiXX）：斗兽场外的大理石巨牛。"
+    },
+    "category": "multi-shot-storytelling",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "zh-CN",
+    "short_prompt": "",
+    "structured_prompt": "【尺・ルック】\n15秒、16:9、4K、24fps、180°シャッター。35mmアナモフィックの実写神話映画。低い夕陽、石灰色の粉塵、青銅の鈍い反射。斜光でコロッセオのアーチの奥行きと巨牛の石肌を立てる。\n【人物・怪獣・位置】\n添付画像の成人女性。顔、金髪、ベージュのパンツスーツ、白シャツ、パンプスを固定。怪獣は体高70mの巨牛1体。筋肉に沿って割れ目が動く大理石の皮膚、左右の太い青銅角、重い四肢。コロッセオの外周に沿って対峙。巨牛は奥右、彼女は手前左、観光客は手前左のさらに外へ走る。\n【カット1｜0.0–3.3秒｜24mm・外周沿いに腰高の横移動】\n手前を石柱が次々に横切る。アーチの向こうに角が一瞬ずつ見え、柱が途切れたところで全頭部を捉える。蹄が一歩つくと、重さで路面の軽い石片だけが跳ねる。観光客が顔を上げて硬直し、次の足音で一斉に逃げる。\n【カット2｜3.3–6.1秒｜85mm・正面寄りの顔アップ】\n鼻息で粉塵が細く流れ、髪が顔にかかる。彼女の視線は巨牛の顔から前脚へ下がる。眉が寄り、息を吐くと顎が上がる。背後を横切る最後の避難者は浅い被写界深度の外に置く。\n【カット3｜6.1–10.4秒｜35mm・靴に近い高さから背後を追う】\n彼女は二歩前に出て右足を踏ん張る。巨牛が首を低くして突進。巨牛の蹄が路面を叩くタイミングで、彼女の足元から金色の弧が石畳を進み、二本の角が通る高さまで傾いた光の面になる。\n【カット4｜10.4–15.0秒｜50mm・真横の中遠景、ゆっくり並走】\n先に片方の角が光面に当たり、巨牛の頭が回る。続いて肩、胴、後脚が遅れて向きを変える。押し込まれた彼女の膝が沈み、靴が滑る。彼女が最後に腰を返すと角が光面から外れ、巨牛は人の消えた外周路へよろめく。光が消えたあとも、アーチ列に蹄音が残る。\n【音・連続性】\n踏み込みごとに石の軋みと低音。接触の金属音は角が光面に触れた位置から鳴る。巨牛の減速を一続きで見せる。彼女の顔アップと反撃の動作は別カット。BGM、字幕、透かし、流血なし。",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 15.3,
+      "fps": 30,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-41bb43a6/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 斗兽场外的大理石巨牛 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《斗兽场外的大理石巨牛》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/f3d3cef2-bc96-48d8-bbac-e9a8b5e0074e.mp4",
+    "source": {
+      "url": "https://x.com/MinaminAiXX/status/2125964179052036488",
+      "author": "@MinaminAiXX",
+      "author_url": "https://x.com/MinaminAiXX",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@MinaminAiXX",
+      "license_url": null
+    },
+    "added_at": "2026-12-25",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 型号为作者自述，未经独立核实。",
+      "zh-CN": "MAGI-2 型号为作者自述，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-fb345b08",
+    "status": "published",
+    "title": {
+      "en": "暴风雨后的微缩灯塔",
+      "zh-CN": "暴风雨后的微缩灯塔"
+    },
+    "summary": {
+      "en": "THE LIGHTHOUSE KEEPER — THE LIGHT OF HOPE Create a 20-second ultra-photorealistic cinematic miniature diorama film in 16:9 widescr…",
+      "zh-CN": "社区 MAGI-2 视频案例（@Gwsubsa）：暴风雨后的微缩灯塔。"
+    },
+    "category": "cinematic-animation",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "THE LIGHTHOUSE KEEPER — THE LIGHT OF HOPE\nCreate a 20-second ultra-photorealistic cinematic miniature diorama film in 16:9 widescreen landscape, 4K cinematic detail, handcrafted physical model aesthetic, macro photography, tilt-shift lens, realistic miniature scale, shallow depth of field, dramatic cinematic lighting, and natural physical motion. Every element must look like a real handcrafted miniature set filmed with a professional macro cinema camera, not computer-generated animation. Create a visually compelling emotional story with smooth cinematic continuity and realistic physical interactions.\nSCENE 1 — THE FORGOTTEN LIGHT (0–4 SECONDS)\nA cinematic macro establishing shot of a tiny coastal village built around an old miniature lighthouse perched on rugged rocky cliffs. A violent storm sweeps across the miniature coastline. Heavy rain pours over tiny rooftops, waves crash against miniature rocks, fishing boats struggle in the turbulent ocean, and dark clouds cover the sky. The lighthouse is completely dark. A tiny lighthouse keeper in a weathered raincoat stands near the lighthouse entrance, gazing toward the dangerous ocean. The village windows flicker faintly in the darkness.\nCamera: Slow cinematic macro tracking shot moving along the miniature coastline toward the lighthouse. Low-angle perspective, shallow depth of field, realistic rain, ocean spray, wind movement, and dramatic blue-gray storm lighting.\nSCENE 2 — THE CRITICAL MOMENT (4–7 SECONDS)\nA particularly powerful wave crashes against the miniature cliffside. The lighthouse structure vibrates slightly as the storm intensifies. The lighthouse keeper rushes toward the tower entrance and looks upward at the broken light mechanism. A distant miniature fishing boat is barely visible through the rain and sea mist, struggling to find its way toward the harbor.\nCamera: Cinematic push-in toward the lighthouse keeper, followed by a subtle upward tilt toward the dark lighthouse lantern room. Dynamic but controlled camera movement.\nSCENE 3 — THE GIANT HAND INTERVENTION (7–11 SECONDS)\nA giant realistic human hand slowly enters the miniature world from above. The hand carefully steadies the lighthouse tower and gently opens a tiny maintenance hatch. The lighthouse keeper steps aside, looking upward in amazement. The giant hand delicately adjusts a miniature mechanical component inside the lantern room and reconnects a tiny broken mechanism. Rain droplets glisten naturally on the realistic skin of the hand. Every movement is gentle, precise, and physically believable.\nCamera: Extreme macro close-up with a cinematic focus transition between the lighthouse keeper, the giant fingers, and the tiny mechanical details. Realistic skin texture, natural finger movement, miniature scale contrast, dramatic storm lighting.\nSCENE 4 — THE LIGHT RETURNS (11–16 SECONDS)\nThe lighthouse suddenly comes alive. A powerful warm golden light bursts from the top of the lighthouse and begins rotating through the storm. The beam sweeps across the dark ocean, illuminating rain, sea mist, rocky cliffs, and tiny fishing boats. The boats begin turning toward the safe harbor, guided by the brilliant light. Golden reflections stretch across the miniature ocean surface. The tiny village begins glowing as warm lights appear in the windows.\nCamera: Smooth cinematic orbit around the lighthouse, gradually revealing the illuminated coastline. Macro lens, volumetric lighthouse beam, realistic water reflections, atmospheric depth, and dramatic cinematic contrast.\nSCENE 5 — THE LIGHT OF HOPE (16–20 SECONDS)\nThe storm gradually fades. Dark clouds slowly part as a beautiful golden sunrise spreads across the miniature ocean. The lighthouse continues shining peacefully. Tiny villagers emerge from their homes, and the lighthouse keeper stands proudly beside the tower, looking toward the calm sea. The giant hand slowly withdraws from the scene. Rain droplets sparkle on the rooftops and rocks as the entire miniature coastal village glows in the warm morning light.\nCamera: Slow cinematic pull-back into a wide miniature reveal, showcasing the lighthouse, coastal village, ocean, tiny boats returning to harbor, and golden sunrise. End on a peaceful, breathtaking cinematic composition.\nVISUAL STYLE\nUltra-photorealistic handcrafted miniature diorama, physically constructed miniature lighthouse, detailed tiny coastal village, realistic model ocean water, miniature rocks, handcrafted buildings, tiny boats, natural rain simulation, cinematic macro tilt-shift photography, shallow depth of field, physically accurate reflections, realistic human hand texture, dramatic blue storm lighting transitioning to warm golden sunrise, volumetric lighthouse beam, premium cinematic storytelling, realistic physical scale, 4K film quality, 16:9 horizontal landscape.\nCONTINUITY\nMaintain consistent lighthouse architecture, village layout, coastline, boats, lighthouse keeper, clothing, storm direction, miniature proportions, and lighting continuity throughout all scenes. The giant human hand must look realistic, anatomically correct, and consistent. All interactions must feel physically plausible within the miniature environment. Maintain smooth cinematic transitions and consistent visual identity throughout the entire 20-second video.\nNEGATIVE PROMPT\nCartoon, anime, illustration, obvious CGI, plastic toy appearance, unrealistic miniature textures, distorted human hand, extra fingers, missing fingers, deformed people, inconsistent lighthouse design, inconsistent scale, floating objects, unnatural physics, unrealistic ocean, excessive fantasy, flickering light, abrupt camera movements, blurry details, text, subtitles, logos, watermark, oversaturated colors, low resolution, inconsistent characters, artificial-looking rain.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 20.3,
+      "fps": 30,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-fb345b08/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 暴风雨后的微缩灯塔 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《暴风雨后的微缩灯塔》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/3d4def9c-0ca8-413b-967d-438d375127db.mp4",
+    "source": {
+      "url": "https://x.com/Gwsubsa/status/2125940110990729652",
+      "author": "@Gwsubsa",
+      "author_url": "https://x.com/Gwsubsa",
+      "platform": "X",
+      "published_at": "2026-11-26"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@Gwsubsa",
+      "license_url": null
+    },
+    "added_at": "2026-12-25",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 型号为作者自述，未经独立核实。",
+      "zh-CN": "MAGI-2 型号为作者自述，未经独立核实。"
+    }
+  },
+  {
+    "id": "cms-1e64126b",
+    "status": "published",
+    "title": {
+      "en": "化身有机怪物的机甲动画",
+      "zh-CN": "化身有机怪物的机甲动画"
+    },
+    "summary": {
+      "en": "Anime in the style of Hideaki Anno’s *Neon Genesis Evangelion*—action, drama, mecha. A person transforming into a horrific organic…",
+      "zh-CN": "社区 MAGI-2 视频案例（@manualdeia）：化身有机怪物的机甲动画。"
+    },
+    "category": "cinematic-animation",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "Anime in the style of Hideaki Anno’s *Neon Genesis Evangelion*—action, drama, mecha. A person transforming into a horrific organic monster.",
+    "structured_prompt": null,
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 4.3,
+      "fps": 25,
+      "resolution": "720p",
+      "aspect_ratio": "1:1",
+      "has_audio": true,
+      "audio_mode": "mixed"
+    },
+    "preview": {
+      "path": "assets/examples/cms-1e64126b/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 化身有机怪物的机甲动画 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《化身有机怪物的机甲动画》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/06ce6b73-889e-4f07-b738-4ca4d6679483.mp4",
+    "source": {
+      "url": "https://x.com/manualdeia/status/2125544299865760101",
+      "author": "@manualdeia",
+      "author_url": "https://x.com/manualdeia",
+      "platform": "X",
+      "published_at": "2026-11-25"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@manualdeia",
+      "license_url": null
+    },
+    "added_at": "2026-12-24",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 型号为作者自述，未经独立核实。 完整提示词来自作者回复 https://x.com/manualdeia/status/2125544709485715645",
+      "zh-CN": "MAGI-2 型号为作者自述，未经独立核实。 完整提示词来自作者回复 https://x.com/manualdeia/status/2125544709485715645"
+    }
+  },
+  {
+    "id": "cms-1da0a3e4",
+    "status": "published",
+    "title": {
+      "en": "雨夜公路上的失控赛车与定格爆炸",
+      "zh-CN": "雨夜公路上的失控赛车与定格爆炸"
+    },
+    "summary": {
+      "en": "Cinematic action sequence, 30 seconds, multiple cuts. Dusk on a rain-soaked coastal highway, wet asphalt mirroring orange streetli…",
+      "zh-CN": "社区 MAGI-2 视频案例（@manualdeia）：雨夜公路上的失控赛车与定格爆炸。"
+    },
+    "category": "product-commercials",
+    "tags": [
+      "cms-synced",
+      "t2v"
+    ],
+    "origin": "community",
+    "prompt_status": "public",
+    "prompt_language": "en",
+    "short_prompt": "",
+    "structured_prompt": "Cinematic action sequence, 30 seconds, multiple cuts. Dusk on a rain-soaked coastal highway, wet asphalt mirroring orange streetlights.\n\n[0–8s] Low tracking shot beside a speeding vintage muscle car, tires throwing sprays of puddle water. Pursuing headlights flash behind. Cut to interior close-up: the driver, a man in a worn leather jacket, stomps the brake pedal, it sinks uselessly; his eyes widen and he unbuckles.\n\n[8–14s] Side angle: he kicks the door open and dives out, rolling across the wet road. Cut to wide shot: the car slams into a concrete barrier, the hood crumples, the windshield shatters, leaking fuel ignites into a massive fireball.\n\n[14–24s] Speed ramp from real time into extreme slow motion. The camera orbits 360° around the car as it flips through the air, glass shards and a loose wheel spinning away, flames reflected in the puddles below. Then everything freezes completely mid-air, fire and debris hanging motionless, while the camera keeps orbiting.\n\n[24–30s] Time snaps back to normal speed: debris crashes down, the wheel bounces twice and rolls past the driver, who rises to one knee, silhouetted against the fire. Low wide angle.\n\nShot on 35mm anamorphic film, teal-and-orange grade, film grain, lens flares.",
+    "omni_references": [],
+    "model": {
+      "family": "MAGI-2",
+      "variant": "flagship",
+      "api_model_id": null
+    },
+    "parameters": {
+      "task_type": "t2v",
+      "duration_sec": 30.2,
+      "fps": 25,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "has_audio": true,
+      "audio_mode": "sfx"
+    },
+    "preview": {
+      "path": "assets/examples/cms-1da0a3e4/preview.jpg",
+      "alt": {
+        "en": "Preview still frame from 雨夜公路上的失控赛车与定格爆炸 MAGI-2 clip",
+        "zh-CN": "MAGI-2 案例《雨夜公路上的失控赛车与定格爆炸》视频封面帧"
+      }
+    },
+    "video_url": "https://awesome.raphael.app/materials/34d2a565-6c98-44ef-a629-5a352397048a.mp4",
+    "source": {
+      "url": "https://x.com/manualdeia/status/2126318219728154717",
+      "author": "@manualdeia",
+      "author_url": "https://x.com/manualdeia",
+      "platform": "X",
+      "published_at": "2026-11-27"
+    },
+    "verification": {
+      "status": "source-only",
+      "tested_at": null,
+      "tested_on": "",
+      "notes": {
+        "en": "",
+        "zh-CN": ""
+      }
+    },
+    "rights": {
+      "prompt": "source-attributed",
+      "preview": "source-attributed",
+      "video": "link-only",
+      "credit": "@manualdeia",
+      "license_url": null
+    },
+    "added_at": "2026-12-24",
+    "featured": false,
+    "links": {
+      "case_detail_url": null,
+      "generate_url": null,
+      "generate_url_verified_at": null
+    },
+    "notes": {
+      "en": "MAGI-2 型号为作者自述，未经独立核实。",
+      "zh-CN": "MAGI-2 型号为作者自述，未经独立核实。"
+    }
   }
 ]
